@@ -1,0 +1,1 @@
+[Checkin] (https://github.com/Dokify/api/wiki/Checkin)
