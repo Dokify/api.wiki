@@ -214,11 +214,6 @@ Queremos obtener el número total de checkins en un día.
 `count=total`
 `interval=P1D`
 
-Header
-````
-Authorization: TOKENAUTHORIZATION
-````
-
 GET
 https://dokify.net/app/checkin?interval=P1D&count=total
 
@@ -268,11 +263,6 @@ Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
 
 #### Ejemplo Petición
 
-Header
-````
-Authorization: TOKENAUTHORIZATION
-````
-
 POST
 https://dokify.net/app/checkin?company=50546166D&employee=79777848W
 
@@ -307,11 +297,6 @@ HTTP code: `200`
 Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
 #### Ejemplo Petición
-
-Header
-````
-Authorization: TOKENAUTHORIZATION
-````
 
 GET
 https://dokify.net/app/checkin/861713
