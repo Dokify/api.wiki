@@ -1,1 +1,1 @@
-[checkin](https://github.com/Dokify/dokify/wiki/checkin)
+[checkin](https://github.com/Dokify/api/wiki/checkin)
