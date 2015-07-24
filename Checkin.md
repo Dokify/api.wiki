@@ -2,7 +2,7 @@
 
 [POST/](#post)
 
-[GET/:id](#get/:id)
+[GET/:id](#getid)
 
 Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
 
@@ -251,7 +251,7 @@ Header: `Location: /app/checkin/:id`
 
 El objeto JSON devuelto representa el checkin registrado, ver [Recurso.] (#recurso)
 
---------
+##### Errores
 
 Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
 
