@@ -1,4 +1,4 @@
-[GET/](/#GET/)
+[GET/](#GET/)
 
 Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
 
