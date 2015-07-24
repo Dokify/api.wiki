@@ -1,3 +1,5 @@
+[GET/](/#GET/)
+
 Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
 
 #### Recurso
@@ -187,7 +189,7 @@ La variable status representa el estado en el que se encuentra el checkin. [Ver 
 
 -------------------
 
-### GET
+### GET/
 
 Devuelve el número de checkins realizados en los centros de trabajo del usuario vinculado.
 
