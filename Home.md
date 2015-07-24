@@ -1,1 +1,1 @@
-[API pública] (https://github.com/Dokify/api/wiki/API-P%C3%BAblica)
+[API Pública] (https://github.com/Dokify/api/wiki/API-P%C3%BAblica)
