@@ -1,4 +1,4 @@
-Para realizar las peticiones hay que incluir en el header el token de autenticación generado.
+Para realizar las peticiones hay que incluir un header con el token de autenticación generado.
 
 Header
 ````
