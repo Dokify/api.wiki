@@ -220,3 +220,57 @@ HTTP code: `200`
 ````
 23
 ````
+
+-----------
+
+### POST/
+
+Realizar un checkin para un empleado perteneciente a una empresa concreta. El checkin se registrará asociado al usuario que está vinculado a la API.
+
+#### URL
+
+https://dokify.net/app/checkin
+
+#### Parámetros
+
+**employee**  DNI del empleado del que queremos registrar el acceso.
+
+**company**  CIF de la empresa para la que trabaja el empleado.
+
+#### Respuesta
+
+Formato: `JSON`
+
+HTTP code: `201`
+
+Header: `Location: /app/checkin/:id`
+
+El objeto JSON devuelto representa el checkin registrado, por conveniencia el mismo que al realizar la petición [GET checkin/:id](https://github.com/Dokify/dokify/wiki/GET-checkin-:id)
+
+--------
+
+Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
+
+- La empresa no está registrada en dokify
+
+- El empleado no está registrado en dokify
+
+- El empleado no pertenece a la empresa indicada
+
+#### Ejemplo Petición
+
+Header
+````
+Authorization: TOKENAUTHORIZATION
+````
+
+POST
+https://dokify.net/app/checkin?company=50546166D&employee=79777848W
+
+#### Ejemplo Respuesta
+
+HTTP code: `201`
+
+Header: `Location: /app/checkin/861713`
+
+Objeto JSON [Recurso](#Recurso)
