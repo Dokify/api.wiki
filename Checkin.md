@@ -245,7 +245,7 @@ HTTP code: `201`
 
 Header: `Location: /app/checkin/:id`
 
-El objeto JSON devuelto representa el checkin registrado, por conveniencia el mismo que al realizar la petición [GET checkin/:id](https://github.com/Dokify/dokify/wiki/GET-checkin-:id)
+El objeto JSON devuelto representa el checkin registrado, ver [Recurso.] (#recurso)
 
 --------
 
@@ -273,4 +273,4 @@ HTTP code: `201`
 
 Header: `Location: /app/checkin/861713`
 
-Objeto JSON [Recurso](#Recurso)
+Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
