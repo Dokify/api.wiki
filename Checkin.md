@@ -1,10 +1,10 @@
-[GET/](#get)
-
-[POST/](#post)
-
-[GET/:id](#getid)
-
 Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
+
+| Descripción | Método | Ruta |
+| ---------------------- |:--------------------|:-----|
+| [Listar checkins](#get) | GET | `/checkin`
+| [Crear checkin](#post) | POST | `/checkin`
+| [Recuperar un checkin](#getid) | GET | `/checkin/:id`
 
 ### Recurso
 
@@ -190,7 +190,7 @@ Ejemplo
 
 -------------------
 
-### GET/
+### GET /
 
 Devuelve el número de checkins realizados en los centros de trabajo del usuario vinculado.
 
@@ -225,7 +225,7 @@ HTTP code: `200`
 
 -----------
 
-### POST/
+### POST /
 
 Realizar un checkin para un empleado perteneciente a una empresa concreta. El checkin se registrará asociado al usuario que está vinculado a la API.
 
@@ -275,7 +275,7 @@ Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
 -----------------------
 
-### GET/:id
+### GET /:id
 
 Devuelve el recurso `checkin` deseado.
 
