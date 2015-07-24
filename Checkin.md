@@ -2,6 +2,8 @@
 
 [POST/](#post)
 
+[GET/:id](#get/:id)
+
 Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
 
 #### Recurso
@@ -274,5 +276,43 @@ https://dokify.net/app/checkin?company=50546166D&employee=79777848W
 HTTP code: `201`
 
 Header: `Location: /app/checkin/861713`
+
+Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+
+-----------------------
+
+### GET/:id
+
+Devuelve el recurso `checkin` deseado.
+
+#### URL
+
+https://dokify.net/app/checkin/:id
+
+#### Parámetros
+
+_none_
+
+#### Respuesta
+
+Formato: `JSON`
+
+HTTP code: `200`
+
+Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+
+#### Ejemplo Petición
+
+Header
+````
+Authorization: TOKENAUTHORIZATION
+````
+
+GET
+https://dokify.net/app/checkin/861713
+
+#### Ejemplo Respuesta
+
+HTTP code: `200`
 
 Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
