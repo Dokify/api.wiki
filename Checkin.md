@@ -209,6 +209,8 @@ https://dokify.net/app/checkin
 
 #### Ejemplo Petición
 
+Queremos obtener el número total de checkins en un día.
+
 Header
 ````
 Authorization: TOKENAUTHORIZATION
