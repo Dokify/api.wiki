@@ -188,7 +188,7 @@ Ejemplo
 }
 ````
 
-La variable status representa el estado en el que se encuentra el checkin. [Ver más](https://github.com/Dokify/dokify/wiki/checkin-status)
+La variable status representa el estado en el que se encuentra el checkin. [Ver más](https://github.com/Dokify/api/wiki/checkin-status)
 
 
 -------------------
