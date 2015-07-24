@@ -200,9 +200,10 @@ https://dokify.net/app/checkin
 
 ##### Parámetros
 
-**count:**  'total' | 'wrongs' | 'valids' - Indica si queremos obtener el número de checkins válidos, no válidos o el total.
-
-**interval** interval_spec ([Ver más](http://php.net/manual/es/dateinterval.construct.php)) - Intervalo de tiempo que queremos que tenga en cuenta para obtener los checkins.
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+count  | string | 'total' 'wrongs' 'valids' - Indica si queremos obtener el número de checkins válidos, no válidos o el total
+interval  | [interval_spec](http://php.net/manual/es/dateinterval.construct.php) | Intervalo de tiempo que queremos que tenga en cuenta para obtener los checkins.
 
 ##### Ejemplo Petición
 
@@ -234,9 +235,10 @@ https://dokify.net/app/checkin
 
 ##### Parámetros
 
-**employee**  DNI del empleado del que queremos registrar el acceso.
-
-**company**  CIF de la empresa para la que trabaja el empleado.
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+employee  | string | DNI del empleado del que queremos registrar el acceso.
+company  | string | CIF de la empresa para la que trabaja el empleado.
 
 ##### Respuesta
 
