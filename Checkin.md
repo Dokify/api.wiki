@@ -6,7 +6,7 @@
 
 Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
 
-#### Recurso
+### Recurso
 
 El checkin está representado por un objeto `JSON`.
 
@@ -197,17 +197,17 @@ La variable status representa el estado en el que se encuentra el checkin. [Ver 
 
 Devuelve el número de checkins realizados en los centros de trabajo del usuario vinculado.
 
-#### URL
+##### URL
 
 https://dokify.net/app/checkin
 
-#### Parámetros
+##### Parámetros
 
 **count:**  'total' | 'wrongs' | 'valids' - Indica si queremos obtener el número de checkins válidos, no válidos o el total.
 
 **interval** interval_spec ([Ver más](http://php.net/manual/es/dateinterval.construct.php)) - Intervalo de tiempo que queremos que tenga en cuenta para obtener los checkins.
 
-#### Ejemplo Petición
+##### Ejemplo Petición
 
 Queremos obtener el número total de checkins en un día.
 
@@ -217,7 +217,7 @@ Queremos obtener el número total de checkins en un día.
 GET
 https://dokify.net/app/checkin?interval=P1D&count=total
 
-#### Ejemplo Respuesta
+##### Ejemplo Respuesta
 
 HTTP code: `200`
 
@@ -231,17 +231,17 @@ HTTP code: `200`
 
 Realizar un checkin para un empleado perteneciente a una empresa concreta. El checkin se registrará asociado al usuario que está vinculado a la API.
 
-#### URL
+##### URL
 
 https://dokify.net/app/checkin
 
-#### Parámetros
+##### Parámetros
 
 **employee**  DNI del empleado del que queremos registrar el acceso.
 
 **company**  CIF de la empresa para la que trabaja el empleado.
 
-#### Respuesta
+##### Respuesta
 
 Formato: `JSON`
 
@@ -251,7 +251,7 @@ Header: `Location: /app/checkin/:id`
 
 El objeto JSON devuelto representa el checkin registrado, ver [Recurso.] (#recurso)
 
-##### Errores
+**Errores**
 
 Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
 
@@ -261,12 +261,12 @@ Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
 
 - El empleado no pertenece a la empresa indicada
 
-#### Ejemplo Petición
+##### Ejemplo Petición
 
 POST
 https://dokify.net/app/checkin?company=50546166D&employee=79777848W
 
-#### Ejemplo Respuesta
+##### Ejemplo Respuesta
 
 HTTP code: `201`
 
@@ -280,15 +280,15 @@ Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
 Devuelve el recurso `checkin` deseado.
 
-#### URL
+##### URL
 
 https://dokify.net/app/checkin/:id
 
-#### Parámetros
+##### Parámetros
 
 _none_
 
-#### Respuesta
+##### Respuesta
 
 Formato: `JSON`
 
@@ -296,12 +296,12 @@ HTTP code: `200`
 
 Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
-#### Ejemplo Petición
+##### Ejemplo Petición
 
 GET
 https://dokify.net/app/checkin/861713
 
-#### Ejemplo Respuesta
+##### Ejemplo Respuesta
 
 HTTP code: `200`
 
