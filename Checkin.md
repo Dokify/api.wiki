@@ -1,4 +1,5 @@
 [GET/](#get)
+
 [POST/](#post)
 
 Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
