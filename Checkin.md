@@ -205,7 +205,7 @@ https://dokify.net/app/checkin
 
 **count:**  'total' | 'wrongs' | 'valids' - Indica si queremos obtener el número de checkins válidos, no válidos o el total.
 
-**interval** DateInterval ([Ver más](http://php.net/manual/es/class.dateinterval.php)) - Intervalo de tiempo que queremos que tenga en cuenta para obtener los checkins.
+**interval** DateInterval ([Ver más](http://php.net/manual/es/dateinterval.construct.php)) - Intervalo de tiempo que queremos que tenga en cuenta para obtener los checkins.
 
 #### Ejemplo Petición
 
