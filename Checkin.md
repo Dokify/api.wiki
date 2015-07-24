@@ -183,3 +183,38 @@ Ejemplo
 ````
 
 La variable status representa el estado en el que se encuentra el checkin. [Ver más](https://github.com/Dokify/dokify/wiki/checkin-status)
+
+
+```````````
+
+### GET
+
+Devuelve el número de checkins realizados en los centros de trabajo del usuario vinculado.
+
+#### URL
+
+https://dokify.net/app/checkin
+
+#### Parámetros
+
+**count:**  'total' | 'wrongs' | 'valids' - Indica si queremos obtener el número de checkins válidos, no válidos o el total.
+
+**interval** DateInterval ([Ver más](http://php.net/manual/es/class.dateinterval.php)) - Intervalo de tiempo que queremos que tenga en cuenta para obtener los checkins.
+
+#### Ejemplo Petición
+
+Header
+````
+Authorization: TOKENAUTHORIZATION
+````
+
+GET
+https://dokify.net/app/checkin?interval=P1D&count=total
+
+#### Ejemplo Respuesta
+
+HTTP code: `200`
+
+````
+23
+````
