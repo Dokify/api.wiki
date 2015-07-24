@@ -2,9 +2,9 @@ Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un 
 
 | Descripción | Método | Ruta |
 | ---------------------- |:--------------------|:-----|
-| [Listar checkins](#get) | GET | `/checkin`
-| [Crear checkin](#post) | POST | `/checkin`
-| [Recuperar un checkin](#getid) | GET | `/checkin/:id`
+| [Listar checkins](#listar-checkins---get-checkin) | GET | `/checkin`
+| [Crear checkin](#crear-checkin--post-checkin) | POST | `/checkin`
+| [Recuperar un checkin](#recuperar-un-checkin---get-checkinid) | GET | `/checkin/:id`
 
 ### Recurso
 
