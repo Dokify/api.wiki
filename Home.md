@@ -1,1 +1,1 @@
-Welcome to the api wiki!
+API pública [API pública] (https://github.com/Dokify/api/wiki/APIpublica)
