@@ -190,7 +190,7 @@ Ejemplo
 
 -------------------
 
-### GET /
+### Listar checkins - `GET /checkin`
 
 Devuelve el número de checkins realizados en los centros de trabajo del usuario vinculado.
 
@@ -225,7 +225,7 @@ HTTP code: `200`
 
 -----------
 
-### POST /
+### Crear checkin -`POST /checkin`
 
 Realizar un checkin para un empleado perteneciente a una empresa concreta. El checkin se registrará asociado al usuario que está vinculado a la API.
 
@@ -275,7 +275,7 @@ Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
 -----------------------
 
-### GET /:id
+### Recuperar un checkin - `GET /checkin/:id`
 
 Devuelve el recurso `checkin` deseado.
 
