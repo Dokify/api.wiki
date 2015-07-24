@@ -8,7 +8,7 @@ Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un 
 
 ### Recurso
 
-El checkin está representado por un objeto `JSON`.
+El checkin está representado por un objeto `JSON`. La variable status representa el estado en el que se encuentra el checkin. [Ver más](https://github.com/Dokify/api/wiki/Checkin-Status)
 
 Ejemplo
 
@@ -187,9 +187,6 @@ Ejemplo
   "status": 2
 }
 ````
-
-La variable status representa el estado en el que se encuentra el checkin. [Ver más](https://github.com/Dokify/api/wiki/Checkin-Status)
-
 
 -------------------
 
