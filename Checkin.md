@@ -211,6 +211,9 @@ https://dokify.net/app/checkin
 
 Queremos obtener el número total de checkins en un día.
 
+`count=total`
+`interval=P1D`
+
 Header
 ````
 Authorization: TOKENAUTHORIZATION
