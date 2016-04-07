@@ -240,11 +240,6 @@ Nombre  | Tipo | Descripción
 employee  | string | DNI del empleado del que queremos registrar el acceso.
 company  | string | CIF de la empresa para la que trabaja el empleado.
 
-
-Nombre  | Tipo | Descripción
-------- | ---- | -----------
-id  | string | ID del empleado del que queremos registrar el acceso.
-
 ##### Respuesta
 
 Formato: `JSON`
