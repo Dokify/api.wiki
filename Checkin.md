@@ -278,7 +278,7 @@ Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
 ### Crear checkin -`POST /qr/:id`
 
-Realizar un checkin para un empleado utilizando el carnet QR generado por dokify.
+Realizar un checkin para un empleado utilizando el carnet QR generado por dokify. El empleado debe tener todos los documentos válidos para todas las empresas para las que trabaje.
 Una vez hayan pasado 3 minutos la siguiente petición registrará el checkout del empleado.
 
 ##### URL
