@@ -9,7 +9,31 @@ Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un 
 
 ### Listar máquinas - `GET /machine/offline`
 
-Devuelve un listado de las máquinas y los datos más relevantes de cada máquina. 
+Devuelve un listado en formato JSON de las máquinas y los datos más relevantes de cada máquina.
+
+Datos por cada máquina:
+````
+{
+"Id_máquina_dokify":"
+    matrícula,
+    nombre,
+    modelo,
+    nº de serie,
+    acreditado (0 ó 1)
+"
+}
+
+Ejemplo:
+{
+"2745":"
+    4857TGP,
+    Vehiculo comercial,
+    Opel,
+    GH65J4GJ9ASR12G,
+    0
+"
+}
+``````
 
 ##### URL
 
