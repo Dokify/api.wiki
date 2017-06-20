@@ -1,6 +1,6 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Listar empleados](#listar-empleados---get-checkin) | GET | `/machine/offline`
+| [Listar empleados](#listar-empleados---get-checkin) | GET | `/employee/offline`
 
 
 -------------------
