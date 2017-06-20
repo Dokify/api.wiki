@@ -31,7 +31,7 @@ Ejemplo:
 
 ##### URL
 
-https://dokify.net/app/machine/offline
+https://dokify.net/app/employee/offline
 
 ##### Parámetros
 
@@ -41,10 +41,10 @@ void
 
 ##### Ejemplo Petición
 
-Queremos obtener las máquinas de la red de mi empresa, y su estado de acreditación.
+Queremos obtener los empleados de la red de mi empresa, y su estado de acreditación.
 
 GET
-https://dokify.net/app/machine/offline
+https://dokify.net/app/empleado/offline
 
 ##### Ejemplo Respuesta
 
@@ -52,26 +52,15 @@ HTTP code: `200`
 
 ````
 {
-"2745":"
-    4857TGP,
-    Vehiculo comercial,
-    Opel,
-    GH65J4GJ9ASR12G,
+"12":"
+    Ramón García Sánchez,
+    50602315F,
     0
 ",
-"22071":"
-    6258QRT,
-    Grúa,
-    Volvo,
-    132JH798132G8,
-    0
-",
-"23171":"
-    7859OIO,
-    Camión,
-    Volvo,
-    5119FSW,
-    0
+"210":"
+    Juan Perez,
+    50067954J,
+    1
 "
 }
 ````
