@@ -1,5 +1,3 @@
-Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
-
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Listar máquinas](#listar-máuinas---get-checkin) | GET | `/machine/offline`
