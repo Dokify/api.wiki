@@ -5,7 +5,7 @@
 
 -------------------
 
-### Listar empleados - `GET /empleado/offline`
+### Listar empleados - `GET /employee/offline`
 
 Devuelve un listado en formato JSON de los empleados y los datos más relevantes de cada empleado.
 
@@ -44,7 +44,7 @@ void
 Queremos obtener los empleados de la red de mi empresa, y su estado de acreditación.
 
 GET
-https://dokify.net/app/empleado/offline
+https://dokify.net/app/employee/offline
 
 ##### Ejemplo Respuesta
 
