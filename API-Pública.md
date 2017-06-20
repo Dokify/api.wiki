@@ -8,3 +8,5 @@ Authorization: TOKENAUTHORIZATION
 [checkin](https://github.com/Dokify/api/wiki/checkin)
 
 [machine](https://github.com/Dokify/api/wiki/machine)
+
+[employee](https://github.com/Dokify/api/wiki/employee)
