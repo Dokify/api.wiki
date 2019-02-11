@@ -1,27 +1,15 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Crear grupo]() | POST | `/app/group/`
+| [Crear grupo]() | POST | `/app/group`
 | [Estado documentación](#estado-documentación---get-estadodocumentacion) | GET | `/app/group/:group/status`
 
 -------------------
 
 
-### Estado documentación - `GET /app/group/:group/status`
+### Crear grupo - `POST /app/group`
 
-Devuelve un listado en formato JSON con el estado de la documentación del grupo.
+Crear un grupo dentro de la organización de mi empresa.
 
-Datos del estado de la documentación del grupo:
-```json
-{
-    "updated_at": "05/02/2019 13:41:35",
-    "updated_at_time": "1549374095",
-    "timezone": "UTC",
-    "requests_attached": 0,
-    "requests_rejected": 0,
-    "requests_expired": 11,
-    "requests_validated": 59,
-    "requests_pending": 64
-}
 ```
 
 ##### URL
