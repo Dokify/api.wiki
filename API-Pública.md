@@ -10,3 +10,5 @@ Authorization: TOKENAUTHORIZATION
 [machine](https://github.com/Dokify/api/wiki/machine)
 
 [employee](https://github.com/Dokify/api/wiki/employee)
+
+[company](https://github.com/Dokify/api/wiki/company)
