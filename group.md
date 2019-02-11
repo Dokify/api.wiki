@@ -31,6 +31,11 @@ Queremos crear un grupo con nombre 'Centro de Algeciras' en el organizador uid:'
 POST
 https://dokify.net/app/group/
 
+Parámetros form-data
+organization: 3248
+name: Centro de Algeciras
+description: Descripción
+
 ##### Ejemplo Respuesta
 
 HTTP code: `201`
