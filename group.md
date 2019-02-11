@@ -33,7 +33,7 @@ https://dokify.net/app/group/
 
 ##### Ejemplo Respuesta
 
-HTTP code: `200`
+HTTP code: `201`
 
 ```json
 {
