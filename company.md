@@ -1,12 +1,12 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Asignar Grupos](#asignar-grupos---get-empleadooffline) | POST | `/app/company/{CIF}/assign/groups?group[]=ID_GRUPO1&group[]=ID_GRUPO2`
+| [Asignar Grupos](#asignar-grupos---get-empleadooffline) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 
 -------------------
 
 
-### Asignar Grupos - `POST /app/company/{CIF}/assign/groups?group[]=ID_GRUPO1&group[]=ID_GRUPO2`
+### Asignar Grupos - `POST /app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 Devuelve un listado en formato JSON de las asignaciones realizadas que incluye los datos más relevantes de cada asignación.
 
@@ -83,7 +83,7 @@ Datos por cada asignación:
 
 ##### URL
 
-https://dokify.net/app/company/{cif}/assign/groups?group[]={group-id}
+https://dokify.net/app/company/:vat/assign/groups?group[]=:groupId1
 
 ##### Parámetros
 
