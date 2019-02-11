@@ -1,7 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Crear grupo](#crear-grupo---post-appgroup) | POST | `/app/group`
-| [Estado documentación](#estado-documentación---get-estadodocumentacion) | GET | `/app/group/:group/status`
+| [Estado documentación](#estado-documentación---get-appgroupgroupstatus) | GET | `/app/group/:group/status`
 
 -------------------
 
