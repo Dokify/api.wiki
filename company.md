@@ -1,7 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Asignar Grupos](#asignar-grupos---get-empleadooffline) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
-| [Estado de la Contrata](#estado-de-la-contrata) | GET | `/app/company/:vat/status`
+| [Estado de la Contrata](#estadocontrata) | GET | `/app/company/:vat/status`
 | [Anular todos los documentos](#anular-documentos---anular-documentos) | POST | `/app/company/:company/reqtype/reject/all/:comment`
 
 
