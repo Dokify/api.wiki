@@ -1,6 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Asignar Grupos](#asignar-grupos---get-empleadooffline) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Estado de la Contrata](#estado-contrata---estado-contrata) | GET | `/app/company/:vat/status`
 | [Anular todos los documentos](#anular-documentos---anular-documentos) | POST | `/app/company/:company/reqtype/reject/all/:comment`
 
 
@@ -173,6 +174,40 @@ HTTP code: `200`
     "uid": 699893359,
     "has_all_documents_valid": -1
 }]
+````
+
+### Estado de la contrata - `GET /app/company/:vat/status`
+
+Devuelve un listado en formato JSON con el estado de la contrata
+
+Datos por cada asignación:
+```json
+{"status":true}
+```
+
+##### URL
+
+https://dokify.net/app/company/Q4651694D/status
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|string|CIF de la empresa que queremos consultar su estado
+
+##### Ejemplo Petición
+
+Queremos consultar el estado de la contrata con cif `Q4651694D`
+
+POST
+https://dokify.net/app/company/Q4651694D/status
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```json
+{"status":false}
 ````
 
 -------------------
