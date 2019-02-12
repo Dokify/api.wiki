@@ -176,7 +176,7 @@ HTTP code: `200`
 }]
 ````
 
-### Estado de la contrata [estadocontrata] - `GET /app/company/:vat/status`
+### Estado de la contrata - `GET /app/company/:vat/status` {#estadocontrata}
 
 Devuelve un listado en formato JSON con el estado de la contrata
 
