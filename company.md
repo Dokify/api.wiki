@@ -9,6 +9,100 @@
 
 -------------------
 
+<h3 id="crearinvitacion"> Crear invitación empresa - `POST /app/company/invitation/send`</h3>
+
+Crear una invitación para que una empresa trabaje como mi contrata en dokify.
+
+##### URL
+
+https://dokify.net/app/company/invitation/send
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|string|CIF de la empresa que queremos invitar
+email|string|Email de la empresa donde se enviará la invitación
+name|string|Nombre de la empresa
+country|string|Identificador del país de la empresa. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
+
+##### Ejemplo Petición
+
+Queremos invitar a un empresa con los siguientes datos:
+vat: 123457890123
+email: prob2an345do12@correo.es
+name: Empresa prueba
+country: 008
+
+
+POST
+https://dokify.net/app/company/invitation/send
+
+##### Ejemplo Respuesta
+
+HTTP code: `201`
+
+```json
+{
+    "cif": "123457890123",
+    "clients": {},
+    "conf_assigns": "/app/company/invitation/36826/assigns",
+    "conf_clients": "/app/company/invitation/36826/clients",
+    "date": 1549981329,
+    "deadline_date": 1551705729,
+    "editable": true,
+    "email": "prob2an345do12@correo.es",
+    "for": {
+        "name": "email",
+        "value": "prob2an345do12@corre",
+        "title": "prob2an345do12@correo.es"
+    },
+    "instanceof": "signinRequest",
+    "is_external": true,
+    "is_login": true,
+    "kind": [
+        "invitation"
+    ],
+    "locale": "en_GB.utf8",
+    "module": 92,
+    "name": "Empresa prueba",
+    "ok": false,
+    "pending": true,
+    "phone": "",
+    "route": {
+        "name": "company-invitation",
+        "params": {
+            "invitation": 36826
+        }
+    },
+    "status": {
+        "assigns": true,
+        "clients": true,
+        "icon": "pending",
+        "text": "configurar clientes"
+    },
+    "token": "5c62c88196b9b",
+    "type": "invitation",
+    "uid": 36826,
+    "user": {
+        "email": "delmoral_mj@hotmail.com",
+        "name": "PruebaAPI T2app @PruebaAPI",
+        "firstname": "PruebaAPI",
+        "locale": "es_ES.utf8",
+        "short": "PruebaAPI T2app @Pru",
+        "username": "PruebaAPI"
+    },
+    "accepted_date": null,
+    "country": null,
+    "expired_email_date": null,
+    "invited_company": null,
+    "group_assigns": null
+}
+````
+
+-------------------
+
+
 
 ### Asignar Grupos - `POST /app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
