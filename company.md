@@ -1,6 +1,8 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Asignar Grupos](#asignar-grupos---get-empleadooffline) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Anular todos los documentos](#anular-documentos---anular-documentos) | POST | `/app/company/:company/reqtype/reject/all/:comment`
+
 
 
 -------------------
@@ -170,5 +172,721 @@ HTTP code: `200`
     "type": null,
     "uid": 699893359,
     "has_all_documents_valid": -1
+}]
+````
+
+-------------------
+
+
+### Anular todos los documentos - `POST /app/company/:company/reqtype/reject/all/:comment`
+
+Devuelve un listado en formato JSON de los documentos anulados que incluye los datos más relevantes de cada request.
+
+Datos por cada documento anulado:
+```json
+{
+    "uid": 8,
+    "name": "Compromiso de Cumplimiento de PRL",
+    "is_public": null,
+    "requests": [
+...
+        "requesters": ["Empresa", "Dokify Demo"],
+        "status_code": 4,
+        "ok": false,
+        "open": false,
+        "origin": {
+            "activity": null,
+            "address": "C\/ FRAILE 20",
+            "agreement": "Ingenieria y oficinas de estudios t\u00e9cnicos",
+            "alerts": null,
+            "can_access_aki_ldap": null,
+            "can_access_leroy_ldap": null,
+            "can_suggest": null,
+            "checkbox": null,
+            "commercial": "CONSTRUCCIONES ARCHY",
+            "completed": null,
+            "connection": null,
+            "contact": null,
+            "contracts": null,
+            "corporation": {
+                "uid": null
+            },
+            "country": null,
+            "cp": "28020",
+            "env": null,
+            "exports": null,
+            "files_quota": null,
+            "has_own_requirements": null,
+            "has_partner": null,
+            "has_transfer_pending": null,
+            "in_trash": null,
+            "instanceof": "empresa",
+            "invoices_count": null,
+            "is_client": null,
+            "is_contract": null,
+            "is_corporation": false,
+            "is_direct_client": null,
+            "is_login": null,
+            "is_manager": true,
+            "is_own": null,
+            "is_referrer": false,
+            "is_self_controlled": true,
+            "is_validation_partner": false,
+            "kind": {
+                "0": "company",
+                "1": "requestable",
+                "kind": 0,
+                "is_company": true,
+                "is_self_employed": false,
+                "is_temp_agency": false
+            },
+            "labels": null,
+            "legal_rep": "",
+            "license": null,
+            "locale": null,
+            "logo": "https:\/\/d1is4mys2klnrz.cloudfront.net\/2750a068654d44aabfff9751f8846493-1482243552.jpg",
+            "manager": null,
+            "min_app_version": null,
+            "module": null,
+            "name": "Dokify Demo",
+            "network": null,
+            "num_works": null,
+            "num_clients": null,
+            "ok": null,
+            "only_network": null,
+            "prevention_service": "B64076482",
+            "progress": null,
+            "read_only": null,
+            "referrer": null,
+            "referrer_commissions": null,
+            "requests": null,
+            "shortname": "Dokify Demo",
+            "state": {
+                "uid": 28,
+                "name": "Madrid"
+            },
+            "town": [],
+            "type": "company",
+            "uid": 5,
+            "upload_limit": null,
+            "uuid": "company-5",
+            "validation_config": null,
+            "vat": "50546166D",
+            "visible": null,
+            "header_image": "",
+            "has_custom_login": false,
+            "client_to_pay": null,
+            "mutual_insurer": 1,
+            "mutual_insurer_info": null,
+            "license_for_contracts": "0.000",
+            "has_generated_invoice_not_paid": null,
+            "route": {
+                "name": "company",
+                "params": {
+                    "company": 5
+                }
+            },
+            "context": "Empresa"
+        }
+...
+    }
+```
+
+##### URL
+
+https://dokify.net/app/company/93443/reqtype/reject/all/Comentario%20de%20Ejemplo
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+company|string|ID de la empresa que queremos anular su documentación
+comment|string|Comentario mostrado en la aplicación para tener un control sobre la acción realizada.
+
+##### Ejemplo Petición
+
+Queremos anular toda la documentación de la empresa con id `93443`.
+
+POST
+https://dokify.net/app/company/93443/reqtype/reject/all
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```json
+[{
+    "uid": 8,
+    "name": "Compromiso de Cumplimiento de PRL",
+    "is_public": null,
+    "requests": [{
+        "allowed_formats": [],
+        "checked": true,
+        "certification": true,
+        "company_ref": false,
+        "company_ref_names": [],
+        "date_updated": false,
+        "disabled": false,
+        "element": {
+            "activity": "",
+            "address": "C\/Margarita Salas N\u00ba12",
+            "agreement": "",
+            "alerts": 0,
+            "can_access_aki_ldap": false,
+            "can_access_leroy_ldap": false,
+            "can_suggest": false,
+            "checkbox": true,
+            "commercial": "Papelerias G\u00f3mez",
+            "completed": 60,
+            "connection": [1],
+            "contact": {
+                "uid": "435126",
+                "name": "Papeleria",
+                "fullname": "Papeleria G\u00f3mez",
+                "email": "lioba.donoso2@dokify.net",
+                "phone": "459932544",
+                "mobile": "",
+                "language": "es",
+                "locale": "es_ES.utf8"
+            },
+            "contracts": {
+                "companies": {
+                    "src": "\/app\/company\/93443\/counter?type=company"
+                },
+                "employees": {
+                    "src": "\/app\/company\/93443\/counter?type=employee\u0026network=true\u0026contracts=true"
+                },
+                "machines": {
+                    "src": "\/app\/company\/93443\/counter?type=machine\u0026network=true\u0026contracts=true"
+                }
+            },
+            "corporation": {
+                "uid": null
+            },
+            "country": {
+                "uid": 174,
+                "name": "Espa\u00f1a"
+            },
+            "cp": "28919",
+            "env": {
+                "companies": {
+                    "src": "\/app\/company\/93443\/counter?type=company",
+                    "total": 1
+                },
+                "employees": {
+                    "src": "\/app\/company\/93443\/counter?type=employee",
+                    "total": 3
+                },
+                "machines": {
+                    "src": "\/app\/company\/93443\/counter?type=machine",
+                    "total": 1
+                },
+                "docs": {
+                    "pending": 9,
+                    "attached": 0,
+                    "validated": 16,
+                    "expired": 0,
+                    "rejected": 2
+                },
+                "progress": 59.25925925925926,
+                "ok": false
+            },
+            "exports": [],
+            "files_quota": {
+                "used": 0,
+                "total": 52428800
+            },
+            "has_own_requirements": false,
+            "has_partner": false,
+            "has_transfer_pending": false,
+            "in_trash": false,
+            "instanceof": "empresa",
+            "invoices_count": 0,
+            "is_client": false,
+            "is_contract": true,
+            "is_corporation": false,
+            "is_direct_client": false,
+            "is_login": false,
+            "is_manager": false,
+            "is_own": false,
+            "is_referrer": false,
+            "is_self_controlled": true,
+            "is_validation_partner": false,
+            "kind": {
+                "0": "company",
+                "1": "requestable",
+                "kind": 0,
+                "is_company": true,
+                "is_self_employed": false,
+                "is_temp_agency": false
+            },
+            "labels": [],
+            "legal_rep": "",
+            "license": {
+                "duration": 0,
+                "expiration": 0,
+                "is_enterprise": false,
+                "is_free": true,
+                "is_premium": false,
+                "is_temporary": false,
+                "is_renovable": false,
+                "is_expired": false,
+                "item_count": 0,
+                "name": "free",
+                "timestamp": 0,
+                "type": 0,
+                "client_pay": false
+            },
+            "locale": "es_ES.utf8",
+            "logo": false,
+            "manager": {
+                "uid": null
+            },
+            "min_app_version": 2,
+            "module": 1,
+            "name": "Papelerias G\u00f3mez",
+            "network": {
+                "companies": {
+                    "total": null,
+                    "src": "\/app\/company\/93443\/counter?network=true\u0026type=company"
+                },
+                "employees": {
+                    "total": null,
+                    "src": "\/app\/company\/93443\/counter?network=true\u0026type=employee\u0026own=false"
+                },
+                "machines": {
+                    "total": null,
+                    "src": "\/app\/company\/93443\/counter?network=true\u0026type=machine\u0026own=false"
+                }
+            },
+            "num_works": 1,
+            "num_clients": 1,
+            "ok": false,
+            "only_network": {
+                "companies": {
+                    "total": null,
+                    "src": "\/app\/company\/93443\/counter?network=true\u0026type=company"
+                },
+                "employees": {
+                    "total": null,
+                    "src": "\/app\/company\/93443\/counter?network=true\u0026type=employee\u0026own=false\u0026excludeOwn=true"
+                },
+                "machines": {
+                    "total": null,
+                    "src": "\/app\/company\/93443\/counter?network=true\u0026type=machine\u0026own=false\u0026excludeOwn=true"
+                }
+            },
+            "prevention_service": "B64076482",
+            "progress": {
+                "pending": {
+                    "name": "pending",
+                    "percent": 0,
+                    "count": 0,
+                    "total": 5
+                },
+                "attached": {
+                    "name": "attached",
+                    "percent": 0,
+                    "count": 0,
+                    "total": 5
+                },
+                "validated": {
+                    "name": "validated",
+                    "percent": 60,
+                    "count": "3",
+                    "total": 5
+                },
+                "expired": {
+                    "name": "expired",
+                    "percent": 0,
+                    "count": 0,
+                    "total": 5
+                },
+                "rejected": {
+                    "name": "rejected",
+                    "percent": 40,
+                    "count": "2",
+                    "total": 5
+                }
+            },
+            "read_only": false,
+            "referrer": null,
+            "referrer_commissions": null,
+            "requests": {
+                "labels": []
+            },
+            "shortname": "Papelerias G\u00f3mez",
+            "state": {
+                "uid": 46,
+                "name": "Valencia"
+            },
+            "town": {
+                "uid": 6973,
+                "name": "Agullent"
+            },
+            "type": "company",
+            "uid": 93443,
+            "upload_limit": 3145728,
+            "uuid": "company-93443",
+            "validation_config": [],
+            "vat": "U71346753",
+            "visible": true,
+            "header_image": "",
+            "has_custom_login": false,
+            "client_to_pay": null,
+            "mutual_insurer": 4,
+            "mutual_insurer_info": {
+                "uid": "4",
+                "name": "Fremap n\u00ba061",
+                "phone": "900610061"
+            },
+            "license_for_contracts": "0.000",
+            "has_generated_invoice_not_paid": false,
+            "docs": {
+                "pending": 0,
+                "attached": 0,
+                "validated": "3",
+                "expired": 0,
+                "rejected": "2"
+            },
+            "num_requirements": 0,
+            "route": {
+                "name": "company",
+                "params": {
+                    "company": 93443
+                }
+            }
+        },
+        "group_ref": null,
+        "instanceof": "solicituddocumento",
+        "name": "Compromiso de Cumplimiento de PRL (firma) \u0026laquo; Dokify Demo \u0026laquo; Empresa",
+        "nick": "Compromiso de Cumplimiento de PRL (firma)",
+        "requirement": {
+            "active": true,
+            "allowed_formats": [],
+            "company": {
+                "has_partner": true,
+                "is_own": true,
+                "logo": "https:\/\/d1is4mys2klnrz.cloudfront.net\/2750a068654d44aabfff9751f8846493-1482243552.jpg",
+                "name": "Dokify Demo",
+                "type": "company",
+                "uid": "5"
+            },
+            "downloadable": false,
+            "attach_multiple": true,
+            "block_reattach": false,
+            "duration": "0",
+            "grace_period": 0,
+            "example": {
+                "active": true,
+                "allowed_formats": [],
+                "company": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https:\/\/d1is4mys2klnrz.cloudfront.net\/2750a068654d44aabfff9751f8846493-1482243552.jpg",
+                    "name": "Dokify Demo",
+                    "type": "company",
+                    "uid": "5"
+                },
+                "downloadable": false,
+                "attach_multiple": true,
+                "block_reattach": false,
+                "duration": "0",
+                "grace_period": 0,
+                "example": null,
+                "expiration_conf": "0",
+                "handler_companies": [{
+                    "uid": "5"
+                }],
+                "in_trash": false,
+                "instanceof": "documento_atributo",
+                "is_certification": false,
+                "is_downloadable": true,
+                "is_own": true,
+                "kinds": [],
+                "level1": true,
+                "level2": true,
+                "level3": true,
+                "level4": true,
+                "mandatory": true,
+                "manual_expiring": false,
+                "multiple": false,
+                "name": "Compromiso de Cumplimiento de PRL (documento ejemplo)",
+                "origin": {
+                    "uid": "5",
+                    "type": "company",
+                    "route": {
+                        "name": "company",
+                        "params": {
+                            "company": "5"
+                        }
+                    },
+                    "instanceof": "empresa",
+                    "name": "Dokify Demo",
+                    "logo": "https:\/\/d1is4mys2klnrz.cloudfront.net\/2750a068654d44aabfff9751f8846493-1482243552.jpg",
+                    "context": "Empresa"
+                },
+                "parent": false,
+                "reference": {
+                    "type": "0",
+                    "company": false,
+                    "chain": false,
+                    "contracts": false,
+                    "none": true
+                },
+                "replicate": 0,
+                "requirement_type": {
+                    "uid": 8
+                },
+                "route": {
+                    "name": "requirement",
+                    "params": {
+                        "requirement": "84306"
+                    }
+                },
+                "target": "company",
+                "type": "requirement",
+                "uid": "84306",
+                "upload_type": 0,
+                "validation_criteria": "",
+                "can_have_attachment": true
+            },
+            "expiration_conf": "0",
+            "handler_companies": [{
+                "uid": "5"
+            }],
+            "in_trash": false,
+            "instanceof": "documento_atributo",
+            "is_certification": true,
+            "is_downloadable": false,
+            "is_own": true,
+            "kinds": [],
+            "level1": true,
+            "level2": true,
+            "level3": true,
+            "level4": true,
+            "mandatory": true,
+            "manual_expiring": false,
+            "multiple": false,
+            "name": "Compromiso de Cumplimiento de PRL (firma)",
+            "origin": {
+                "uid": "5",
+                "type": "company",
+                "route": {
+                    "name": "company",
+                    "params": {
+                        "company": "5"
+                    }
+                },
+                "instanceof": "empresa",
+                "name": "Dokify Demo",
+                "logo": "https:\/\/d1is4mys2klnrz.cloudfront.net\/2750a068654d44aabfff9751f8846493-1482243552.jpg",
+                "context": "Empresa"
+            },
+            "parent": false,
+            "reference": {
+                "type": "0",
+                "company": false,
+                "chain": false,
+                "contracts": false,
+                "none": true
+            },
+            "replicate": 0,
+            "requirement_type": {
+                "uid": 8
+            },
+            "route": {
+                "name": "requirement",
+                "params": {
+                    "requirement": "84307"
+                }
+            },
+            "target": "company",
+            "type": "requirement",
+            "uid": "84307",
+            "upload_type": 1,
+            "validation_criteria": "",
+            "can_have_attachment": true
+        },
+        "requesters": ["Empresa", "Dokify Demo"],
+        "status_code": 4,
+        "ok": false,
+        "open": false,
+        "origin": {
+            "activity": null,
+            "address": "C\/ FRAILE 20",
+            "agreement": "Ingenieria y oficinas de estudios t\u00e9cnicos",
+            "alerts": null,
+            "can_access_aki_ldap": null,
+            "can_access_leroy_ldap": null,
+            "can_suggest": null,
+            "checkbox": null,
+            "commercial": "CONSTRUCCIONES ARCHY",
+            "completed": null,
+            "connection": null,
+            "contact": null,
+            "contracts": null,
+            "corporation": {
+                "uid": null
+            },
+            "country": null,
+            "cp": "28020",
+            "env": null,
+            "exports": null,
+            "files_quota": null,
+            "has_own_requirements": null,
+            "has_partner": null,
+            "has_transfer_pending": null,
+            "in_trash": null,
+            "instanceof": "empresa",
+            "invoices_count": null,
+            "is_client": null,
+            "is_contract": null,
+            "is_corporation": false,
+            "is_direct_client": null,
+            "is_login": null,
+            "is_manager": true,
+            "is_own": null,
+            "is_referrer": false,
+            "is_self_controlled": true,
+            "is_validation_partner": false,
+            "kind": {
+                "0": "company",
+                "1": "requestable",
+                "kind": 0,
+                "is_company": true,
+                "is_self_employed": false,
+                "is_temp_agency": false
+            },
+            "labels": null,
+            "legal_rep": "",
+            "license": null,
+            "locale": null,
+            "logo": "https:\/\/d1is4mys2klnrz.cloudfront.net\/2750a068654d44aabfff9751f8846493-1482243552.jpg",
+            "manager": null,
+            "min_app_version": null,
+            "module": null,
+            "name": "Dokify Demo",
+            "network": null,
+            "num_works": null,
+            "num_clients": null,
+            "ok": null,
+            "only_network": null,
+            "prevention_service": "B64076482",
+            "progress": null,
+            "read_only": null,
+            "referrer": null,
+            "referrer_commissions": null,
+            "requests": null,
+            "shortname": "Dokify Demo",
+            "state": {
+                "uid": 28,
+                "name": "Madrid"
+            },
+            "town": [],
+            "type": "company",
+            "uid": 5,
+            "upload_limit": null,
+            "uuid": "company-5",
+            "validation_config": null,
+            "vat": "50546166D",
+            "visible": null,
+            "header_image": "",
+            "has_custom_login": false,
+            "client_to_pay": null,
+            "mutual_insurer": 1,
+            "mutual_insurer_info": null,
+            "license_for_contracts": "0.000",
+            "has_generated_invoice_not_paid": null,
+            "route": {
+                "name": "company",
+                "params": {
+                    "company": 5
+                }
+            },
+            "context": "Empresa"
+        },
+        "origin_is_handler": true,
+        "route": {
+            "name": "request",
+            "params": {
+                "request": "1886104264"
+            }
+        },
+        "short": "Dokify Demo \u0026laquo; Empresa",
+        "trash": false,
+        "type": "request",
+        "uid": "1886104264",
+        "uuid": "request-1886104264",
+        "criteria": "",
+        "class": "rejected",
+        "status": "Anulado",
+        "load": "obligatorio",
+        "manual_conf_expiring": false,
+        "duration": false,
+        "grace_period": 0,
+        "auto_organization": false,
+        "extra_info": false,
+        "attach_multiple": true,
+        "attachment": {
+            "can_preview": true,
+            "can_urgent": false,
+            "date": "02\/02\/2019",
+            "date_updated": false,
+            "delayed_status": false,
+            "expire": false,
+            "expire_timestamp": 0,
+            "fileId": "5c589ced8a46c059742600",
+            "full_valid": false,
+            "has_validation": false,
+            "hexcolor": "",
+            "is_near_expire": false,
+            "is_near_reject": false,
+            "is_renovation": false,
+            "is_urgent": false,
+            "load": "04\/02\/2019",
+            "name": "Compromiso de Cumplimiento de PRL (documento ejemplo).html",
+            "request": {
+                "uid": "1886104264",
+                "name": "Compromiso de Cumplimiento de PRL (firma) \u0026laquo; Dokify Demo \u0026laquo; Empresa"
+            },
+            "requestable": {
+                "type": "company"
+            },
+            "requestString": "Dokify Demo \u0026laquo; Empresa",
+            "requirement": {
+                "alias": "Compromiso de Cumplimiento de PRL (firma)",
+                "allowed_formats": null,
+                "attach_multiple": true,
+                "block_reattach": false,
+                "auto_organization": null,
+                "duration": null,
+                "grace_period": 0,
+                "manual_conf_expiring": null,
+                "manual_expiring": false,
+                "origin": null,
+                "handler_companies": null,
+                "origin_is_handler": null,
+                "owner": null,
+                "route": null,
+                "target": "1",
+                "type": "requirement",
+                "uid": 84307,
+                "uuid": "requirement-84307"
+            },
+            "reviewed": false,
+            "reviews": [],
+            "status": 4,
+            "type": "attachment",
+            "uid": 2726260,
+            "update": 1549968832,
+            "uuid": "attachment-2726260",
+            "uploaded_at": 1549311213
+        },
+        "can_preview": true,
+        "can_urgent": false,
+        "urgent": false,
+        "fileid": "5c589ced8a46c059742600"
+    }]
 }]
 ````
