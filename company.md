@@ -26,16 +26,8 @@ email|string|Email de la empresa donde se enviará la invitación
 name|string|Nombre de la empresa
 country|string|Identificador del país de la empresa. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
 
-Datos más relevantes en la respuesta:
 
-**pending** (boolean): Si la invitación está 'pending' quiere decir que no se ha enviado y falta configuración que es necesario hacer desde dokify. Esto solo sucede cuando la empresa cliente (en este caso vosotros) tiene que hacer ciertas acciones para poder invitar. En vuestro caso no es necesaria configuración de momento, en cualquier caso, si hubiera algún problema, es algo que podéis hablar con mis compañeros de implantación.
-
-**is_external** (boolean): Indica si la empresa no está registrada en dokify y tiene que completar el registro introduciendo sus datos. Si no es external, quiere decir que la empresa ya estaba registrada en dokify y simplemente tiene que aceptar una notificación interna para crear la relación con vuestra empresa. Si es una invitación externa también enviamos un email donde peuden aceptar la solicitud directamente.
-
-
-**deadline_date** (timestamp) :Fecha en formato timestamp que indica el tiempo límite de la empresa invitada para contestar, este dato se le comunica a la empresa en el email para que lo tenga en cuenta.
-
-##### Ejemplo Petición
+#### Ejemplo Petición
 
 Queremos invitar a un empresa con los siguientes datos:
 
@@ -109,6 +101,15 @@ HTTP code: `201`
     "group_assigns": null
 }
 ````
+
+Datos más relevantes en la respuesta:
+
+**pending** (boolean): Si la invitación está 'pending' quiere decir que no se ha enviado y falta configuración que es necesario hacer desde dokify. Esto solo sucede cuando la empresa cliente (en este caso vosotros) tiene que hacer ciertas acciones para poder invitar. En vuestro caso no es necesaria configuración de momento, en cualquier caso, si hubiera algún problema, es algo que podéis hablar con mis compañeros de implantación.
+
+**is_external** (boolean): Indica si la empresa no está registrada en dokify y tiene que completar el registro introduciendo sus datos. Si no es external, quiere decir que la empresa ya estaba registrada en dokify y simplemente tiene que aceptar una notificación interna para crear la relación con vuestra empresa. Si es una invitación externa también enviamos un email donde peuden aceptar la solicitud directamente.
+
+
+**deadline_date** (timestamp): Fecha en formato timestamp que indica el tiempo límite de la empresa invitada para contestar, este dato se le comunica a la empresa en el email para que lo tenga en cuenta.
 
 -------------------
 
