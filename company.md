@@ -3,7 +3,7 @@
 | [Crear invitación empresa]() | POST | `/app/company/invitation/send`
 | [Asignar Grupos](#asignar-grupos---post-appcompanyvatassigngroupsgroupgroupid1groupgroupid2) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Estado de la Contrata](#-estado-de-la-contrata---get-appcompanyvatstatus) | GET | `/app/company/:vat/status`
-| [Anular todos los documentos](#anular-todos-los-documentos---post-appcompanycompanyreqtyperejectallcomment) | POST | `/app/company/:company/reqtype/reject/all/:comment`
+| [Anular todos los documentos](#anular-todos-los-documentos---post-appcompanycompanyreqtyperejectallcomment) | POST | `/app/company/:vat/reqtype/reject/all`
 
 
 
@@ -319,7 +319,7 @@ HTTP code: `200`
 -------------------
 
 
-### Anular todos los documentos - `POST /app/company/:company/reqtype/reject/all/:comment`
+### Anular todos los documentos - `POST /app/company/:vat/reqtype/reject/all/`
 
 Devuelve un listado en formato JSON de los documentos anulados que incluye los datos más relevantes de cada request.
 
@@ -435,21 +435,21 @@ Datos por cada documento anulado:
 
 ##### URL
 
-https://dokify.net/app/company/93443/reqtype/reject/all/Comentario%20de%20Ejemplo
+https://dokify.net/app/company/Q3464627C/reqtype/reject/all?comment=Comentario%20de%20Ejemplo
 
 ##### Parámetros
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-company|string|ID de la empresa que queremos anular su documentación
-comment|string|Comentario mostrado en la aplicación para tener un control sobre la acción realizada.
+vat|string|CIF de la empresa que queremos anular su documentación
+comment|string|[opcional] Comentario mostrado en la aplicación para tener un control sobre la acción realizada.
 
 ##### Ejemplo Petición
 
 Queremos anular toda la documentación de la empresa con id `93443`.
 
 POST
-https://dokify.net/app/company/93443/reqtype/reject/all
+https://dokify.net/app/company/Q3464627C/reqtype/reject/all
 
 ##### Ejemplo Respuesta
 
