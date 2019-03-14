@@ -2,7 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Crear grupo](#crear-grupo---post-appgroup) | POST | `/app/group`
 | [Estado documentación](#estado-documentación---get-appgroupgroupstatus) | GET | `/app/group/:group/status`
-| [Estado documentación para una empresa](#estado-documentación-para-una-empresa--get-appgroupgrouprequestscompanyvat) | GET | `/app/group/:group/requests/company/:vat/status`
+| [Estado documentación para una empresa](#estado-documentación-para-una-empresa--get-appgroupgrouprequestscompanyvatstatus) | GET | `/app/group/:group/requests/company/:vat/status`
 
 -------------------
 
