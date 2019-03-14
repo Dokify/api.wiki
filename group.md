@@ -2,7 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Crear grupo](#crear-grupo---post-appgroup) | POST | `/app/group`
 | [Estado documentación](#estado-documentación---get-appgroupgroupstatus) | GET | `/app/group/:group/status`
-| [Estado documentación para una empresa](#estado-documentación-para-una-empresa--get-appgroupgrouprequestscompanyvat) | GET | `/app/group/:group/requests/company/:vat`
+| [Estado documentación para una empresa](#estado-documentación-para-una-empresa--get-appgroupgrouprequestscompanyvat) | GET | `/app/group/:group/requests/company/:vat/status`
 
 -------------------
 
@@ -151,7 +151,7 @@ HTTP code: `200`
 -------------------
 
 
-### Estado documentación para una empresa- `GET /app/group/:group/requests/company/:vat`
+### Estado documentación para una empresa- `GET /app/group/:group/requests/company/:vat/status`
 
 Devuelve un listado en formato JSON con el estado de la documentación del grupo.
 
@@ -169,7 +169,7 @@ Datos del estado de la documentación del grupo:
 
 ##### URL
 
-https://dokify.net/app/group/:group/requests/company/:vat
+https://dokify.net/app/group/:group/requests/company/:vat/status
 
 ##### Parámetros
 
@@ -183,7 +183,7 @@ vat|string|CIF de la empresa que queremos consultar
 Queremos consultar el estado de la documentación del grupo con id `68752`.
 
 GET
-https://dokify.net/app/group/68752/requests/company/B123456789
+https://dokify.net/app/group/68752/requests/company/B123456789/status
 
 ##### Ejemplo Respuesta
 
