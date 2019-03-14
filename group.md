@@ -2,6 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Crear grupo](#crear-grupo---post-appgroup) | POST | `/app/group`
 | [Estado documentación](#estado-documentación---get-appgroupgroupstatus) | GET | `/app/group/:group/status`
+| [Estado documentación para una empresa](#estado-documentación---get-appgroupgroupstatus) | GET | `/app/group/:group/requests/company/:vat`
 
 -------------------
 
@@ -144,5 +145,57 @@ HTTP code: `200`
     "requests_expired": 11,
     "requests_validated": 59,
     "requests_pending": 64
+}
+````
+
+-------------------
+
+
+### Estado documentación para una empresa- `GET /app/group/:group/requests/company/:vat`
+
+Devuelve un listado en formato JSON con el estado de la documentación del grupo.
+
+Datos del estado de la documentación del grupo:
+```json
+{
+    "requests_attached": 4,
+    "requests_rejected": 3,
+    "requests_expired": 1,
+    "requests_validated": 10,
+    "requests_pending": 11,
+    "ok": 0
+}
+```
+
+##### URL
+
+https://dokify.net/app/group/:group/requests/company/:vat
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+group|string|Id del grupo que queremos consultar
+vat|string|CIF de la empresa que queremos consultar
+
+##### Ejemplo Petición
+
+Queremos consultar el estado de la documentación del grupo con id `68752`.
+
+GET
+https://dokify.net/app/group/68752/requests/company/B123456789
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```json
+{
+    "requests_attached": 0,
+    "requests_rejected": 0,
+    "requests_expired": 0,
+    "requests_validated": 10,
+    "requests_pending": 0,
+    "ok": 1
 }
 ````
