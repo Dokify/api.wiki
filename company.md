@@ -1,6 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Crear invitación empresa](#-crear-invitación-empresa---post-appcompanyinvitationsend) | POST | `/app/company/invitation/send`
+ [Listar grupos](#-crear-invitación-empresa---post-appcompanyinvitationsend) | GET | `/app/company/groups/list`
 | [Asignar Grupos](#asignar-grupos---post-appcompanyvatassigngroupsgroupgroupid1groupgroupid2) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Estado de la Contrata](#-estado-de-la-contrata---get-appcompanyvatstatus) | GET | `/app/company/:vat/status`
 | [Anular todos los documentos](#anular-todos-los-documentos---post-appcompanyvatreqtyperejectall) | POST | `/app/company/:vat/reqtype/reject/all`
@@ -110,6 +111,215 @@ Datos más relevantes en la respuesta:
 
 
 **deadline_date** (timestamp): Fecha en formato timestamp que indica el tiempo límite de la empresa invitada para contestar, este dato se le comunica a la empresa en el email para que lo tenga en cuenta.
+
+-------------------
+
+
+
+### Listar Grupos - `POST /app/company/groups/list`
+
+Devuelve un listado en formato JSON de los grupos de la empresa, cada grupo incluye los datos más relevantes
+
+Datos por cada grupo:
+```json
+{
+    "active": true,
+    "can_access_folders": null,
+    "category": false,
+    "company": null,
+    "coordinator": null,
+    "has_client_relation": null,
+    "related_client": null,
+    "description": "",
+    "instanceof": null,
+    "is_own": null,
+    "kind": null,
+    "login_is_coordinator": null,
+    "module": null,
+    "name": "ENVIO A DOMICILIO",
+    "num_companies": null,
+    "num_employees": null,
+    "num_machines": null,
+    "organization": {
+        "category": null,
+        "company": null,
+        "instanceof": "agrupamiento",
+        "name": "PUESTOS DE TRABAJO",
+        "route": {
+            "name": "organization",
+            "params": {
+                "organization": 961
+            }
+        },
+        "type": "organization",
+        "uid": 961,
+        "hierarchy": null,
+        "mandatory": null,
+        "readonly": null,
+        "has_client_relation": false
+    },
+    "route": null,
+    "type": "group",
+    "uid": 42871,
+    "uuid": null,
+    "can_edit_address": false,
+    "can_edit_duration": false,
+    "start_date": null,
+    "end_date": null,
+    "about_expire_email_date": null,
+    "expired_email_date": null,
+    "completed_percentage": 0,
+    "address": "",
+    "requests_attached": "1",
+    "requests_rejected": "2",
+    "requests_expired": "29",
+    "requests_validated": "635",
+    "requests_pending": "29",
+    "docs_status_updated_at": {
+        "date": "2018-10-16 12:19:31.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
+    }
+}
+```
+
+##### URL
+
+https://dokify.net/app/company/groups/list
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+organization|int|[opcional] Id del organizador por el que queremos filtrar
+
+##### Ejemplo Petición
+
+GET https://dokify.net/app/company/groups/list?organization=961
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```json
+[{
+    "active": true,
+    "can_access_folders": null,
+    "category": false,
+    "company": null,
+    "coordinator": null,
+    "has_client_relation": null,
+    "related_client": null,
+    "description": "",
+    "instanceof": null,
+    "is_own": null,
+    "kind": null,
+    "login_is_coordinator": null,
+    "module": null,
+    "name": "ENVIO A DOMICILIO",
+    "num_companies": null,
+    "num_employees": null,
+    "num_machines": null,
+    "organization": {
+        "category": null,
+        "company": null,
+        "instanceof": "agrupamiento",
+        "name": "PUESTOS DE TRABAJO",
+        "route": {
+            "name": "organization",
+            "params": {
+                "organization": 961
+            }
+        },
+        "type": "organization",
+        "uid": 961,
+        "hierarchy": null,
+        "mandatory": null,
+        "readonly": null,
+        "has_client_relation": false
+    },
+    "route": null,
+    "type": "group",
+    "uid": 42871,
+    "uuid": null,
+    "can_edit_address": false,
+    "can_edit_duration": false,
+    "start_date": null,
+    "end_date": null,
+    "about_expire_email_date": null,
+    "expired_email_date": null,
+    "completed_percentage": 0,
+    "address": "",
+    "requests_attached": "1",
+    "requests_rejected": "2",
+    "requests_expired": "29",
+    "requests_validated": "635",
+    "requests_pending": "29",
+    "docs_status_updated_at": {
+        "date": "2018-10-16 12:19:31.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
+    }
+}, {
+    "active": true,
+    "can_access_folders": null,
+    "category": false,
+    "company": null,
+    "coordinator": null,
+    "has_client_relation": null,
+    "related_client": null,
+    "description": null,
+    "instanceof": null,
+    "is_own": null,
+    "kind": null,
+    "login_is_coordinator": null,
+    "module": null,
+    "name": "FONTANERO\/A",
+    "num_companies": null,
+    "num_employees": null,
+    "num_machines": null,
+    "organization": {
+        "category": null,
+        "company": null,
+        "instanceof": "agrupamiento",
+        "name": "PUESTOS DE TRABAJO",
+        "route": {
+            "name": "organization",
+            "params": {
+                "organization": 961
+            }
+        },
+        "type": "organization",
+        "uid": 961,
+        "hierarchy": null,
+        "mandatory": null,
+        "readonly": null,
+        "has_client_relation": false
+    },
+    "route": null,
+    "type": "group",
+    "uid": 42881,
+    "uuid": null,
+    "can_edit_address": false,
+    "can_edit_duration": false,
+    "start_date": null,
+    "end_date": null,
+    "about_expire_email_date": null,
+    "expired_email_date": null,
+    "completed_percentage": 0,
+    "address": "",
+    "requests_attached": "0",
+    "requests_rejected": "11",
+    "requests_expired": "114",
+    "requests_validated": "1533",
+    "requests_pending": "28",
+    "docs_status_updated_at": {
+        "date": "2018-10-16 21:08:57.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
+    }
+}]
+```
 
 -------------------
 
