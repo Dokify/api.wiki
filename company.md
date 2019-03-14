@@ -1,7 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Crear invitación empresa]() | POST | `/app/company/invitation/send`
-| [Asignar Grupos](#asignar-grupos---post-appcompanyvatassigngroupsgroupgroupid1groupgroupid2) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Asignar Grupos](#-crear-invitación-empresa---post-appcompanyinvitationsend) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Estado de la Contrata](#-estado-de-la-contrata---get-appcompanyvatstatus) | GET | `/app/company/:vat/status`
 | [Anular todos los documentos](#anular-todos-los-documentos---post-appcompanyvatreqtyperejectall) | POST | `/app/company/:vat/reqtype/reject/all`
 
