@@ -26,6 +26,8 @@ vat|string|CIF de la empresa que queremos invitar
 email|string|Email de la empresa donde se enviará la invitación
 name|string|Nombre de la empresa
 country|string|Identificador del país de la empresa. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
+phone|string|[opcional] Teléfono de la empresa invitada
+
 
 
 #### Ejemplo Petición
