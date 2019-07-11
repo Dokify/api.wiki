@@ -38,6 +38,7 @@ Queremos invitar a un empresa con los siguientes datos:
 - email: prob2an345do12@correo.es
 - name: Empresa prueba
 - country: 008
+- phone: 916166666
 
 
 POST
@@ -73,7 +74,7 @@ HTTP code: `201`
     "name": "Empresa prueba",
     "ok": false,
     "pending": true,
-    "phone": "",
+    "phone": "916166666",
     "route": {
         "name": "company-invitation",
         "params": {
