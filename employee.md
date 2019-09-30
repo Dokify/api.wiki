@@ -6,7 +6,7 @@
 
 -------------------
 
-### Listar empleados - `GET /employee/offline`
+### Listar empleados - `GET /employee/offline`<a id="status-empleado" />
 
 Devuelve un listado en formato JSON de los empleados y los datos más relevantes de cada empleado.
 
