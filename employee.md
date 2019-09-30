@@ -1,7 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Listar empleados](#listar-empleados---get-empleadooffline) | GET | `/employee/offline`
-| [Status empleado][#status-empleado) | GET | `employee/:vat/status`
+| [Status empleado](#status-empleado) | GET | `employee/:vat/status`
 
 
 -------------------
