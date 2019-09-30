@@ -1,6 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Listar máquinas](#listar-máuinas---get-checkin) | GET | `/machine/offline`
+| [Status máquina](#status-maquina) | GET | `/machine/:vat/status`
 
 
 -------------------
@@ -80,3 +81,30 @@ HTTP code: `200`
 }
 ````
 
+-------------------
+
+### Status máquina - `GET /machine/:vat/status` <a id="status-maquina" />
+
+Devuelve, en formato JSON, el estado de la documentación de la máquina.
+
+##### URL
+
+https://dokify.net/app/machine/6305-HSW/status
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | Matrícula de la máquina
+
+##### Ejemplo Petición
+
+Se desea consultar el estado de la documentación de la máquina con matrícula `6305-HSW`
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
+{"status":false}
+```
