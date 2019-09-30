@@ -6,7 +6,7 @@
 
 -------------------
 
-### Listar empleados - `GET /employee/offline`<a id="status-empleado" />
+### Listar empleados - `GET /employee/offline`
 
 Devuelve un listado en formato JSON de los empleados y los datos más relevantes de cada empleado.
 
@@ -69,6 +69,7 @@ HTTP code: `200`
 -------------------
 
 ### Status empleado - `GET /employee/:vat/status` <a id="status-empleado" />
+
 
 Devuelve, en formato JSON, el estado de la documentación del empleado.
 
