@@ -1,6 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Listar empleados](#listar-empleados---get-empleadooffline) | GET | `/employee/offline`
+| [Status empleado][#status-empleado) | GET | `employee/:vat/status`
 
 
 -------------------
@@ -65,3 +66,30 @@ HTTP code: `200`
 }
 ````
 
+-------------------
+
+### Status empleado - `GET /employee/:vat/status` <a id="status-empleado" />
+
+Devuelve, en formato JSON, el estado de la documentación del empleado.
+
+##### URL
+
+https://dokify.net/app/employee/02880109A/status
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | DNI del empleado
+
+##### Ejemplo Petición
+
+Se desea consultar el estado de la documentación del empleado con dni `02880109A`
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
+{"status":false}
+```
