@@ -2,6 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Listar máquinas](#listar-máuinas---get-checkin) | GET | `/machine/offline`
 | [Status máquina](#status-maquina) | GET | `/machine/:vat/status`
+| [Listar asignaciones](#asignacion-maquina) | GET | `machine/:vat/assignments` 
 
 
 -------------------
@@ -107,4 +108,31 @@ HTTP code: `200`
 
 ```
 {"status":false}
+```
+
+-------------------
+
+### Asignaciones de la máquina - `GET /machine/:vat/assignments` <a id="asignacion-maquina" />
+
+Devuelve, en formato JSON, las asignaciones que tiene la máquina.
+
+##### URL
+
+https://dokify.net/app/machine/1136-FLZ/assignments
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | Matricula de la máquina
+
+##### Ejemplo Petición
+
+Se desea consultar el estado de la documentación de la máquina con matrícula `1136-FLZ`
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
 ```
