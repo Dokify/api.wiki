@@ -128,7 +128,7 @@ vat | string | Matrícula de la máquina
 
 ##### Ejemplo Petición
 
-Se desea consultar el estado de la documentación de la máquina con matrícula `1136-FLZ`
+Se desea consultar el listado de asignaciones que tiene la máquina con matrícula `1136-FLZ`.
 
 ##### Ejemplo Respuesta
 
