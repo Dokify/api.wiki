@@ -113,7 +113,7 @@ vat | string | DNI del empleado
 
 ##### Ejemplo Petición
 
-Se desea consultar el estado de la documentación del empleado con dni `02880109A`
+Se desea consultar el listado de las asignaciones que tiene el empleado con dni `02880109A`.
 
 ##### Ejemplo Respuesta
 
