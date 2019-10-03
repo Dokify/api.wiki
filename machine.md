@@ -124,7 +124,7 @@ https://dokify.net/app/machine/1136-FLZ/assignments
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-vat | string | Matricula de la máquina
+vat | string | Matrícula de la máquina
 
 ##### Ejemplo Petición
 
