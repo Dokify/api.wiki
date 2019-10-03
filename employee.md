@@ -2,7 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Listar empleados](#listar-empleados---get-empleadooffline) | GET | `/employee/offline`
 | [Status empleado](#status-empleado) | GET | `employee/:vat/status`
-| [Listar asignaciones] (#asignacion-empleado) | GET | `employee/:vat/assignments` 
+| [Listar asignaciones](#asignacion-empleado) | GET | `employee/:vat/assignments` 
 
 
 -------------------
