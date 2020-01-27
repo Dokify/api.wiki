@@ -10,7 +10,7 @@ Status de checkin:
 
 **4** - _Inaccesible_ - El usuario no tiene acceso al empleado.
 
-**8** - _Rechazado_ - Alguna empresa de la cadena de contratación no tiene los documentos validados.
+**8** - _Rechazado cadena contratación_ - Alguna empresa de la cadena de contratación no tiene los documentos validados.
 
 **20** - _Timeout_ - El empleado ha excedido el tiempo límite en el centro y se ha realizado un checkout automático.
 
