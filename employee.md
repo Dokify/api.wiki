@@ -362,7 +362,7 @@ https://dokify.net/app/employee
 
 HTTP code: `201`
 
-```json
+````json
 {
     "firstname": "Pepe",
     "surname": "Pérez",
@@ -380,6 +380,7 @@ HTTP code: `201`
 Datos más relevantes en la respuesta:
 
 **kind** (string): Podrá tener uno de estos 4 valores:
+
     - "new": Si es el empelado es nuevo en el sistema.
     - "restore": Si estaba en la papelera de mi empresa y no estaba activo en ninguna otra empresa.
     - "transfer": Si el empleado ya existe en el sistema.
