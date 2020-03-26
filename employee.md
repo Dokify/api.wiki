@@ -381,10 +381,10 @@ Datos más relevantes en la respuesta:
 
 **kind** (string): Podrá tener uno de estos 4 valores:
 
-    - "new": Si es el empelado es nuevo en el sistema.
-    - "restore": Si estaba en la papelera de mi empresa y no estaba activo en ninguna otra empresa.
-    - "transfer": Si el empleado ya existe en el sistema.
-    - "own": Si este empleado ya estaba activo en mi empresa.
+- "new": Si es el empelado es nuevo en el sistema.
+- "restore": Si estaba en la papelera de mi empresa y no estaba activo en ninguna otra empresa.
+- "transfer": Si el empleado ya existe en el sistema.
+- "own": Si este empleado ya estaba activo en mi empresa.
 
 **pending** (boolean): Si el empleado aún no está disponible porque se ha solicitado la transferencia a otra empresa vendrá con el valor 'true'.
 
