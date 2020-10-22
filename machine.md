@@ -3,7 +3,7 @@
 | [Listar máquinas](#listar-máuinas---get-checkin) | GET | `/machine/offline`
 | [Status máquina](#status-maquina) | GET | `/machine/:vat/status`
 | [Listar asignaciones](#asignacion-maquina) | GET | `machine/:vat/assignments` 
-| [Info/Datos asociados](#datos-asociados) | GET | `machine/:vat/info` 
+| [Información](#datos-asociados) | GET | `machine/:vat/info` 
 
 
 -------------------
