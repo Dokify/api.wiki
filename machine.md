@@ -172,7 +172,7 @@ HTTP code: `200`
    "uid":89505,
    "uuid":"machine-89505",
    "extra_data":{
-      "Declaración de conformidad CE\/Adecuación R.D. 1215\/97":{
+      "Declaración de conformidad CE/Adecuación R.D. 1215/97":{
          "VESTAS EÓLICA, SAU":{
             "Puente grúa":{
                "da001":"4",
