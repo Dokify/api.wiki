@@ -3,6 +3,7 @@
 | [Listar máquinas](#listar-máuinas---get-checkin) | GET | `/machine/offline`
 | [Status máquina](#status-maquina) | GET | `/machine/:vat/status`
 | [Listar asignaciones](#asignacion-maquina) | GET | `machine/:vat/assignments` 
+| [Info/Datos asociados](#datos-asociados) | GET | `machine/:vat/info` 
 
 
 -------------------
@@ -135,4 +136,57 @@ Se desea consultar el listado de asignaciones que tiene la máquina con matrícu
 HTTP code: `200`
 
 ```
+```
+
+-------------------
+
+### Información de máquina - `GET /machine/:vat/info` <a id="datos-asociados" />
+
+Devuelve, en formato JSON, la información de la máquina, incluídos los datos asociados a los anexos.
+
+##### URL
+
+https://dokify.net/app/machine/12345ZXC/info
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | Matrícula de la máquina
+
+##### Ejemplo Petición
+
+Se desea consultar la información de la máquina con matrícula `1136-FLZ`.
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
+{
+   "model":"asdfqwer123",
+   "name":"MAQUINA DE EJEMPLO",
+   "plate":"12345ZXC",
+   "serial":"qwerasdf123",
+   "type":"machine",
+   "uid":89505,
+   "uuid":"machine-89505",
+   "extra_data":{
+      "Declaración de conformidad CE\/Adecuación R.D. 1215\/97":{
+         "VESTAS EÓLICA, SAU":{
+            "Puente grúa":{
+               "da001":"4",
+               "da002":"5"
+            }
+         },
+         "DHL EXEL SUPPLY CHAIN SPAIN SLU":{
+            "APILADOR":{
+               "da001":"1",
+               "da002":"2",
+               "da003":"3"
+            }
+         }
+      }
+   }
+}
 ```
