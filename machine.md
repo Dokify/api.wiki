@@ -156,7 +156,7 @@ vat | string | Matrícula de la máquina
 
 ##### Ejemplo Petición
 
-Se desea consultar la información de la máquina con matrícula `1136-FLZ`.
+Se desea consultar la información de la máquina con matrícula `12345ZXC`.
 
 ##### Ejemplo Respuesta
 
