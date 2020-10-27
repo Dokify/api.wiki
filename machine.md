@@ -164,29 +164,35 @@ HTTP code: `200`
 
 ```
 {
-   "model":"asdfqwer123",
-   "name":"MAQUINA DE EJEMPLO",
-   "plate":"12345ZXC",
-   "serial":"qwerasdf123",
+   "manufacture":1603152000,
+   "model":"123412341234",
+   "name":"Mi maquina",
+   "plate":"1234ZXC",
+   "serial":"123412341234",
    "type":"machine",
-   "uid":89505,
-   "uuid":"machine-89505",
-   "extra_data":{
-      "Declaración de conformidad CE/Adecuación R.D. 1215/97":{
-         "VESTAS EÓLICA, SAU":{
-            "Puente grúa":{
-               "da001":"4",
-               "da002":"5"
-            }
-         },
-         "DHL EXEL SUPPLY CHAIN SPAIN SLU":{
-            "APILADOR":{
-               "da001":"1",
-               "da002":"2",
-               "da003":"3"
-            }
+   "uid":89506,
+   "uuid":"machine-89506",
+   "extra_data":[
+      {
+         "requirement":"Certificado de revisión organismo OCA",
+         "client":"ENAG\u00c1S TRANSPORTE, S.A.U.",
+         "owner":"F-Consulting",
+         "origin":"CISTERNA",
+         "data":{
+            "Capacidad":"fconsultin",
+            "Tecnología aislamiento":"aksjdfkas98948!!#"
+         }
+      },
+      {
+         "requirement":"Certificado de revisión organismo OCA",
+         "client":"ENAG\u00c1S TRANSPORTE, S.A.U.",
+         "owner":"ENAG\u00c1S TRANSPORTE, S.A.U.",
+         "origin":"CISTERNA",
+         "data":{
+            "Capacidad":"Holi\u00f1\u00f1\u00f1",
+            "Tecnologída aislamiento":"trikitrí"
          }
       }
-   }
+   ]
 }
 ```
