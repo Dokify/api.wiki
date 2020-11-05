@@ -172,6 +172,15 @@ HTTP code: `200`
    "type":"machine",
    "uid":89506,
    "uuid":"machine-89506",
+   "companies":[
+      {
+         "name":"Dokify Demo","cif":"50546166D"
+      },
+      {
+         "name":"SE\u00d1ALIZACIONES PE\u00d1A, S.L.",
+         "cif":"B32271256"
+      }
+   ],
    "extra_data":[
       {
          "requirement":"Certificado de revisión organismo OCA",
