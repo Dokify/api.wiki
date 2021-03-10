@@ -1,6 +1,8 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/employee/:employeeVat`
+| [Subir documento empresa](#subir-documento-empleado---post-appdocumentdocumentidecompanycompanyvat) | POST | `/app/document/:documentid/company/:companyVat`
+| [Subir documento máquina](#subir-documento-empleado---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/machine/:machineVat`
 
 -------------------
 
@@ -33,6 +35,43 @@ Queremos subir el documento 'Reconocimiento médico' al empleado con DNI 5132436
 
 POST
 https://dokify.net/app/document/23/employee/51324363R
+
+
+##### Ejemplo Respuesta
+
+HTTP code: `201`
+
+[]
+
+
+### Subir documento empleado - `POST /app/document/:documentid/employee/:employeeVat`
+
+Crear un grupo dentro de la organización de mi empresa.
+
+
+
+##### URL
+
+https://dokify.net/app/document/:documentid/employee/:employeeVat
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+documentid|string|Identificador de dokify del documento
+machineVat|string|Matrícula de la máquina
+issuedAt|string|Fecha del documento Formato UTC ISO8601 'Y-m-d\TH:i:sP' 
+contentType|string|Extensión del fichero
+document|string|Binario del documento codificado en base64
+fileName|string (opcional)|Nombre del documento
+expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y-m-d\TH:i:sP'
+
+##### Ejemplo Petición
+
+Queremos subir el documento 'Ficha Técnica' a la máquina con Matrícula BH2345R
+
+POST
+https://dokify.net/app/document/170/machine/51324363R
 
 
 ##### Ejemplo Respuesta
