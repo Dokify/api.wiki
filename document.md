@@ -1,8 +1,8 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/employee/:employeeVat`
-| [Subir documento empresa](#subir-documento-empleado---post-appdocumentdocumentidecompanycompanyvat) | POST | `/app/document/:documentid/company/:companyVat`
 | [Subir documento máquina](#subir-documento-empleado---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/machine/:machineVat`
+| [Subir documento empresa](#subir-documento-empleado---post-appdocumentdocumentidecompanycompanyvat) | POST | `/app/document/:documentid/company/:companyVat`
 
 -------------------
 
@@ -44,7 +44,7 @@ HTTP code: `201`
 []
 
 
-### Subir documento empleado - `POST /app/document/:documentid/employee/:employeeVat`
+### Subir documento de máquina - `POST /app/document/:documentid/machine/:machineVat`
 
 Crear un grupo dentro de la organización de mi empresa.
 
@@ -52,7 +52,7 @@ Crear un grupo dentro de la organización de mi empresa.
 
 ##### URL
 
-https://dokify.net/app/document/:documentid/employee/:employeeVat
+https://dokify.net/app/document/:documentid/machine/:machineVat
 
 ##### Parámetros
 
