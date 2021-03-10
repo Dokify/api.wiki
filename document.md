@@ -9,9 +9,7 @@
 
 ### Subir documento empleado - `POST /app/document/:documentid/employee/:employeeVat`
 
-Crear un grupo dentro de la organización de mi empresa.
-
-
+Subir un documento de empleado.
 
 ##### URL
 
@@ -46,9 +44,7 @@ HTTP code: `201`
 
 ### Subir documento de máquina - `POST /app/document/:documentid/machine/:machineVat`
 
-Crear un grupo dentro de la organización de mi empresa.
-
-
+Subir un documento de máquina.
 
 ##### URL
 
@@ -72,6 +68,41 @@ Queremos subir el documento 'Ficha Técnica' a la máquina con Matrícula BH2345
 
 POST
 https://dokify.net/app/document/170/machine/51324363R
+
+
+##### Ejemplo Respuesta
+
+HTTP code: `201`
+
+[]
+
+
+### Subir documento de empresa - `POST /app/document/:documentid/company/:companyVat`
+
+Subir un documento de empresa.
+
+##### URL
+
+https://dokify.net/app/document/:documentid/machine/:machineVat
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+documentid|string|Identificador de dokify del documento
+companyVat|string|CIF de la empresa
+issuedAt|string|Fecha del documento Formato UTC ISO8601 'Y-m-d\TH:i:sP' 
+contentType|string|Extensión del fichero
+document|string|Binario del documento codificado en base64
+fileName|string (opcional)|Nombre del documento
+expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y-m-d\TH:i:sP'
+
+##### Ejemplo Petición
+
+Queremos subir el documento 'Certificado de estar al corriente de las obligaciones tributarias' a la empresa con CIF E40661795
+
+POST
+https://dokify.net/app/document/802/company/E40661795
 
 
 ##### Ejemplo Respuesta
