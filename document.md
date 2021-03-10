@@ -2,7 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/employee/:employeeVat`
 | [Subir documento máquina](#subir-documento-de-máquina---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/machine/:machineVat`
-| [Subir documento empresa](#subir-documento-empleado---post-appdocumentdocumentidecompanycompanyvat) | POST | `/app/document/:documentid/company/:companyVat`
+| [Subir documento empresa](#subir-documento-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | POST | `/app/document/:documentid/company/:companyVat`
 
 -------------------
 
