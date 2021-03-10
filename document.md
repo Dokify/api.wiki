@@ -1,11 +1,11 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/{documentid}/employee/{employeeVat}`
+| [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/employee/:employeeVat`
 
 -------------------
 
 
-### Subir documento empleado - `POST /app/document/{documentid}/employee/{employeeVat}`
+### Subir documento empleado - `POST /app/document/:documentid/employee/:employeeVat`
 
 Crear un grupo dentro de la organización de mi empresa.
 
@@ -13,12 +13,14 @@ Crear un grupo dentro de la organización de mi empresa.
 
 ##### URL
 
-https://dokify.net/app/document/{documentid}/employee/{employeeVat}
+https://dokify.net/app/document/:documentid/employee/:employeeVat
 
 ##### Parámetros
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
+documentid|string|Identificador de dokify del documento
+employeeVat|string|DNI del empleado
 issuedAt|string|Fecha del documento Formato UTC ISO8601 'Y-m-d\TH:i:sP' 
 contentType|string|Extensión del fichero
 document|string|Binario del documento codificado en base64
