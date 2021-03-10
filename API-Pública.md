@@ -14,3 +14,5 @@ Authorization: TOKENAUTHORIZATION
 [company](https://github.com/Dokify/api/wiki/company)
 
 [group](https://github.com/Dokify/api/wiki/group)
+
+[document](https://github.com/Dokify/api/wiki/document)
