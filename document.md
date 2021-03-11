@@ -1,19 +1,19 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/employee/:employeeVat`
-| [Subir documento máquina](#subir-documento-de-máquina---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/machine/:machineVat`
-| [Subir documento empresa](#subir-documento-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | POST | `/app/document/:documentid/company/:companyVat`
+| [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/upload/employee/:employeeVat`
+| [Subir documento máquina](#subir-documento-de-máquina---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/upload/machine/:machineVat`
+| [Subir documento empresa](#subir-documento-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | POST | `/app/document/:documentid/upload/company/:companyVat`
 
 -------------------
 
 
-### Subir documento empleado - `POST /app/document/:documentid/employee/:employeeVat`
+### Subir documento empleado - `POST /app/document/:documentid/upload/employee/:employeeVat`
 
 Subir un documento de empleado.
 
 ##### URL
 
-https://dokify.net/app/document/:documentid/employee/:employeeVat
+https://dokify.net/app/document/:documentid/upload/employee/:employeeVat
 
 ##### Parámetros
 
@@ -42,13 +42,13 @@ HTTP code: `201`
 []
 
 
-### Subir documento de máquina - `POST /app/document/:documentid/machine/:machineVat`
+### Subir documento de máquina - `POST /app/document/:documentid/upload/machine/:machineVat`
 
 Subir un documento de máquina.
 
 ##### URL
 
-https://dokify.net/app/document/:documentid/machine/:machineVat
+https://dokify.net/app/document/:documentid/upload/machine/:machineVat
 
 ##### Parámetros
 
@@ -77,13 +77,13 @@ HTTP code: `201`
 []
 
 
-### Subir documento de empresa - `POST /app/document/:documentid/company/:companyVat`
+### Subir documento de empresa - `POST /app/document/:documentid/upload/company/:companyVat`
 
 Subir un documento de empresa.
 
 ##### URL
 
-https://dokify.net/app/document/:documentid/machine/:machineVat
+https://dokify.net/app/document/:documentid/upload/machine/:machineVat
 
 ##### Parámetros
 
