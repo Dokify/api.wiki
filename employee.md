@@ -4,6 +4,7 @@
 | [Crear empleado](#-dar-de-alta-empleado---post-appemployee) | POST | `/app/employee` 
 | [Status empleado](#status-empleado) | GET | `employee/:vat/status`
 | [Listar asignaciones](#asignacion-empleado) | GET | `employee/:vat/assignments` 
+| [Información](#info) | GET | `employee/:vat/info` 
 
 
 -------------------
@@ -390,3 +391,63 @@ Datos más relevantes en la respuesta:
 **pending** (boolean): Si el empleado aún no está disponible porque se ha solicitado la transferencia a otra empresa vendrá con el valor 'true'.
 
 
+-------------------
+
+### Información de empleado - `GET /employee/:vat/info` <a id="datos-asociados" />
+
+Devuelve, en formato JSON, la información del empleado, incluídos los datos asociados a los anexos.
+
+##### URL
+
+https://dokify.net/app/employee/58978568T/info
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | DNI del empleado
+
+##### Ejemplo Petición
+
+Se desea consultar la información del empleado con dni `58978568T`.
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
+{
+   "firstname":"Pablo",
+   "logo":false,
+   "name":"Pablo Prueba",
+   "route":{
+      "name":"employee",
+      "params":{
+         "employee":25791
+      }
+   },
+   "type":"employee",
+   "uid":25791,
+   "uuid":"employee-25791",
+   "vat":"58978568T",
+   "companies":[
+      {
+         "name":"Empresa Prueba",
+         "cif":"B06582753"
+      }
+   ],
+   "extra_data":[
+      {
+         "requirement":"Formaci\u00f3n PRL Puesto de Trabajo",
+         "client":"Gestion@te",
+         "origin":"Mensajero",
+         "data":{
+            "Dato 01":"01 \u00f1apa",
+            "Dato 02":"02",
+            "Dato 03":"03"
+         },
+         "owner":"Empresa Prueba"
+      }
+   ]
+}
+```
