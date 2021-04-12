@@ -6,6 +6,7 @@
 | [Estado de la Contrata](#-estado-de-la-contrata---get-appcompanyvatstatus) | GET | `/app/company/:vat/status`
 | [Anular todos los documentos](#anular-todos-los-documentos---post-appcompanyvatreqtyperejectall) | POST | `/app/company/:vat/reqtype/reject/all`
 | [Listar asignaciones](#asignacion-empresa) | GET | `/app/company/:vat/asignments`
+| [Información](#datos-asociados) | GET | `/app/company/:vat/info`
 
 
 
@@ -1541,4 +1542,274 @@ HTTP code: `200`
     "has_all_documents_valid": -1
   }
 ]
+```
+
+
+-------------------
+
+### Información de la empresa - `GET /company/:vat/info` <a id="datos-asociados" />
+
+Devuelve, en formato JSON, la información de la empresa, incluídos los datos asociados a los anexos.
+
+##### URL
+
+https://dokify.net/app/company/B61200846/info
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | CIF de la empresa
+
+##### Ejemplo Petición
+
+Se desea consultar la información de la empreas con CIF `B61200846`.
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
+{
+   "address":"Badajoz 42 1\u00ba 3\u00aa",
+   "agreement":"Quimicas",
+   "can_pay_for_contracts":false,
+   "commercial":"4ACTIONCHEM S.L.",
+   "contract_homologation_enabled":false,
+   "corporation":{
+      "uid":null
+   },
+   "cp":"08005",
+   "global_id":"e8d7a56b-9e0e-42cc-b576-55a17a0f7f44",
+   "has_custom_login":false,
+   "has_documents_sync_active":false,
+   "header_image":"",
+   "instanceof":"empresa",
+   "is_corporation":false,
+   "is_manager":false,
+   "is_referrer":false,
+   "is_self_controlled":true,
+   "is_validation_authority":false,
+   "is_validation_partner":false,
+   "kind":{
+      "0":"company",
+      "1":"requestable",
+      "kind":0,
+      "is_company":true,
+      "is_self_employed":false,
+      "is_temp_agency":false
+   },
+   "legal_rep":"",
+   "license_for_contracts":"0.000",
+   "logo":false,
+   "mutual_insurer":1,
+   "name":"4ACTIONCHEM S.L.",
+   "optimized_payment":false,
+   "payment_for_application":false,
+   "prevention_service":"-",
+   "route":{
+      "name":"company",
+      "params":{
+         "company":120626
+      }
+   },
+   "shortname":"4ACTIONCHEM",
+   "state":{
+      "uid":8,
+      "name":"Barcelona"
+   },
+   "town":{
+      "uid":881,
+      "name":"Barcelona"
+   },
+   "type":"company",
+   "uid":120626,
+   "uuid":"company-120626",
+   "vat":"B61200846",
+   "is_homologation_procurement":false,
+   "has_homologation_private_network":false,
+   "extra_data":[
+      {
+         "requirement":"SDS (Spanish) - 040124 PVA 098-05 (05\/99)",
+         "client":"Torraspapel S.A.",
+         "origin":"040124 PVA 098-05 (05\/99)",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"9002-89-5",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 040126 PVA 4\/98",
+         "client":"Torraspapel S.A.",
+         "origin":"040126 PVA 4\/98",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"9002-89-5",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 040142 PVA 88-03",
+         "client":"Torraspapel S.A.",
+         "origin":"040142 PVA 88-03",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"9002-89-5",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 040143 PVA 17\/99 L",
+         "client":"Torraspapel S.A.",
+         "origin":"040143 PVA 17\/99 L",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"9002-89-5",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 040838 BLANOSE 7H4CF",
+         "client":"Torraspapel S.A.",
+         "origin":"040838 BLANOSE 7H4CF",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"9004-32-4",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 042410 BISPHENOL A (S\/M) BB1000KG",
+         "client":"Torraspapel S.A.",
+         "origin":"042410 BISPHENOL A (S\/M) BB1000KG",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"Si",
+            "CAS (dato num\u00e9rico)":"80-05-7",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"227",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 042468 BISPHENOL S BB1000KG",
+         "client":"Torraspapel S.A.",
+         "origin":"042468 BISPHENOL S BB1000KG",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"80-09-1",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 042965 DT03",
+         "client":"Torraspapel S.A.",
+         "origin":"042965 DT03",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"Si",
+            "CAS (dato num\u00e9rico)":"232938-43-1",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"250",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 042434 Melamina (Mitsui)",
+         "client":"Torraspapel S.A.",
+         "origin":"042434 Melamina (Mitsui)",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"108-78-1",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"361",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 42447 Hique 2050",
+         "client":"Torraspapel S.A.",
+         "origin":"42447 Hique 2050",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"No",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"No"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 42967 EGTE",
+         "client":"Torraspapel S.A.",
+         "origin":"42967 EGTE",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"Si",
+            "CAS (dato num\u00e9rico)":"54914-85-1",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      },
+      {
+         "requirement":"SDS (Spanish) - 042296 - Melamina (Basf) - 4ActionChem",
+         "client":"Torraspapel S.A.",
+         "origin":"042296 - Melamina (Basf) - 4ActionChem",
+         "data":{
+            "Adhesivo \/ Silicona (Si\/No)":"No",
+            "ADR (Si\/No)":"No",
+            "CAS (dato num\u00e9rico)":"108-78-1",
+            "Clasificado CLP (Si\/No)":"No",
+            "FirePoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "FlashPoint (\u00baC) (dato num\u00e9rico)":"No aplicable",
+            "Solido o m\u00e1s de 80% (Si\/No)":"Si"
+         },
+         "owner":"4ACTIONCHEM S.L."
+      }
+   ]
+}
+
 ```
