@@ -4,7 +4,7 @@
 | [Crear empleado](#-dar-de-alta-empleado---post-appemployee) | POST | `/app/employee` 
 | [Status empleado](#status-empleado) | GET | `employee/:vat/status`
 | [Listar asignaciones](#asignacion-empleado) | GET | `employee/:vat/assignments` 
-| [Información](#info) | GET | `employee/:vat/info` 
+| [Información](#datos-asociados) | GET | `employee/:vat/info` 
 
 
 -------------------
