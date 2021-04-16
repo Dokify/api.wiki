@@ -2,9 +2,9 @@
 | ---------------------- |--------------------|-----|
 | [Listar máquinas](#listar-máuinas---get-checkin) | GET | `/machine/offline`
 | [Status máquina](#status-maquina) | GET | `/machine/:vat/status`
-| [Listar asignaciones](#asignacion-maquina) | GET | `machine/:vat/assignments` 
-| [Información](#datos-asociados) | GET | `machine/:vat/info` 
-| [Documentos](#documentos) | GET | `/app/machine/:vat/docs`
+| [Listar asignaciones](#asignacion-maquina) | GET | `/machine/:vat/assignments` 
+| [Información](#datos-asociados) | GET | `/machine/:vat/info` 
+| [Documentos](#documentos) | GET | `/machine/:vat/docs`
 
 -------------------
 
