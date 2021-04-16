@@ -1,11 +1,11 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Listar empleados](#listar-empleados---get-empleadooffline) | GET | `/employee/offline`
-| [Crear empleado](#-dar-de-alta-empleado---post-appemployee) | POST | `/app/employee` 
-| [Status empleado](#status-empleado) | GET | `employee/:vat/status`
-| [Listar asignaciones](#asignacion-empleado) | GET | `employee/:vat/assignments` 
-| [Información](#datos-asociados) | GET | `employee/:vat/info` 
-| [Documentos](#documentos) | GET | `/app/employee/:vat/docs`
+| [Crear empleado](#-dar-de-alta-empleado---post-appemployee) | POST | `/employee` 
+| [Status empleado](#status-empleado) | GET | `/employee/:vat/status`
+| [Listar asignaciones](#asignacion-empleado) | GET | `/employee/:vat/assignments` 
+| [Información](#datos-asociados) | GET | `/employee/:vat/info` 
+| [Documentos](#documentos) | GET | `/employee/:vat/docs`
 
 -------------------
 
