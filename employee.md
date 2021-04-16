@@ -454,9 +454,9 @@ HTTP code: `200`
 
 -------------------
 
-### Documentación de la empresa - `GET /company/:vat/docs` <a id="documentos" />
+### Documentación del empleado - `GET /employee/:vat/docs` <a id="documentos" />
 
-Devuelve, en formato JSON, todos los tipos de documento que se solicitan a la empresa. Para cada tipo de documento se listan todas las solicitudes con su información (estado, fecha de caducidad, etc.)
+Devuelve, en formato JSON, todos los tipos de documento que se solicitan al empleado. Para cada tipo de documento se listan todas las solicitudes con su información (estado, fecha de caducidad, etc.)
 
 ##### URL
 
