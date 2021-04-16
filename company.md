@@ -1690,7 +1690,7 @@ GET https://dokify.dev/app/company/B80406960/docs?mandatory=1&pending=1
 
 HTTP code: `200`
 
-```
+```json
 {
     "9": {
         "uid": 9,
