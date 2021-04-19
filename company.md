@@ -1678,13 +1678,13 @@ https://dokify.net/app/company/B61200846/docs
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat | string | CIF de la empresa
-mandatory | int | (opcional) Valor "1" si queremos sólo los documentos obligatorios
-pending | int | (opcional) Valor "1" si queremos sólo los documentos que tenemos pendientes de anexar
+only-mandatory | int | (opcional) Valor "1" si queremos sólo los documentos obligatorios
+only-pending | int | (opcional) Valor "1" si queremos sólo los documentos que tenemos pendientes de anexar
 
 ##### Ejemplo Petición
 
 Se desea consultar los documentos obligatorios que le faltan por anexar a la empresa con cif B80406960.
-GET https://dokify.dev/app/company/B80406960/docs?mandatory=1&pending=1
+GET https://dokify.dev/app/company/B80406960/docs?only-mandatory=1&only-pending=1
 
 ##### Ejemplo Respuesta
 
@@ -1698,532 +1698,64 @@ HTTP code: `200`
         "description": "Documento de acreditación de la relación establecida entre una persona física o jurídica (empresa) y una Mutua Colaboradora con la Seguridad Social, para la cobertura de los accidentes de trabajo y las enfermedades profesionales de todos y cada uno de sus trabajadores contratados por cuenta ajena.",
         "image": null,
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 9
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1885529523": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
+                    "name": "IKEA IBÉRICA S.A.",
                     "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
+                "company_ref": null,
+                "company_ref_names": null,
+                "criteria": "Contrato de asociación a la mutua firmado por ambas partes o certificado firmado por la muta de accidentes.\r\n- La fecha debe coincidir con la de inicio de adhesión a la mutua.",
+                "date_updated": null,
+                "disabled": null,
+                "duration": false,
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
+                "grace_period": 0,
                 "group_ref": null,
-                "instanceof": "solicituddocumento",
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
                 "name": "Documento de asociación con la Mutua de Accidentes &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
                 "nick": "Documento de asociación con la Mutua de Accidentes",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": false,
-                    "duration": "0",
-                    "grace_period": 0,
-                    "example": null,
-                    "expiration_conf": "0",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
-                    "is_own": true,
-                    "kinds": [
-                        0,
-                        2,
-                        3
-                    ],
-                    "labels": [],
-                    "level1": false,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": false,
-                    "multiple": false,
-                    "name": "Documento de asociación con la Mutua de Accidentes",
-                    "origin": {
-                        "uid": "102782",
-                        "type": "company",
-                        "route": {
-                            "name": "company",
-                            "params": {
-                                "company": "102782"
-                            }
-                        },
-                        "instanceof": "empresa",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 9
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "117089"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "117089",
-                    "upload_type": 0,
-                    "validation_criteria": "Contrato de asociación a la mutua firmado por ambas partes o certificado firmado por la muta de accidentes.\r\n- La fecha debe coincidir con la de inicio de adhesión a la mutua.",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
                 "requesters": [
                     "Empresa",
                     "IKEA IBÉRICA S.A."
                 ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "activity": null,
-                    "address": "Avenida Matapiñonera 9 \r\n28703",
-                    "agreement": "",
-                    "alerts": null,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": null,
-                    "can_access_leroy_ldap": null,
-                    "can_access_external_visit": null,
-                    "can_pay_for_contracts": false,
-                    "can_suggest": null,
-                    "capital_stock": 19779500,
-                    "checkbox": null,
-                    "client_to_pay": null,
-                    "commercial": "",
-                    "company_homologation_enabled": null,
-                    "completed": null,
-                    "connection": null,
-                    "contact": null,
-                    "contract_homologation_enabled": false,
-                    "contracts": null,
-                    "is_coordinator": null,
-                    "coordinator_access": null,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": null,
-                    "cp": "28703",
-                    "cpv": null,
-                    "docs": null,
-                    "env": null,
-                    "exports": null,
-                    "files_quota": null,
-                    "global_id": "d0d4e8fd-aaa9-48df-a89f-9817de14021e",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": null,
-                    "has_maintenances": null,
-                    "has_products": null,
-                    "has_own_requirements": null,
-                    "has_partner": null,
-                    "has_transfer_pending": null,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": null,
-                    "incorporation_date": {
-                        "date": "1983-01-21 14:49:35.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": null,
-                    "is_client": null,
-                    "is_contract": null,
-                    "is_corporation": false,
-                    "is_direct_client": null,
-                    "is_homologation_candidate": null,
-                    "is_login": null,
-                    "is_manager": false,
-                    "is_own": null,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": null,
-                    "legal_rep": "",
-                    "license_for_contracts": "0.000",
-                    "license": null,
-                    "locale": null,
-                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                    "manager": null,
-                    "min_app_version": null,
-                    "module": null,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": 4,
-                    "name": "IKEA IBÉRICA S.A.",
-                    "network": null,
-                    "num_clients": null,
-                    "num_works": null,
-                    "ok": null,
-                    "only_network": null,
-                    "optimized_payment": false,
-                    "payment_for_application": true,
-                    "prevention_service": "-",
-                    "progress": null,
-                    "read_only": null,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": null,
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 102782
-                        }
-                    },
-                    "shortname": "IKEA IBÉRICA",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4408,
-                        "name": "San Sebastián de los Reyes"
-                    },
-                    "type": "company",
-                    "uid": 102782,
-                    "upload_limit": null,
-                    "uuid": "company-102782",
-                    "validation_config": null,
-                    "vat": "A28812618",
-                    "visible": null,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false,
-                    "context": "Empresa"
-                },
-                "origin_is_handler": true,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1885529523"
-                    }
-                },
+                "requirement": null,
+                "route": null,
                 "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1885529523",
-                "uuid": "request-1885529523",
-                "criteria": "Contrato de asociación a la mutua firmado por ambas partes o certificado firmado por la muta de accidentes.\r\n- La fecha debe coincidir con la de inicio de adhesión a la mutua.",
-                "class": "pending",
                 "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": false,
-                "duration": false,
-                "grace_period": 0,
-                "auto_organization": false,
-                "extra_info": false,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1885529523",
+                "urgent": null,
+                "uuid": null
             }
         }
     },
@@ -2233,531 +1765,64 @@ HTTP code: `200`
         "description": "Documento que describe el plan de actividad preventiva con objeto de controlar los riesgos que resultan de la Evaluación de riesgos. Debe incluir los medios humanos y materiales necesarios, así como la asignación de los recursos económicos precisos para la consecución de los objetivos propuestos.",
         "image": null,
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 15
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1885529519": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
+                    "name": "IKEA IBÉRICA S.A.",
                     "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
+                "company_ref": null,
+                "company_ref_names": null,
+                "criteria": "<p><span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;- Se debe especificar el nombre de empresa, fecha y firma del responsable de la empresa.\\n- Debe contener la Planificaci&oacute;n de las actividades preventivas derivadas de la Evaluaci&oacute;n de riesgos, indicando para cada actividad su responsable y plazos de ejecuci&oacute;n.&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:771,&quot;3&quot;:{&quot;1&quot;:0},&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:16776960},&quot;11&quot;:4,&quot;12&quot;:0}\">- Se debe especificar el nombre de empresa, fecha y firma del responsable de la empresa.<br />- Debe contener la Planificaci&oacute;n de las actividades preventivas derivadas de la Evaluaci&oacute;n de riesgos, indicando para cada actividad su responsable y plazos de ejecuci&oacute;n.</span></p>",
+                "date_updated": null,
+                "disabled": null,
+                "duration": false,
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
+                "grace_period": 0,
                 "group_ref": null,
-                "instanceof": "solicituddocumento",
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
                 "name": "Planificación de la Actividad Preventiva &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
                 "nick": "Planificación de la Actividad Preventiva",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": false,
-                    "duration": "0",
-                    "grace_period": 0,
-                    "example": null,
-                    "expiration_conf": "0",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
-                    "is_own": true,
-                    "kinds": [
-                        0,
-                        2
-                    ],
-                    "labels": [],
-                    "level1": false,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": false,
-                    "multiple": false,
-                    "name": "Planificación de la Actividad Preventiva",
-                    "origin": {
-                        "uid": "102782",
-                        "type": "company",
-                        "route": {
-                            "name": "company",
-                            "params": {
-                                "company": "102782"
-                            }
-                        },
-                        "instanceof": "empresa",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 15
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "117085"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "117085",
-                    "upload_type": 0,
-                    "validation_criteria": "<p><span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;- Se debe especificar el nombre de empresa, fecha y firma del responsable de la empresa.\\n- Debe contener la Planificaci&oacute;n de las actividades preventivas derivadas de la Evaluaci&oacute;n de riesgos, indicando para cada actividad su responsable y plazos de ejecuci&oacute;n.&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:771,&quot;3&quot;:{&quot;1&quot;:0},&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:16776960},&quot;11&quot;:4,&quot;12&quot;:0}\">- Se debe especificar el nombre de empresa, fecha y firma del responsable de la empresa.<br />- Debe contener la Planificaci&oacute;n de las actividades preventivas derivadas de la Evaluaci&oacute;n de riesgos, indicando para cada actividad su responsable y plazos de ejecuci&oacute;n.</span></p>",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
                 "requesters": [
                     "Empresa",
                     "IKEA IBÉRICA S.A."
                 ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "activity": null,
-                    "address": "Avenida Matapiñonera 9 \r\n28703",
-                    "agreement": "",
-                    "alerts": null,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": null,
-                    "can_access_leroy_ldap": null,
-                    "can_access_external_visit": null,
-                    "can_pay_for_contracts": false,
-                    "can_suggest": null,
-                    "capital_stock": 19779500,
-                    "checkbox": null,
-                    "client_to_pay": null,
-                    "commercial": "",
-                    "company_homologation_enabled": null,
-                    "completed": null,
-                    "connection": null,
-                    "contact": null,
-                    "contract_homologation_enabled": false,
-                    "contracts": null,
-                    "is_coordinator": null,
-                    "coordinator_access": null,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": null,
-                    "cp": "28703",
-                    "cpv": null,
-                    "docs": null,
-                    "env": null,
-                    "exports": null,
-                    "files_quota": null,
-                    "global_id": "d0d4e8fd-aaa9-48df-a89f-9817de14021e",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": null,
-                    "has_maintenances": null,
-                    "has_products": null,
-                    "has_own_requirements": null,
-                    "has_partner": null,
-                    "has_transfer_pending": null,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": null,
-                    "incorporation_date": {
-                        "date": "1983-01-21 14:49:35.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": null,
-                    "is_client": null,
-                    "is_contract": null,
-                    "is_corporation": false,
-                    "is_direct_client": null,
-                    "is_homologation_candidate": null,
-                    "is_login": null,
-                    "is_manager": false,
-                    "is_own": null,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": null,
-                    "legal_rep": "",
-                    "license_for_contracts": "0.000",
-                    "license": null,
-                    "locale": null,
-                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                    "manager": null,
-                    "min_app_version": null,
-                    "module": null,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": 4,
-                    "name": "IKEA IBÉRICA S.A.",
-                    "network": null,
-                    "num_clients": null,
-                    "num_works": null,
-                    "ok": null,
-                    "only_network": null,
-                    "optimized_payment": false,
-                    "payment_for_application": true,
-                    "prevention_service": "-",
-                    "progress": null,
-                    "read_only": null,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": null,
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 102782
-                        }
-                    },
-                    "shortname": "IKEA IBÉRICA",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4408,
-                        "name": "San Sebastián de los Reyes"
-                    },
-                    "type": "company",
-                    "uid": 102782,
-                    "upload_limit": null,
-                    "uuid": "company-102782",
-                    "validation_config": null,
-                    "vat": "A28812618",
-                    "visible": null,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false,
-                    "context": "Empresa"
-                },
-                "origin_is_handler": true,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1885529519"
-                    }
-                },
+                "requirement": null,
+                "route": null,
                 "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1885529519",
-                "uuid": "request-1885529519",
-                "criteria": "<p><span data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;- Se debe especificar el nombre de empresa, fecha y firma del responsable de la empresa.\\n- Debe contener la Planificaci&oacute;n de las actividades preventivas derivadas de la Evaluaci&oacute;n de riesgos, indicando para cada actividad su responsable y plazos de ejecuci&oacute;n.&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:771,&quot;3&quot;:{&quot;1&quot;:0},&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:16776960},&quot;11&quot;:4,&quot;12&quot;:0}\">- Se debe especificar el nombre de empresa, fecha y firma del responsable de la empresa.<br />- Debe contener la Planificaci&oacute;n de las actividades preventivas derivadas de la Evaluaci&oacute;n de riesgos, indicando para cada actividad su responsable y plazos de ejecuci&oacute;n.</span></p>",
-                "class": "pending",
                 "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": false,
-                "duration": false,
-                "grace_period": 0,
-                "auto_organization": false,
-                "extra_info": false,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1885529519",
+                "urgent": null,
+                "uuid": null
             }
         }
     },
@@ -2767,534 +1832,64 @@ HTTP code: `200`
         "description": "",
         "image": null,
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 19
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1885529520": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
+                    "name": "IKEA IBÉRICA S.A.",
                     "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
+                "company_ref": null,
+                "company_ref_names": null,
+                "criteria": "- El mínimo de cobertura contratado debe ser de al menos 150000.\r\n- En caso de cambiar de póliza, deben actualizar el documento para que pueda validarse el recibo correspondiente. \r\n- La fecha debe coincidir con la del inicio de vigencia de la póliza.",
+                "date_updated": null,
+                "disabled": null,
+                "duration": false,
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
+                "grace_period": 0,
                 "group_ref": null,
-                "instanceof": "solicituddocumento",
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
                 "name": "Póliza Seguro de Responsabilidad Civil &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
                 "nick": "Póliza Seguro de Responsabilidad Civil",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": false,
-                    "duration": "0",
-                    "grace_period": 0,
-                    "example": null,
-                    "expiration_conf": "0",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
-                    "is_own": true,
-                    "kinds": [
-                        0,
-                        1,
-                        2,
-                        3,
-                        4
-                    ],
-                    "labels": [],
-                    "level1": true,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": false,
-                    "multiple": false,
-                    "name": "Póliza Seguro de Responsabilidad Civil",
-                    "origin": {
-                        "uid": "102782",
-                        "type": "company",
-                        "route": {
-                            "name": "company",
-                            "params": {
-                                "company": "102782"
-                            }
-                        },
-                        "instanceof": "empresa",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 19
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "117086"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "117086",
-                    "upload_type": 0,
-                    "validation_criteria": "- El mínimo de cobertura contratado debe ser de al menos 150000.\r\n- En caso de cambiar de póliza, deben actualizar el documento para que pueda validarse el recibo correspondiente. \r\n- La fecha debe coincidir con la del inicio de vigencia de la póliza.",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
                 "requesters": [
                     "Empresa",
                     "IKEA IBÉRICA S.A."
                 ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "activity": null,
-                    "address": "Avenida Matapiñonera 9 \r\n28703",
-                    "agreement": "",
-                    "alerts": null,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": null,
-                    "can_access_leroy_ldap": null,
-                    "can_access_external_visit": null,
-                    "can_pay_for_contracts": false,
-                    "can_suggest": null,
-                    "capital_stock": 19779500,
-                    "checkbox": null,
-                    "client_to_pay": null,
-                    "commercial": "",
-                    "company_homologation_enabled": null,
-                    "completed": null,
-                    "connection": null,
-                    "contact": null,
-                    "contract_homologation_enabled": false,
-                    "contracts": null,
-                    "is_coordinator": null,
-                    "coordinator_access": null,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": null,
-                    "cp": "28703",
-                    "cpv": null,
-                    "docs": null,
-                    "env": null,
-                    "exports": null,
-                    "files_quota": null,
-                    "global_id": "d0d4e8fd-aaa9-48df-a89f-9817de14021e",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": null,
-                    "has_maintenances": null,
-                    "has_products": null,
-                    "has_own_requirements": null,
-                    "has_partner": null,
-                    "has_transfer_pending": null,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": null,
-                    "incorporation_date": {
-                        "date": "1983-01-21 14:49:36.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": null,
-                    "is_client": null,
-                    "is_contract": null,
-                    "is_corporation": false,
-                    "is_direct_client": null,
-                    "is_homologation_candidate": null,
-                    "is_login": null,
-                    "is_manager": false,
-                    "is_own": null,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": null,
-                    "legal_rep": "",
-                    "license_for_contracts": "0.000",
-                    "license": null,
-                    "locale": null,
-                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                    "manager": null,
-                    "min_app_version": null,
-                    "module": null,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": 4,
-                    "name": "IKEA IBÉRICA S.A.",
-                    "network": null,
-                    "num_clients": null,
-                    "num_works": null,
-                    "ok": null,
-                    "only_network": null,
-                    "optimized_payment": false,
-                    "payment_for_application": true,
-                    "prevention_service": "-",
-                    "progress": null,
-                    "read_only": null,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": null,
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 102782
-                        }
-                    },
-                    "shortname": "IKEA IBÉRICA",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4408,
-                        "name": "San Sebastián de los Reyes"
-                    },
-                    "type": "company",
-                    "uid": 102782,
-                    "upload_limit": null,
-                    "uuid": "company-102782",
-                    "validation_config": null,
-                    "vat": "A28812618",
-                    "visible": null,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false,
-                    "context": "Empresa"
-                },
-                "origin_is_handler": true,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1885529520"
-                    }
-                },
+                "requirement": null,
+                "route": null,
                 "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1885529520",
-                "uuid": "request-1885529520",
-                "criteria": "- El mínimo de cobertura contratado debe ser de al menos 150000.\r\n- En caso de cambiar de póliza, deben actualizar el documento para que pueda validarse el recibo correspondiente. \r\n- La fecha debe coincidir con la del inicio de vigencia de la póliza.",
-                "class": "pending",
                 "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": false,
-                "duration": false,
-                "grace_period": 0,
-                "auto_organization": false,
-                "extra_info": false,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1885529520",
+                "urgent": null,
+                "uuid": null
             }
         }
     },
@@ -3304,534 +1899,64 @@ HTTP code: `200`
         "description": "",
         "image": null,
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 20
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1885529521": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
+                    "name": "IKEA IBÉRICA S.A.",
                     "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
+                "company_ref": null,
+                "company_ref_names": null,
+                "criteria": "- El recibo debe coincidir con el número de la póliza que se ha anexado en la aplicación, si se ha cambiado de póliza, debe actualizarse la misma en el apartado correspondiente ya que para poder revisar el recibo debe estar validada con anterioridad la Póliza.\r\n- Debe especificarse el periodo de validez. \r\n- Se darán por válidos certificados expedidos por la aseguradora siempre y cuando se indique el periodo de vigencia y que se está al corriente de pago.",
+                "date_updated": null,
+                "disabled": null,
+                "duration": false,
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
+                "grace_period": 15,
                 "group_ref": null,
-                "instanceof": "solicituddocumento",
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
                 "name": "Recibo de pago Seguro de Responsabilidad Civil &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
                 "nick": "Recibo de pago Seguro de Responsabilidad Civil",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": false,
-                    "duration": "0",
-                    "grace_period": 15,
-                    "example": null,
-                    "expiration_conf": "0",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
-                    "is_own": true,
-                    "kinds": [
-                        0,
-                        1,
-                        2,
-                        3,
-                        4
-                    ],
-                    "labels": [],
-                    "level1": true,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": true,
-                    "multiple": false,
-                    "name": "Recibo de pago Seguro de Responsabilidad Civil",
-                    "origin": {
-                        "uid": "102782",
-                        "type": "company",
-                        "route": {
-                            "name": "company",
-                            "params": {
-                                "company": "102782"
-                            }
-                        },
-                        "instanceof": "empresa",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 20
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "117087"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "117087",
-                    "upload_type": 0,
-                    "validation_criteria": "- El recibo debe coincidir con el número de la póliza que se ha anexado en la aplicación, si se ha cambiado de póliza, debe actualizarse la misma en el apartado correspondiente ya que para poder revisar el recibo debe estar validada con anterioridad la Póliza.\r\n- Debe especificarse el periodo de validez. \r\n- Se darán por válidos certificados expedidos por la aseguradora siempre y cuando se indique el periodo de vigencia y que se está al corriente de pago.",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
                 "requesters": [
                     "Empresa",
                     "IKEA IBÉRICA S.A."
                 ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "activity": null,
-                    "address": "Avenida Matapiñonera 9 \r\n28703",
-                    "agreement": "",
-                    "alerts": null,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": null,
-                    "can_access_leroy_ldap": null,
-                    "can_access_external_visit": null,
-                    "can_pay_for_contracts": false,
-                    "can_suggest": null,
-                    "capital_stock": 19779500,
-                    "checkbox": null,
-                    "client_to_pay": null,
-                    "commercial": "",
-                    "company_homologation_enabled": null,
-                    "completed": null,
-                    "connection": null,
-                    "contact": null,
-                    "contract_homologation_enabled": false,
-                    "contracts": null,
-                    "is_coordinator": null,
-                    "coordinator_access": null,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": null,
-                    "cp": "28703",
-                    "cpv": null,
-                    "docs": null,
-                    "env": null,
-                    "exports": null,
-                    "files_quota": null,
-                    "global_id": "d0d4e8fd-aaa9-48df-a89f-9817de14021e",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": null,
-                    "has_maintenances": null,
-                    "has_products": null,
-                    "has_own_requirements": null,
-                    "has_partner": null,
-                    "has_transfer_pending": null,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": null,
-                    "incorporation_date": {
-                        "date": "1983-01-21 14:49:36.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": null,
-                    "is_client": null,
-                    "is_contract": null,
-                    "is_corporation": false,
-                    "is_direct_client": null,
-                    "is_homologation_candidate": null,
-                    "is_login": null,
-                    "is_manager": false,
-                    "is_own": null,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": null,
-                    "legal_rep": "",
-                    "license_for_contracts": "0.000",
-                    "license": null,
-                    "locale": null,
-                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                    "manager": null,
-                    "min_app_version": null,
-                    "module": null,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": 4,
-                    "name": "IKEA IBÉRICA S.A.",
-                    "network": null,
-                    "num_clients": null,
-                    "num_works": null,
-                    "ok": null,
-                    "only_network": null,
-                    "optimized_payment": false,
-                    "payment_for_application": true,
-                    "prevention_service": "-",
-                    "progress": null,
-                    "read_only": null,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": null,
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 102782
-                        }
-                    },
-                    "shortname": "IKEA IBÉRICA",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4408,
-                        "name": "San Sebastián de los Reyes"
-                    },
-                    "type": "company",
-                    "uid": 102782,
-                    "upload_limit": null,
-                    "uuid": "company-102782",
-                    "validation_config": null,
-                    "vat": "A28812618",
-                    "visible": null,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false,
-                    "context": "Empresa"
-                },
-                "origin_is_handler": true,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1885529521"
-                    }
-                },
+                "requirement": null,
+                "route": null,
                 "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1885529521",
-                "uuid": "request-1885529521",
-                "criteria": "- El recibo debe coincidir con el número de la póliza que se ha anexado en la aplicación, si se ha cambiado de póliza, debe actualizarse la misma en el apartado correspondiente ya que para poder revisar el recibo debe estar validada con anterioridad la Póliza.\r\n- Debe especificarse el periodo de validez. \r\n- Se darán por válidos certificados expedidos por la aseguradora siempre y cuando se indique el periodo de vigencia y que se está al corriente de pago.",
-                "class": "pending",
                 "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": "15/04/2021",
-                "duration": false,
-                "grace_period": 15,
-                "auto_organization": false,
-                "extra_info": true,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1885529521",
+                "urgent": null,
+                "uuid": null
             }
         }
     },
@@ -3841,531 +1966,64 @@ HTTP code: `200`
         "description": "Documento que recoge los riesgos que puedan existir en todos y cada uno de los puestos de trabajo de la empresa y que puedan afectar a la seguridad y salud de los trabajadores.",
         "image": null,
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 207
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1885529518": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
+                    "name": "IKEA IBÉRICA S.A.",
                     "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
+                "company_ref": null,
+                "company_ref_names": null,
+                "criteria": "- Para su revisión se debe tener en cuenta las actividades, riesgos y maquinas asignadas a la empresa.\r\n- El documento debe contener la estimación de los riesgos y estar firmada por el técnico  de PRL que lo realiza.\r\n- La fecha debe coincidir con la de su redacción.",
+                "date_updated": null,
+                "disabled": null,
+                "duration": false,
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
+                "grace_period": 0,
                 "group_ref": null,
-                "instanceof": "solicituddocumento",
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
                 "name": "Evaluación de Riesgos &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
                 "nick": "Evaluación de Riesgos",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": true,
-                    "duration": "0",
-                    "grace_period": 0,
-                    "example": null,
-                    "expiration_conf": "0",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
-                    "is_own": true,
-                    "kinds": [
-                        0,
-                        2
-                    ],
-                    "labels": [],
-                    "level1": true,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": false,
-                    "multiple": false,
-                    "name": "Evaluación de Riesgos",
-                    "origin": {
-                        "uid": "102782",
-                        "type": "company",
-                        "route": {
-                            "name": "company",
-                            "params": {
-                                "company": "102782"
-                            }
-                        },
-                        "instanceof": "empresa",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 207
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "117084"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "117084",
-                    "upload_type": 0,
-                    "validation_criteria": "- Para su revisión se debe tener en cuenta las actividades, riesgos y maquinas asignadas a la empresa.\r\n- El documento debe contener la estimación de los riesgos y estar firmada por el técnico  de PRL que lo realiza.\r\n- La fecha debe coincidir con la de su redacción.",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
                 "requesters": [
                     "Empresa",
                     "IKEA IBÉRICA S.A."
                 ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "activity": null,
-                    "address": "Avenida Matapiñonera 9 \r\n28703",
-                    "agreement": "",
-                    "alerts": null,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": null,
-                    "can_access_leroy_ldap": null,
-                    "can_access_external_visit": null,
-                    "can_pay_for_contracts": false,
-                    "can_suggest": null,
-                    "capital_stock": 19779500,
-                    "checkbox": null,
-                    "client_to_pay": null,
-                    "commercial": "",
-                    "company_homologation_enabled": null,
-                    "completed": null,
-                    "connection": null,
-                    "contact": null,
-                    "contract_homologation_enabled": false,
-                    "contracts": null,
-                    "is_coordinator": null,
-                    "coordinator_access": null,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": null,
-                    "cp": "28703",
-                    "cpv": null,
-                    "docs": null,
-                    "env": null,
-                    "exports": null,
-                    "files_quota": null,
-                    "global_id": "d0d4e8fd-aaa9-48df-a89f-9817de14021e",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": null,
-                    "has_maintenances": null,
-                    "has_products": null,
-                    "has_own_requirements": null,
-                    "has_partner": null,
-                    "has_transfer_pending": null,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": null,
-                    "incorporation_date": {
-                        "date": "1983-01-21 14:49:36.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": null,
-                    "is_client": null,
-                    "is_contract": null,
-                    "is_corporation": false,
-                    "is_direct_client": null,
-                    "is_homologation_candidate": null,
-                    "is_login": null,
-                    "is_manager": false,
-                    "is_own": null,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": null,
-                    "legal_rep": "",
-                    "license_for_contracts": "0.000",
-                    "license": null,
-                    "locale": null,
-                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                    "manager": null,
-                    "min_app_version": null,
-                    "module": null,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": 4,
-                    "name": "IKEA IBÉRICA S.A.",
-                    "network": null,
-                    "num_clients": null,
-                    "num_works": null,
-                    "ok": null,
-                    "only_network": null,
-                    "optimized_payment": false,
-                    "payment_for_application": true,
-                    "prevention_service": "-",
-                    "progress": null,
-                    "read_only": null,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": null,
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 102782
-                        }
-                    },
-                    "shortname": "IKEA IBÉRICA",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4408,
-                        "name": "San Sebastián de los Reyes"
-                    },
-                    "type": "company",
-                    "uid": 102782,
-                    "upload_limit": null,
-                    "uuid": "company-102782",
-                    "validation_config": null,
-                    "vat": "A28812618",
-                    "visible": null,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false,
-                    "context": "Empresa"
-                },
-                "origin_is_handler": true,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1885529518"
-                    }
-                },
+                "requirement": null,
+                "route": null,
                 "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1885529518",
-                "uuid": "request-1885529518",
-                "criteria": "- Para su revisión se debe tener en cuenta las actividades, riesgos y maquinas asignadas a la empresa.\r\n- El documento debe contener la estimación de los riesgos y estar firmada por el técnico  de PRL que lo realiza.\r\n- La fecha debe coincidir con la de su redacción.",
-                "class": "pending",
                 "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": false,
-                "duration": false,
-                "grace_period": 0,
-                "auto_organization": false,
-                "extra_info": false,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1885529518",
+                "urgent": null,
+                "uuid": null
             }
         }
     },
@@ -4378,542 +2036,68 @@ HTTP code: `200`
             "is_landscape": false
         },
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 802
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1885529522": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
-                    "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
-                },
-                "group_ref": null,
-                "instanceof": "solicituddocumento",
-                "name": "Certificado de estar al corriente de las obligaciones tributarias &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
-                "nick": "Certificado de estar al corriente de las obligaciones tributarias",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": false,
-                    "duration": [
-                        "365",
-                        "180",
-                        "90"
-                    ],
-                    "grace_period": 0,
-                    "example": null,
-                    "expiration_conf": "365,180,90",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
                     "is_own": true,
-                    "kinds": [
-                        0,
-                        4,
-                        1,
-                        2,
-                        3
-                    ],
-                    "labels": [],
-                    "level1": true,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": false,
-                    "multiple": false,
-                    "name": "Certificado de estar al corriente de las obligaciones tributarias",
-                    "origin": {
-                        "uid": "102782",
-                        "type": "company",
-                        "route": {
-                            "name": "company",
-                            "params": {
-                                "company": "102782"
-                            }
-                        },
-                        "instanceof": "empresa",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 802
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "117088"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "117088",
-                    "upload_type": 0,
-                    "validation_criteria": "- Que el documento pertenece a la empresa\r\n- Que en dicho documento queda reflejado que la empresa se encuentra al corriente de pago\r\n- Que la fecha de expedición se corresponde con la fecha de emisión del documento",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
-                "requesters": [
-                    "Empresa",
-                    "IKEA IBÉRICA S.A."
-                ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "activity": null,
-                    "address": "Avenida Matapiñonera 9 \r\n28703",
-                    "agreement": "",
-                    "alerts": null,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": null,
-                    "can_access_leroy_ldap": null,
-                    "can_access_external_visit": null,
-                    "can_pay_for_contracts": false,
-                    "can_suggest": null,
-                    "capital_stock": 19779500,
-                    "checkbox": null,
-                    "client_to_pay": null,
-                    "commercial": "",
-                    "company_homologation_enabled": null,
-                    "completed": null,
-                    "connection": null,
-                    "contact": null,
-                    "contract_homologation_enabled": false,
-                    "contracts": null,
-                    "is_coordinator": null,
-                    "coordinator_access": null,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": null,
-                    "cp": "28703",
-                    "cpv": null,
-                    "docs": null,
-                    "env": null,
-                    "exports": null,
-                    "files_quota": null,
-                    "global_id": "d0d4e8fd-aaa9-48df-a89f-9817de14021e",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": null,
-                    "has_maintenances": null,
-                    "has_products": null,
-                    "has_own_requirements": null,
-                    "has_partner": null,
-                    "has_transfer_pending": null,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": null,
-                    "incorporation_date": {
-                        "date": "1983-01-21 14:49:37.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": null,
-                    "is_client": null,
-                    "is_contract": null,
-                    "is_corporation": false,
-                    "is_direct_client": null,
-                    "is_homologation_candidate": null,
-                    "is_login": null,
-                    "is_manager": false,
-                    "is_own": null,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": null,
-                    "legal_rep": "",
-                    "license_for_contracts": "0.000",
-                    "license": null,
-                    "locale": null,
                     "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                    "manager": null,
-                    "min_app_version": null,
-                    "module": null,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": 4,
                     "name": "IKEA IBÉRICA S.A.",
-                    "network": null,
-                    "num_clients": null,
-                    "num_works": null,
-                    "ok": null,
-                    "only_network": null,
-                    "optimized_payment": false,
-                    "payment_for_application": true,
-                    "prevention_service": "-",
-                    "progress": null,
-                    "read_only": null,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": null,
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 102782
-                        }
-                    },
-                    "shortname": "IKEA IBÉRICA",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4408,
-                        "name": "San Sebastián de los Reyes"
-                    },
                     "type": "company",
-                    "uid": 102782,
-                    "upload_limit": null,
-                    "uuid": "company-102782",
-                    "validation_config": null,
-                    "vat": "A28812618",
-                    "visible": null,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false,
-                    "context": "Empresa"
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
-                "origin_is_handler": true,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1885529522"
-                    }
-                },
-                "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1885529522",
-                "uuid": "request-1885529522",
+                "company_ref": null,
+                "company_ref_names": null,
                 "criteria": "- Que el documento pertenece a la empresa\r\n- Que en dicho documento queda reflejado que la empresa se encuentra al corriente de pago\r\n- Que la fecha de expedición se corresponde con la fecha de emisión del documento",
-                "class": "pending",
-                "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": false,
+                "date_updated": null,
+                "disabled": null,
                 "duration": [
                     "365",
                     "180",
                     "90"
                 ],
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
                 "grace_period": 0,
-                "auto_organization": false,
-                "extra_info": true,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "group_ref": null,
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
+                "name": "Certificado de estar al corriente de las obligaciones tributarias &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
+                "nick": "Certificado de estar al corriente de las obligaciones tributarias",
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
+                "requesters": [
+                    "Empresa",
+                    "IKEA IBÉRICA S.A."
+                ],
+                "requirement": null,
+                "route": null,
+                "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
+                "status": "Sin anexar",
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1885529522",
+                "urgent": null,
+                "uuid": null
             }
         }
     },
@@ -4923,507 +2107,64 @@ HTTP code: `200`
         "description": "",
         "image": null,
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 16269
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1885529527": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
+                    "name": "IKEA IBÉRICA S.A.",
                     "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
+                "company_ref": null,
+                "company_ref_names": null,
+                "criteria": "-Debe anexarse cumplimentada la plantilla disponible en dokify",
+                "date_updated": null,
+                "disabled": null,
+                "duration": false,
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
+                "grace_period": 0,
                 "group_ref": null,
-                "instanceof": "solicituddocumento",
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
                 "name": "Acreditación recibí de Coordinación de Actividades Empresariales en materia de PRL centros de IKEA &laquo; CENTROS DE TRABAJO &laquo; Empresa",
                 "nick": "Acreditación recibí de Coordinación de Actividades Empresariales en materia de PRL centros de IKEA",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": false,
-                    "duration": "0",
-                    "grace_period": 0,
-                    "example": {
-                        "active": true,
-                        "allowed_formats": [],
-                        "company": {
-                            "has_partner": true,
-                            "is_own": true,
-                            "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                            "name": "IKEA IBÉRICA S.A.",
-                            "type": "company",
-                            "uid": "102782"
-                        },
-                        "downloadable": false,
-                        "attach_multiple": true,
-                        "block_reattach": false,
-                        "duration": "0",
-                        "grace_period": 0,
-                        "example": null,
-                        "expiration_conf": "0",
-                        "handler_companies": [
-                            {
-                                "uid": "102782"
-                            }
-                        ],
-                        "in_trash": false,
-                        "instanceof": "documento_atributo",
-                        "is_certification": false,
-                        "is_downloadable": true,
-                        "is_own": true,
-                        "kinds": [
-                            0,
-                            2,
-                            3,
-                            4
-                        ],
-                        "labels": [],
-                        "level1": true,
-                        "level2": true,
-                        "level3": true,
-                        "level4": true,
-                        "mandatory": true,
-                        "manual_expiring": false,
-                        "multiple": false,
-                        "name": "Acreditación recibí de Coordinación de Actividades Empresariales en materia de PRL centros de IKEA",
-                        "origin": {
-                            "uid": "2723",
-                            "type": "organization",
-                            "route": {
-                                "name": "organization",
-                                "params": {
-                                    "organization": "2723"
-                                }
-                            },
-                            "instanceof": "agrupamiento",
-                            "name": "CENTROS DE TRABAJO",
-                            "logo": null,
-                            "context": "Empresa"
-                        },
-                        "parent": false,
-                        "reference": {
-                            "type": "0",
-                            "company": false,
-                            "chain": false,
-                            "contracts": false,
-                            "none": true
-                        },
-                        "replicate": 0,
-                        "requirement_type": {
-                            "uid": 16269
-                        },
-                        "route": {
-                            "name": "requirement",
-                            "params": {
-                                "requirement": "122106"
-                            }
-                        },
-                        "target": "company",
-                        "type": "requirement",
-                        "uid": "122106",
-                        "upload_type": 0,
-                        "validation_criteria": "",
-                        "can_have_attachment": true,
-                        "fields": []
-                    },
-                    "expiration_conf": "0",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
-                    "is_own": true,
-                    "kinds": [
-                        0,
-                        2,
-                        3,
-                        4,
-                        5
-                    ],
-                    "labels": [],
-                    "level1": false,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": false,
-                    "multiple": false,
-                    "name": "Acreditación recibí de Coordinación de Actividades Empresariales en materia de PRL centros de IKEA",
-                    "origin": {
-                        "uid": "2723",
-                        "type": "organization",
-                        "route": {
-                            "name": "organization",
-                            "params": {
-                                "organization": "2723"
-                            }
-                        },
-                        "instanceof": "agrupamiento",
-                        "name": "CENTROS DE TRABAJO",
-                        "logo": null,
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 16269
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "124644"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "124644",
-                    "upload_type": 1,
-                    "validation_criteria": "-Debe anexarse cumplimentada la plantilla disponible en dokify",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
                 "requesters": [
                     "Empresa",
                     "CENTROS DE TRABAJO"
                 ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "category": null,
-                    "company": null,
-                    "instanceof": "agrupamiento",
-                    "name": "CENTROS DE TRABAJO",
-                    "route": {
-                        "name": "organization",
-                        "params": {
-                            "organization": 2723
-                        }
-                    },
-                    "type": "organization",
-                    "uid": 2723,
-                    "hierarchy": null,
-                    "mandatory": null,
-                    "readonly": null,
-                    "has_client_relation": false,
-                    "notification": "",
-                    "global_id": null,
-                    "context": "Empresa"
-                },
-                "origin_is_handler": false,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1885529527"
-                    }
-                },
+                "requirement": null,
+                "route": null,
                 "short": "CENTROS DE TRABAJO &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1885529527",
-                "uuid": "request-1885529527",
-                "criteria": "-Debe anexarse cumplimentada la plantilla disponible en dokify",
-                "class": "pending",
                 "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": false,
-                "duration": false,
-                "grace_period": 0,
-                "auto_organization": false,
-                "extra_info": false,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1885529527",
+                "urgent": null,
+                "uuid": null
             }
         }
     },
@@ -5433,608 +2174,66 @@ HTTP code: `200`
         "description": "",
         "image": null,
         "default_date_criteria": "Esta fecha corresponde al primer día de validez del documento. Se empleará para calcular su caducidad.",
-        "is_public": true,
-        "route": {
-            "name": "reqtype",
-            "params": {
-                "reqtype": 29503
-            }
-        },
-        "type": "reqtype",
+        "is_public": null,
+        "route": null,
+        "type": null,
         "requests": {
             "1890263860": {
                 "allowed_formats": [],
-                "checked": true,
-                "certification": false,
-                "company_ref": false,
-                "company_ref_names": [],
-                "date_updated": false,
-                "disabled": false,
-                "element": {
-                    "activity": "",
-                    "address": "C/ Reyes Católicos, 4 Nave 3",
-                    "agreement": "",
-                    "alerts": 0,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": false,
-                    "can_access_leroy_ldap": false,
-                    "can_access_external_visit": true,
-                    "can_pay_for_contracts": null,
-                    "can_suggest": false,
-                    "capital_stock": 3005,
-                    "checkbox": true,
-                    "client_to_pay": null,
-                    "commercial": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "company_homologation_enabled": null,
-                    "completed": 11.11111111111111,
-                    "connection": [
-                        1
-                    ],
-                    "contact": {
-                        "uid": "452331",
-                        "name": "Mª CARMEN",
-                        "fullname": "Mª CARMEN LAPEÑA LÓPEZ",
-                        "email": "carmen@grupoaab.com",
-                        "phone": "916625552",
-                        "mobile": "",
-                        "language": "es",
-                        "locale": "es_ES.utf8"
-                    },
-                    "contract_homologation_enabled": false,
-                    "contracts": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company"
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee&network=true&contracts=true"
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine&network=true&contracts=true"
-                        }
-                    },
-                    "is_coordinator": 0,
-                    "coordinator_access": false,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": {
-                        "uid": 174,
-                        "name": "España"
-                    },
-                    "cp": "28108",
-                    "cpv": null,
-                    "docs": {
-                        "pending": "8",
-                        "attached": 0,
-                        "validated": "1",
-                        "expired": 0,
-                        "rejected": 0
-                    },
-                    "env": {
-                        "companies": {
-                            "src": "/app/company/109773/counter?type=company",
-                            "total": 1
-                        },
-                        "employees": {
-                            "src": "/app/company/109773/counter?type=employee",
-                            "total": 6
-                        },
-                        "machines": {
-                            "src": "/app/company/109773/counter?type=machine",
-                            "total": 2
-                        },
-                        "docs": {
-                            "pending": 38,
-                            "attached": 0,
-                            "validated": 15,
-                            "expired": 0,
-                            "rejected": 0
-                        },
-                        "progress": 28.30188679245283,
-                        "ok": false
-                    },
-                    "exports": [],
-                    "files_quota": {
-                        "used": 0,
-                        "total": 0
-                    },
-                    "global_id": "d8864d60-bc7a-43e5-a7b5-7ef9d18854d8",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": false,
-                    "has_maintenances": 0,
-                    "has_products": 0,
-                    "has_own_requirements": false,
-                    "has_partner": false,
-                    "has_transfer_pending": false,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": false,
-                    "incorporation_date": {
-                        "date": "1992-09-07 14:49:33.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": 0,
-                    "is_client": false,
-                    "is_contract": true,
-                    "is_corporation": false,
-                    "is_direct_client": false,
-                    "is_homologation_candidate": true,
-                    "is_login": false,
-                    "is_manager": false,
-                    "is_own": false,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": [],
-                    "legal_rep": "Mª CARMEN LAPEÑA",
-                    "license_for_contracts": "0.000",
-                    "license": {
-                        "duration": 0,
-                        "expiration": 0,
-                        "is_enterprise": false,
-                        "is_free": false,
-                        "is_premium": true,
-                        "is_temporary": false,
-                        "is_renovable": false,
-                        "is_expired": false,
-                        "item_count": 0,
-                        "name": "premium",
-                        "timestamp": 0,
-                        "type": 1,
-                        "client_pay": false
-                    },
-                    "locale": "es_ES.utf8",
-                    "logo": false,
-                    "manager": {
-                        "uid": null
-                    },
-                    "min_app_version": 2,
-                    "module": 1,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": null,
-                    "name": "AAB LIMPIEZAS MADRILEÑAS S.L.",
-                    "network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false"
-                        }
-                    },
-                    "num_clients": 1,
-                    "num_works": 0,
-                    "ok": false,
-                    "only_network": {
-                        "companies": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=company"
-                        },
-                        "employees": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=employee&own=false&excludeOwn=true"
-                        },
-                        "machines": {
-                            "total": null,
-                            "src": "/app/company/109773/counter?network=true&type=machine&own=false&excludeOwn=true"
-                        }
-                    },
-                    "optimized_payment": false,
-                    "payment_for_application": false,
-                    "prevention_service": "B26252767",
-                    "progress": {
-                        "pending": {
-                            "name": "pending",
-                            "percent": 88.88888888888889,
-                            "count": "8",
-                            "total": 9
-                        },
-                        "attached": {
-                            "name": "attached",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "validated": {
-                            "name": "validated",
-                            "percent": 11.11111111111111,
-                            "count": "1",
-                            "total": 9
-                        },
-                        "expired": {
-                            "name": "expired",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        },
-                        "rejected": {
-                            "name": "rejected",
-                            "percent": 0,
-                            "count": 0,
-                            "total": 9
-                        }
-                    },
-                    "read_only": false,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": {
-                        "labels": []
-                    },
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 109773
-                        }
-                    },
-                    "shortname": "AAB LIMPIEZAS MADRILEÑAS",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4283,
-                        "name": "Alcobendas"
-                    },
+                "attach_multiple": null,
+                "attachment": null,
+                "auto_organization": null,
+                "can_preview": null,
+                "can_urgent": null,
+                "certification": null,
+                "checked": null,
+                "class": null,
+                "company_owner": {
+                    "has_partner": true,
+                    "is_own": true,
+                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
+                    "name": "IKEA IBÉRICA S.A.",
                     "type": "company",
-                    "uid": 109773,
-                    "upload_limit": 52428800,
-                    "uuid": "company-109773",
-                    "validation_config": [],
-                    "vat": "B80406960",
-                    "visible": true,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false
+                    "uid": "102782",
+                    "vat": "A28812618"
                 },
+                "company_ref": null,
+                "company_ref_names": null,
+                "criteria": "Debe anexar cumplimentada, la plantilla disponible en dokify.",
+                "date_updated": null,
+                "disabled": null,
+                "duration": false,
+                "element": null,
+                "expire": false,
+                "extra_info": null,
+                "fileId": null,
+                "grace_period": 0,
                 "group_ref": null,
-                "instanceof": "solicituddocumento",
+                "instanceof": null,
+                "load": null,
+                "manual_conf_expiring": null,
                 "name": "Recibí Información de riesgos a terceros COVID-19 &laquo; IKEA IBÉRICA S.A. &laquo; Empresa",
                 "nick": "Recibí Información de riesgos a terceros COVID-19",
-                "requirement": {
-                    "active": true,
-                    "allowed_formats": [],
-                    "company": {
-                        "has_partner": true,
-                        "is_own": true,
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "type": "company",
-                        "uid": "102782"
-                    },
-                    "downloadable": false,
-                    "attach_multiple": true,
-                    "block_reattach": false,
-                    "duration": "0",
-                    "grace_period": 0,
-                    "example": {
-                        "active": true,
-                        "allowed_formats": [],
-                        "company": {
-                            "has_partner": true,
-                            "is_own": true,
-                            "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                            "name": "IKEA IBÉRICA S.A.",
-                            "type": "company",
-                            "uid": "102782"
-                        },
-                        "downloadable": false,
-                        "attach_multiple": true,
-                        "block_reattach": false,
-                        "duration": "0",
-                        "grace_period": 0,
-                        "example": null,
-                        "expiration_conf": "0",
-                        "handler_companies": [
-                            {
-                                "uid": "102782"
-                            }
-                        ],
-                        "in_trash": false,
-                        "instanceof": "documento_atributo",
-                        "is_certification": false,
-                        "is_downloadable": true,
-                        "is_own": true,
-                        "kinds": [],
-                        "labels": [],
-                        "level1": true,
-                        "level2": true,
-                        "level3": true,
-                        "level4": true,
-                        "mandatory": true,
-                        "manual_expiring": false,
-                        "multiple": false,
-                        "name": "Información de riesgos a terceros COVID-19",
-                        "origin": {
-                            "uid": "102782",
-                            "type": "company",
-                            "route": {
-                                "name": "company",
-                                "params": {
-                                    "company": "102782"
-                                }
-                            },
-                            "instanceof": "empresa",
-                            "name": "IKEA IBÉRICA S.A.",
-                            "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                            "context": "Empresa"
-                        },
-                        "parent": false,
-                        "reference": {
-                            "type": "0",
-                            "company": false,
-                            "chain": false,
-                            "contracts": false,
-                            "none": true
-                        },
-                        "replicate": 0,
-                        "requirement_type": {
-                            "uid": 29505
-                        },
-                        "route": {
-                            "name": "requirement",
-                            "params": {
-                                "requirement": "193761"
-                            }
-                        },
-                        "target": "company",
-                        "type": "requirement",
-                        "uid": "193761",
-                        "upload_type": 0,
-                        "validation_criteria": "",
-                        "can_have_attachment": true,
-                        "fields": []
-                    },
-                    "expiration_conf": "0",
-                    "handler_companies": [
-                        {
-                            "uid": "102782"
-                        }
-                    ],
-                    "in_trash": false,
-                    "instanceof": "documento_atributo",
-                    "is_certification": false,
-                    "is_downloadable": false,
-                    "is_own": true,
-                    "kinds": [],
-                    "labels": [],
-                    "level1": false,
-                    "level2": true,
-                    "level3": true,
-                    "level4": true,
-                    "mandatory": true,
-                    "manual_expiring": false,
-                    "multiple": false,
-                    "name": "Recibí Información de riesgos a terceros COVID-19",
-                    "origin": {
-                        "uid": "102782",
-                        "type": "company",
-                        "route": {
-                            "name": "company",
-                            "params": {
-                                "company": "102782"
-                            }
-                        },
-                        "instanceof": "empresa",
-                        "name": "IKEA IBÉRICA S.A.",
-                        "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                        "context": "Empresa"
-                    },
-                    "parent": false,
-                    "reference": {
-                        "type": "0",
-                        "company": false,
-                        "chain": false,
-                        "contracts": false,
-                        "none": true
-                    },
-                    "replicate": 0,
-                    "requirement_type": {
-                        "uid": 29503
-                    },
-                    "route": {
-                        "name": "requirement",
-                        "params": {
-                            "requirement": "193763"
-                        }
-                    },
-                    "target": "company",
-                    "type": "requirement",
-                    "uid": "193763",
-                    "upload_type": 0,
-                    "validation_criteria": "Debe anexar cumplimentada, la plantilla disponible en dokify.",
-                    "can_have_attachment": true,
-                    "fields": []
-                },
+                "ok": false,
+                "open": null,
+                "origin": null,
+                "origin_is_handler": null,
                 "requesters": [
                     "Empresa",
                     "IKEA IBÉRICA S.A."
                 ],
-                "status_code": 0,
-                "ok": false,
-                "open": false,
-                "origin": {
-                    "activity": null,
-                    "address": "Avenida Matapiñonera 9 \r\n28703",
-                    "agreement": "",
-                    "alerts": null,
-                    "business_contact": null,
-                    "business_group": null,
-                    "can_access_aki_ldap": null,
-                    "can_access_leroy_ldap": null,
-                    "can_access_external_visit": null,
-                    "can_pay_for_contracts": false,
-                    "can_suggest": null,
-                    "capital_stock": 19779500,
-                    "checkbox": null,
-                    "client_to_pay": null,
-                    "commercial": "",
-                    "company_homologation_enabled": null,
-                    "completed": null,
-                    "connection": null,
-                    "contact": null,
-                    "contract_homologation_enabled": false,
-                    "contracts": null,
-                    "is_coordinator": null,
-                    "coordinator_access": null,
-                    "corporation": {
-                        "uid": null
-                    },
-                    "country": null,
-                    "cp": "28703",
-                    "cpv": null,
-                    "docs": null,
-                    "env": null,
-                    "exports": null,
-                    "files_quota": null,
-                    "global_id": "d0d4e8fd-aaa9-48df-a89f-9817de14021e",
-                    "has_custom_login": false,
-                    "has_documents_sync_active": false,
-                    "has_generated_invoice_not_paid": null,
-                    "has_maintenances": null,
-                    "has_products": null,
-                    "has_own_requirements": null,
-                    "has_partner": null,
-                    "has_transfer_pending": null,
-                    "header_image": "",
-                    "is_homologated": null,
-                    "homologation_ok": null,
-                    "homologation_progress": null,
-                    "in_trash": null,
-                    "incorporation_date": {
-                        "date": "1983-01-21 14:49:37.000000",
-                        "timezone_type": 3,
-                        "timezone": "UTC"
-                    },
-                    "instanceof": "empresa",
-                    "invoices_count": null,
-                    "is_client": null,
-                    "is_contract": null,
-                    "is_corporation": false,
-                    "is_direct_client": null,
-                    "is_homologation_candidate": null,
-                    "is_login": null,
-                    "is_manager": false,
-                    "is_own": null,
-                    "is_referrer": false,
-                    "is_self_controlled": true,
-                    "is_validation_authority": false,
-                    "is_validation_partner": false,
-                    "kind": {
-                        "0": "company",
-                        "1": "requestable",
-                        "kind": 0,
-                        "is_company": true,
-                        "is_self_employed": false,
-                        "is_temp_agency": false
-                    },
-                    "labels": null,
-                    "legal_rep": "",
-                    "license_for_contracts": "0.000",
-                    "license": null,
-                    "locale": null,
-                    "logo": "https://storage.googleapis.com/dokify-public/c7ea0f27d33dd4290c22350972501385-1501761456.jpg",
-                    "manager": null,
-                    "min_app_version": null,
-                    "module": null,
-                    "mutual_insurer_info": null,
-                    "mutual_insurer": 4,
-                    "name": "IKEA IBÉRICA S.A.",
-                    "network": null,
-                    "num_clients": null,
-                    "num_works": null,
-                    "ok": null,
-                    "only_network": null,
-                    "optimized_payment": false,
-                    "payment_for_application": true,
-                    "prevention_service": "-",
-                    "progress": null,
-                    "read_only": null,
-                    "referrer_commissions": null,
-                    "referrer": null,
-                    "requests": null,
-                    "route": {
-                        "name": "company",
-                        "params": {
-                            "company": 102782
-                        }
-                    },
-                    "shortname": "IKEA IBÉRICA",
-                    "scope_of_action": null,
-                    "state": {
-                        "uid": 28,
-                        "name": "Madrid"
-                    },
-                    "town": {
-                        "uid": 4408,
-                        "name": "San Sebastián de los Reyes"
-                    },
-                    "type": "company",
-                    "uid": 102782,
-                    "upload_limit": null,
-                    "uuid": "company-102782",
-                    "validation_config": null,
-                    "vat": "A28812618",
-                    "visible": null,
-                    "company_homologation_without_documents": null,
-                    "european_vat_question": null,
-                    "has_shared_requirements": null,
-                    "is_homologation_procurement": false,
-                    "has_homologation_private_network": false,
-                    "context": "Empresa"
-                },
-                "origin_is_handler": true,
-                "route": {
-                    "name": "request",
-                    "params": {
-                        "request": "1890263860"
-                    }
-                },
+                "requirement": null,
+                "route": null,
                 "short": "IKEA IBÉRICA S.A. &laquo; Empresa",
-                "trash": false,
-                "type": "request",
-                "uid": "1890263860",
-                "uuid": "request-1890263860",
-                "criteria": "Debe anexar cumplimentada, la plantilla disponible en dokify.",
-                "class": "pending",
                 "status": "Sin anexar",
-                "load": "obligatorio",
-                "manual_conf_expiring": false,
-                "duration": false,
-                "grace_period": 0,
-                "auto_organization": false,
-                "extra_info": false,
-                "attach_multiple": true,
-                "attachment": false,
-                "can_preview": false,
-                "can_urgent": false,
-                "urgent": false,
-                "fileid": false
+                "status_code": 0,
+                "trash": false,
+                "type": null,
+                "uid": "1890263860",
+                "urgent": null,
+                "uuid": null
             }
         }
     }
 }
-
 ```
