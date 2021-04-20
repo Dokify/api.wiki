@@ -1678,8 +1678,8 @@ https://dokify.net/app/company/B61200846/docs
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat | string | CIF de la empresa
-only-mandatory | int | (opcional) Valor "1" si queremos sólo los documentos obligatorios
-only-pending | int | (opcional) Valor "1" si queremos sólo los documentos que tenemos pendientes de anexar
+only-mandatory | int | (opcional) Valor "1" si queremos sólo los documentos obligatorios.
+only-pending | int | (opcional) Valor "1" si queremos sólo los documentos que tenemos pendientes de anexar. En este caso sólo apareceran en el campo "requests" aquellos documentos cuyo campo "status_code" sea "0" (Sin anexar), "3" (Caducado), "4" (Anulado) o en otro estado pero cerca de caducar o validado temporalmente.
 
 ##### Ejemplo Petición
 
