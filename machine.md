@@ -98,10 +98,17 @@ https://dokify.net/app/machine/6305-HSW/status
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat | string | Matrícula de la máquina
+client | string | (opcional) CIF de la empresa cliente
 
 ##### Ejemplo Petición
 
 Se desea consultar el estado de la documentación de la máquina con matrícula `6305-HSW`
+
+GET `https://dokify.net/app/machine/6305-HSW/status`
+
+Se desea consultar el estado de la documentación de la máquina con matrícula `6305-HSW` para el cliente `A00000000`
+
+GET `https://dokify.net/app/machine/6305-HSW/status?client=A00000000`
 
 ##### Ejemplo Respuesta
 
