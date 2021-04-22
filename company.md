@@ -514,6 +514,7 @@ https://dokify.net/app/company/Q4651694D/status
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat|string|CIF de la empresa que queremos consultar su estado
+client|string|CIF|[Opcional] CIF de la empresa cliente
 
 ##### Ejemplo Petición
 
