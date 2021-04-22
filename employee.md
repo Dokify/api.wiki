@@ -84,10 +84,17 @@ https://dokify.net/app/employee/02880109A/status
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat | string | DNI del empleado
+client | string | (opcional) CIF de la empresa cliente
 
 ##### Ejemplo Petición
 
 Se desea consultar el estado de la documentación del empleado con dni `02880109A`
+
+GET `https://dokify.net/app/employee/02880109A/status`
+
+Se desea consultar el estado de la documentación del empleado con dni `02880109A` para el cliente con CIF `A000000000`
+
+GET `https://dokify.net/app/employee/02880109A/status?client=A00000000`
 
 ##### Ejemplo Respuesta
 
