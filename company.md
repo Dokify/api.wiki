@@ -520,8 +520,13 @@ client|string|[opcional] CIF de la empresa cliente
 
 Queremos consultar el estado de la contrata con cif `Q4651694D`
 
-POST
+GET
 https://dokify.net/app/company/Q4651694D/status
+
+Queremos consultar el estado de la contrata con cif `Q4651694D` para el cliente con cif `A000000000`
+
+GET
+https://dokify.net/app/company/Q4651694D/status?client=A000000000
 
 ##### Ejemplo Respuesta
 
