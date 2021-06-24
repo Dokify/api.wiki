@@ -6,6 +6,8 @@
 
 <h3 id="crearinvitacion"> Listado de clientes - `GET /app/clients/list`</h3>
 
+Petición que devuelve una colección de clientes.
+
 ##### URL
 
 https://dokify.net/app/clients/list
