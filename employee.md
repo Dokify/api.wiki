@@ -6,6 +6,7 @@
 | [Listar asignaciones](#asignacion-empleado) | GET | `/employee/:vat/assignments` 
 | [Información](#datos-asociados) | GET | `/employee/:vat/info` 
 | [Documentos](#documentos) | GET | `/employee/:vat/docs`
+| [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
 
 -------------------
 
@@ -830,3 +831,58 @@ HTTP code: `200`
     }
 }
 ```
+
+-------------------
+
+### Información de acceso de empleado - `GET /employee/:vat/access-info/organization/:organization` <a id="acceso" />
+
+Devuelve, en formato JSON, la información de acceso del empleado, incluídas las asignaciones para ese organizador.
+
+##### URL
+
+https://dokify.net/employee/17745735Q/access-info/organization/10379
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | DNI del empleado
+organization | integer | Identificador del organizador
+
+##### Ejemplo Petición
+
+Se desea consultar la información del empleado con dni `17745735Q` para el organizador `10379`
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
+{
+  "employee": {
+    "name": "Daniel",
+    "surname": "Aznar Maldonado",
+    "full_name": "Daniel Aznar Maldonado",
+    "vat": "17745735Q"
+  },
+  "date": "12-07-2021",
+  "external_visit": false,
+  "companies": [
+    {
+      "vat": "B50903780",
+      "name": "Arainstall",
+      "assignments": [
+        {
+          "uid": "190674",
+          "name": "CLASE B1",
+          "description": " - Manejo de equipos no productivos: servicios generales, limpieza, jardinería, servicio de alimentación, embalaje manual, personalización, manipuladores de chatarra o residuos.\r\n\r\n- Trabajos de oficinas (Informática, administración, etc)"
+        }
+      ]
+    }
+  ],
+  "valid": true,
+  "expiration_date": "15/08/2021"
+}
+```
+
+-------------------
