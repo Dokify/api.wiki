@@ -5,6 +5,7 @@
 | [Listar asignaciones](#asignacion-maquina) | GET | `/machine/:vat/assignments` 
 | [Información](#datos-asociados) | GET | `/machine/:vat/info` 
 | [Documentos](#documentos) | GET | `/machine/:vat/docs`
+| [Configuración de clientes](#config-clients) | POST | `/machine/:vat/config-clients`
 
 -------------------
 
@@ -513,3 +514,36 @@ HTTP code: `200`
     }
 }
 ```
+
+-------------------
+
+<h3 id="config-clients"> Configurar clientes - `POST /machine/:vat/config-clients`</h3>
+
+Configurar la visibilidad de clientes para la máquina indicada.
+
+##### URL
+
+https://dokify.dev/app/machine/5968PLN/config-clients
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | Matrícula de la máquina
+
+#### Ejemplo Petición
+
+Queremos añadir visibilidad para estos clientes:
+
+- clients: ["G02833127", "04431940R", "A30906721"]
+
+POST
+https://dokify.dev/app/machine/5968PLN/config-clients?clients[]=G02833127&clients[]=04431940R&clients[]=A30906721
+
+##### Ejemplo Respuesta
+
+HTTP code: `201` si se ha añadido visibilidad para alguno de los clientes.
+
+HTTP code: `200` si los clientes ya tenían visibilidad para esa máquina.
+
+-------------------
