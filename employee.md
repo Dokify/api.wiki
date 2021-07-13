@@ -7,6 +7,7 @@
 | [Información](#datos-asociados) | GET | `/employee/:vat/info` 
 | [Documentos](#documentos) | GET | `/employee/:vat/docs`
 | [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
+| [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
 
 -------------------
 
@@ -884,5 +885,36 @@ HTTP code: `200`
   "expiration_date": "15/08/2021"
 }
 ```
+
+-------------------
+
+<h3 id="config-clients"> Configurar clientes - `POST /employee/:vat/config-clients`</h3>
+
+Configurar la visibilidad de clientes para el empleado indicado.
+
+##### URL
+
+https://dokify.dev/app/employee/55555333/config-clients
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | DNI del empleado
+
+#### Ejemplo Petición
+
+Queremos añadir visibilidad para estos clientes:
+
+- clients: ["G02833127", "04431940R", "A30906721"]
+
+POST
+https://dokify.dev/app/employee/55555333/config-clients?clients[]=G02833127&clients[]=04431940R&clients[]=A30906721
+
+##### Ejemplo Respuesta
+
+HTTP code: `201` si se ha añadido visibilidad para alguno de los clientes
+
+HTTP code: `200` si los clientes ya tenían visibilidad para ese empleado
 
 -------------------
