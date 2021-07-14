@@ -8,6 +8,7 @@
 | [Documentos](#documentos) | GET | `/employee/:vat/docs`
 | [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
+| [Enviar a papelera](#trash) | POST | `/employee/:vat/send-trash`
 
 -------------------
 
@@ -918,3 +919,29 @@ HTTP code: `201` si se ha añadido visibilidad para alguno de los clientes
 HTTP code: `200` si los clientes ya tenían visibilidad para ese empleado
 
 -------------------
+
+<h3 id="trash"> Enviar a papelera - `POST /employee/:vat/send-trash`</h3>
+
+Enviar un empleado a la papelera
+
+##### URL
+
+https://dokify.dev/app/employee/55555333/send-trash
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | DNI del empleado
+
+#### Ejemplo Petición
+
+POST
+https://dokify.dev/app/employee/55555333/send-trash
+
+##### Ejemplo Respuesta
+
+HTTP code: `200` si se ha enviado correctamente a la papelera
+
+-------------------
+
