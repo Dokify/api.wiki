@@ -120,7 +120,7 @@ Datos más relevantes en la respuesta:
 
 
 
-### Listar Grupos - `POST /app/company/groups/list`
+### Listar Grupos - `GET /app/company/groups/list`
 
 Devuelve un listado en formato JSON de los grupos de la empresa, cada grupo incluye los datos más relevantes
 
