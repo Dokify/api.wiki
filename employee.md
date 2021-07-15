@@ -483,7 +483,7 @@ only-pending | int | (opcional) Valor "1" si queremos sólo los documentos que t
 ##### Ejemplo Petición
 
 Se desea consultar los documentos obligatorios que le faltan por anexar al empleado con nif 51415702F.
-GET https://dokify.dev/app/empleado/51415702F/docs?only-mandatory=1&only-pending=1
+GET https://dokify.net/app/empleado/51415702F/docs?only-mandatory=1&only-pending=1
 
 ##### Ejemplo Respuesta
 
@@ -895,7 +895,7 @@ Configurar la visibilidad de clientes para el empleado indicado.
 
 ##### URL
 
-https://dokify.dev/app/employee/55555333/config-clients
+https://dokify.net/app/employee/55555333/config-clients
 
 ##### Parámetros
 
@@ -910,7 +910,7 @@ Queremos añadir visibilidad para estos clientes:
 - clients: ["G02833127", "04431940R", "A30906721"]
 
 POST
-https://dokify.dev/app/employee/55555333/config-clients?clients[]=G02833127&clients[]=04431940R&clients[]=A30906721
+https://dokify.net/app/employee/55555333/config-clients?clients[]=G02833127&clients[]=04431940R&clients[]=A30906721
 
 ##### Ejemplo Respuesta
 
@@ -926,7 +926,7 @@ Enviar un empleado a la papelera
 
 ##### URL
 
-https://dokify.dev/app/employee/55555333/send-trash
+https://dokify.net/app/employee/55555333/send-trash
 
 ##### Parámetros
 
@@ -937,7 +937,7 @@ vat | string | DNI del empleado
 #### Ejemplo Petición
 
 POST
-https://dokify.dev/app/employee/55555333/send-trash
+https://dokify.net/app/employee/55555333/send-trash
 
 ##### Ejemplo Respuesta
 
