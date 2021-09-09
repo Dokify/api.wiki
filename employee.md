@@ -1033,7 +1033,7 @@ https://dokify.net/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:gr
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-vat|string|DNI del empleado a la que queremos asginar los grupos
+vat|string|DNI del empleado al que queremos asignar los grupos
 group|array|Ids de los grupos que queremos asignar
 
 ##### Ejemplo Petición
