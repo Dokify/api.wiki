@@ -946,3 +946,39 @@ HTTP code: `200` si se ha enviado correctamente a la papelera
 
 -------------------
 
+### Asignar Grupos - POST `/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+
+Devuelve un listado en formato JSON de las asignaciones realizadas que incluye los datos más relevantes de cada asignación.
+
+Datos por cada asignación:
+```json
+{}
+```
+
+##### URL
+
+https://dokify.net/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|string|DNI del empleado a la que queremos asginar los grupos
+group|array|Ids de los grupos que queremos asignar
+
+##### Ejemplo Petición
+
+Queremos asignar el grupo con id `68022` al empleado con dni `N3870474H`
+
+POST
+https://dokify.net/app/employee/N3870474H/assign/groups?group[]=68022
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```json
+[]
+```
+
+---
