@@ -19,4 +19,4 @@ Authorization: TOKENAUTHORIZATION
 
 [clients](https://github.com/Dokify/api/wiki/clients)
 
-[users](https://github.com/Dokify/api/wiki/users)
+[user](https://github.com/Dokify/api/wiki/user)
