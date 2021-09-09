@@ -952,7 +952,77 @@ Devuelve un listado en formato JSON de las asignaciones realizadas que incluye l
 
 Datos por cada asignación:
 ```json
-{}
+{
+    "description": null,
+    "duration_days": null,
+    "element": null,
+    "group": {
+      "active": true,
+      "can_access_folders": null,
+      "category": "activity",
+      "company": null,
+      "coordinator": null,
+      "has_client_relation": null,
+      "related_client": null,
+      "description": "",
+      "has_shared_requirements": null,
+      "instanceof": null,
+      "is_own": null,
+      "kind": null,
+      "login_is_coordinator": null,
+      "module": null,
+      "name": "ALQUILER DE VEHÍCULOS/EQUIPOS",
+      "num_companies": null,
+      "num_employees": null,
+      "num_machines": null,
+      "organization": null,
+      "route": null,
+      "type": "group",
+      "uid": 81118,
+      "uuid": null,
+      "can_edit_address": false,
+      "can_edit_duration": false,
+      "start_date": null,
+      "end_date": null,
+      "about_expire_email_date": null,
+      "expired_email_date": null,
+      "completed_percentage": 0,
+      "address": "",
+      "requests_attached": "2",
+      "requests_rejected": "0",
+      "requests_expired": "2",
+      "requests_validated": "1",
+      "requests_pending": "3",
+      "docs_status_updated_at": {
+        "date": "2021-08-06 09:00:57.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      },
+      "is_relevant": false,
+      "in_progress": true
+    },
+    "is_bounce": null,
+    "locked": null,
+    "organization": {
+      "category": null,
+      "company": null,
+      "instanceof": null,
+      "name": "ACTIVIDADES",
+      "route": null,
+      "type": null,
+      "uid": 3353,
+      "hierarchy": null,
+      "mandatory": null,
+      "readonly": null,
+      "has_client_relation": null,
+      "notification": null,
+      "global_id": null
+    },
+    "starting_date": null,
+    "type": null,
+    "uid": 734412227,
+    "has_all_documents_valid": -1
+}
 ```
 
 ##### URL
@@ -968,17 +1038,89 @@ group|array|Ids de los grupos que queremos asignar
 
 ##### Ejemplo Petición
 
-Queremos asignar el grupo con id `68022` al empleado con dni `N3870474H`
+Queremos asignar el grupo con id `81118` al empleado con dni `55555333`
 
 POST
-https://dokify.net/app/employee/N3870474H/assign/groups?group[]=68022
+https://dokify.net/app/employee/55555333/assign/groups?group[]=81118
 
 ##### Ejemplo Respuesta
 
 HTTP code: `200`
 
 ```json
-[]
+[
+  {
+    "description": null,
+    "duration_days": null,
+    "element": null,
+    "group": {
+      "active": true,
+      "can_access_folders": null,
+      "category": "activity",
+      "company": null,
+      "coordinator": null,
+      "has_client_relation": null,
+      "related_client": null,
+      "description": "",
+      "has_shared_requirements": null,
+      "instanceof": null,
+      "is_own": null,
+      "kind": null,
+      "login_is_coordinator": null,
+      "module": null,
+      "name": "ALQUILER DE VEHÍCULOS/EQUIPOS",
+      "num_companies": null,
+      "num_employees": null,
+      "num_machines": null,
+      "organization": null,
+      "route": null,
+      "type": "group",
+      "uid": 81118,
+      "uuid": null,
+      "can_edit_address": false,
+      "can_edit_duration": false,
+      "start_date": null,
+      "end_date": null,
+      "about_expire_email_date": null,
+      "expired_email_date": null,
+      "completed_percentage": 0,
+      "address": "",
+      "requests_attached": "2",
+      "requests_rejected": "0",
+      "requests_expired": "2",
+      "requests_validated": "1",
+      "requests_pending": "3",
+      "docs_status_updated_at": {
+        "date": "2021-08-06 09:00:57.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      },
+      "is_relevant": false,
+      "in_progress": true
+    },
+    "is_bounce": null,
+    "locked": null,
+    "organization": {
+      "category": null,
+      "company": null,
+      "instanceof": null,
+      "name": "ACTIVIDADES",
+      "route": null,
+      "type": null,
+      "uid": 3353,
+      "hierarchy": null,
+      "mandatory": null,
+      "readonly": null,
+      "has_client_relation": null,
+      "notification": null,
+      "global_id": null
+    },
+    "starting_date": null,
+    "type": null,
+    "uid": 734412227,
+    "has_all_documents_valid": -1
+  }
+]
 ```
 
 ---
