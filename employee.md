@@ -9,6 +9,7 @@
 | [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
 | [Enviar a papelera](#trash) | POST | `/employee/:vat/send-trash`
+| [Asignar Grupos](#asignar-grupos) | POST | `/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 -------------------
 
