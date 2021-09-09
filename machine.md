@@ -645,7 +645,7 @@ group|array|Ids de los grupos que queremos asignar
 Queremos asignar el grupo con id `79775` a la máquina con matrícula `5968PLN`
 
 POST
-https://dokify.net/app/employee/5968PLN/assign/groups?group[]=79775
+https://dokify.net/app/machine/5968PLN/assign/groups?group[]=79775
 
 ##### Ejemplo Respuesta
 
