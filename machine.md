@@ -637,7 +637,7 @@ https://dokify.net/app/machine/:vat/assign/groups?group[]=:groupId1&group[]=:gro
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-vat|string|matrícula de la máquina a la que queremos asginar los grupos
+vat|string|matrícula de la máquina a la que queremos asignar los grupos
 group|array|Ids de los grupos que queremos asignar
 
 ##### Ejemplo Petición
