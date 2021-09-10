@@ -1267,10 +1267,17 @@ https://dokify.net/app/company/B80406960/assignments
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat | string | CIF de la empresa
+client | string | [opcional] CIF del cliente
 
 ##### Ejemplo Petición
 
 Se desea consultar el listado de las asignaciones que tiene una empresa con cif `B80406960`.
+
+GET https://dokify.net/app/company/B80406960/assignments
+
+Queremos el listado de asignaciones de dicha empresa para el cliente con cif A000000000
+
+GET https://dokify.net/app/company/B80406960/assignments?client=A000000000
 
 ##### Ejemplo Respuesta
 
