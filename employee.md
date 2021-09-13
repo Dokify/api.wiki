@@ -123,10 +123,17 @@ https://dokify.net/app/employee/51415702F/assignments
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat | string | DNI del empleado
+client | string | [opcional] CIF del cliente
 
 ##### Ejemplo Petición
 
 Se desea consultar el listado de las asignaciones que tiene el empleado con dni `51415702F`.
+
+GET https://dokify.net/app/employee/51415702F/assignments
+
+Queremos el listado de asignaciones de dicho empleado para el cliente con cif A000000000
+
+GET https://dokify.net/app/employee/51415702F/assignments?client=A000000000
 
 ##### Ejemplo Respuesta
 
