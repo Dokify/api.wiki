@@ -135,10 +135,17 @@ https://dokify.net/app/machine/1136-FLZ/assignments
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 vat | string | Matrícula de la máquina
+client | string | [opcional] CIF del cliente
 
 ##### Ejemplo Petición
 
 Se desea consultar el listado de asignaciones que tiene la máquina con matrícula `1136-FLZ`.
+
+GET https://dokify.net/app/machine/1136-FLZ/assignments
+
+Queremos el listado de asignaciones de dicha máquina para el cliente con cif A000000000
+
+GET https://dokify.net/app/machine/1136-FLZ/assignments?client=A000000000
 
 ##### Ejemplo Respuesta
 
