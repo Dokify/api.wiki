@@ -850,7 +850,7 @@ Devuelve, en formato JSON, la información de acceso del empleado, incluídas la
 
 ##### URL
 
-https://dokify.net/employee/17745735Q/access-info/organization/10379
+https://dokify.net/app/employee/17745735Q/access-info/organization/10379
 
 ##### Parámetros
 
