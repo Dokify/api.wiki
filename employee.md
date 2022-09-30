@@ -39,7 +39,7 @@ Ejemplo:
 
 ##### URL
 
-https://dokify.net/app/employee/offline
+https://app.dokify.net/app/employee/offline
 
 ##### Parámetros
 
@@ -52,7 +52,7 @@ void
 Queremos obtener los empleados de la red de mi empresa, y su estado de acreditación.
 
 GET
-https://dokify.net/app/employee/offline
+https://app.dokify.net/app/employee/offline
 
 ##### Ejemplo Respuesta
 
@@ -81,7 +81,7 @@ Devuelve, en formato JSON, el estado de la documentación del empleado.
 
 ##### URL
 
-https://dokify.net/app/employee/02880109A/status
+https://app.dokify.net/app/employee/02880109A/status
 
 ##### Parámetros
 
@@ -94,11 +94,11 @@ client | string | (opcional) CIF de la empresa cliente
 
 Se desea consultar el estado de la documentación del empleado con dni `02880109A`
 
-GET `https://dokify.net/app/employee/02880109A/status`
+GET `https://app.dokify.net/app/employee/02880109A/status`
 
 Se desea consultar el estado de la documentación del empleado con dni `02880109A` para el cliente con CIF `A000000000`
 
-GET `https://dokify.net/app/employee/02880109A/status?client=A00000000`
+GET `https://app.dokify.net/app/employee/02880109A/status?client=A00000000`
 
 ##### Ejemplo Respuesta
 
@@ -116,7 +116,7 @@ Devuelve, en formato JSON, las asignaciones que tiene el empleado.
 
 ##### URL
 
-https://dokify.net/app/employee/51415702F/assignments
+https://app.dokify.net/app/employee/51415702F/assignments
 
 ##### Parámetros
 
@@ -129,11 +129,11 @@ client | string | [opcional] CIF del cliente
 
 Se desea consultar el listado de las asignaciones que tiene el empleado con dni `51415702F`.
 
-GET https://dokify.net/app/employee/51415702F/assignments
+GET https://app.dokify.net/app/employee/51415702F/assignments
 
 Queremos el listado de asignaciones de dicho empleado para el cliente con cif A000000000
 
-GET https://dokify.net/app/employee/51415702F/assignments?client=A000000000
+GET https://app.dokify.net/app/employee/51415702F/assignments?client=A000000000
 
 ##### Ejemplo Respuesta
 
@@ -353,7 +353,7 @@ Dar de alta un empleado en una empresa. Si ya existe en otra empresa se solicita
 
 ##### URL
 
-https://dokify.net/app/employee
+https://app.dokify.net/app/employee
 
 ##### Parámetros
 
@@ -376,7 +376,7 @@ Queremos invitar a un empleado con los siguientes datos:
 - email: prob2an345do12@correo.es
 
 POST
-https://dokify.net/app/employee
+https://app.dokify.net/app/employee
 
 ##### Ejemplo Respuesta
 
@@ -417,7 +417,7 @@ Devuelve, en formato JSON, la información del empleado, incluídos los datos as
 
 ##### URL
 
-https://dokify.net/app/employee/58978568T/info
+https://app.dokify.net/app/employee/58978568T/info
 
 ##### Parámetros
 
@@ -478,7 +478,7 @@ Devuelve, en formato JSON, todos los tipos de documento que se solicitan al empl
 
 ##### URL
 
-https://dokify.net/app/employee/51415702F/docs
+https://app.dokify.net/app/employee/51415702F/docs
 
 ##### Parámetros
 
@@ -491,7 +491,7 @@ only-pending | int | (opcional) Valor "1" si queremos sólo los documentos que t
 ##### Ejemplo Petición
 
 Se desea consultar los documentos obligatorios que le faltan por anexar al empleado con nif 51415702F.
-GET https://dokify.net/app/empleado/51415702F/docs?only-mandatory=1&only-pending=1
+GET https://app.dokify.net/app/empleado/51415702F/docs?only-mandatory=1&only-pending=1
 
 ##### Ejemplo Respuesta
 
@@ -850,7 +850,7 @@ Devuelve, en formato JSON, la información de acceso del empleado, incluídas la
 
 ##### URL
 
-https://dokify.net/app/employee/17745735Q/access-info/organization/10379
+https://app.dokify.net/app/employee/17745735Q/access-info/organization/10379
 
 ##### Parámetros
 
@@ -903,7 +903,7 @@ Configurar la visibilidad de clientes para el empleado indicado.
 
 ##### URL
 
-https://dokify.net/app/employee/55555333/config-clients
+https://app.dokify.net/app/employee/55555333/config-clients
 
 ##### Parámetros
 
@@ -918,7 +918,7 @@ Queremos añadir visibilidad para estos clientes:
 - clients: ["G02833127", "04431940R", "A30906721"]
 
 POST
-https://dokify.net/app/employee/55555333/config-clients?clients[]=G02833127&clients[]=04431940R&clients[]=A30906721
+https://app.dokify.net/app/employee/55555333/config-clients?clients[]=G02833127&clients[]=04431940R&clients[]=A30906721
 
 ##### Ejemplo Respuesta
 
@@ -934,7 +934,7 @@ Enviar un empleado a la papelera
 
 ##### URL
 
-https://dokify.net/app/employee/55555333/send-trash
+https://app.dokify.net/app/employee/55555333/send-trash
 
 ##### Parámetros
 
@@ -945,7 +945,7 @@ vat | string | DNI del empleado
 #### Ejemplo Petición
 
 POST
-https://dokify.net/app/employee/55555333/send-trash
+https://app.dokify.net/app/employee/55555333/send-trash
 
 ##### Ejemplo Respuesta
 
@@ -1034,7 +1034,7 @@ Datos por cada asignación:
 
 ##### URL
 
-https://dokify.net/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2
+https://app.dokify.net/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2
 
 ##### Parámetros
 
@@ -1048,7 +1048,7 @@ group|array|Ids de los grupos que queremos asignar
 Queremos asignar el grupo con id `81118` al empleado con dni `55555333`
 
 POST
-https://dokify.net/app/employee/55555333/assign/groups?group[]=81118
+https://app.dokify.net/app/employee/55555333/assign/groups?group[]=81118
 
 ##### Ejemplo Respuesta
 
