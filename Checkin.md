@@ -197,7 +197,7 @@ Devuelve el número de checkins realizados en los centros de trabajo del usuario
 
 ##### URL
 
-https://dokify.net/app/checkin
+https://app.dokify.net/app/checkin
 
 ##### Parámetros
 
@@ -214,7 +214,7 @@ Queremos obtener el número total de checkins en un día.
 `interval=P1D`
 
 GET
-https://dokify.net/app/checkin?interval=P1D&count=total
+https://app.dokify.net/app/checkin?interval=P1D&count=total
 
 ##### Ejemplo Respuesta
 
@@ -232,7 +232,7 @@ Realizar un checkin para un empleado perteneciente a una empresa concreta. El ch
 
 ##### URL
 
-https://dokify.net/app/checkin
+https://app.dokify.net/app/checkin
 
 ##### Parámetros
 
@@ -264,7 +264,7 @@ Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
 ##### Ejemplo Petición
 
 POST
-https://dokify.net/app/checkin?company=50546166D&employee=79777848W
+https://app.dokify.net/app/checkin?company=50546166D&employee=79777848W
 
 ##### Ejemplo Respuesta
 
@@ -283,7 +283,7 @@ Una vez hayan pasado 3 minutos la siguiente petición registrará el checkout de
 
 ##### URL
 
-https://dokify.net/app/qr/:id
+https://app.dokify.net/app/qr/:id
 
 ##### Parámetros
 
@@ -314,7 +314,7 @@ Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
 ##### Ejemplo Petición
 
 POST
-https://dokify.net/app/qr/678136
+https://app.dokify.net/app/qr/678136
 
 ##### Ejemplo Respuesta
 
@@ -332,7 +332,7 @@ Devuelve el recurso `checkin` deseado.
 
 ##### URL
 
-https://dokify.net/app/checkin/:id
+https://app.dokify.net/app/checkin/:id
 
 ##### Parámetros
 
@@ -349,7 +349,7 @@ Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 ##### Ejemplo Petición
 
 GET
-https://dokify.net/app/checkin/861713
+https://app.dokify.net/app/checkin/861713
 
 ##### Ejemplo Respuesta
 
