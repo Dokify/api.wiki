@@ -15,7 +15,7 @@ Crear un grupo dentro de la organización de mi empresa.
 
 ##### URL
 
-https://dokify.net/app/group
+https://app.dokify.net/app/group
 
 ##### Parámetros
 
@@ -30,7 +30,7 @@ description|string|Descripción del grupo creado
 Queremos crear un grupo con nombre 'Centro de Algeciras' en el organizador uid:'3248'.
 
 POST
-https://dokify.net/app/group/
+https://app.dokify.net/app/group/
 
 Parámetros form-data
 organization: 3248
@@ -116,7 +116,7 @@ Datos del estado de la documentación del grupo:
 
 ##### URL
 
-https://dokify.net/app/group/:group/status
+https://app.dokify.net/app/group/:group/status
 
 ##### Parámetros
 
@@ -129,7 +129,7 @@ group|string|Id del grupo que queremos consultar
 Queremos consultar el estado de la documentación del grupo con id `68752`.
 
 GET
-https://dokify.net/app/group/68752/status
+https://app.dokify.net/app/group/68752/status
 
 ##### Ejemplo Respuesta
 
@@ -169,7 +169,7 @@ Datos del estado de la documentación del grupo:
 
 ##### URL
 
-https://dokify.net/app/group/:group/requests/company/:vat/status
+https://app.dokify.net/app/group/:group/requests/company/:vat/status
 
 ##### Parámetros
 
@@ -183,7 +183,7 @@ vat|string|CIF de la empresa que queremos consultar
 Queremos consultar el estado de la documentación del grupo con id `68752`.
 
 GET
-https://dokify.net/app/group/68752/requests/company/B123456789/status
+https://app.dokify.net/app/group/68752/requests/company/B123456789/status
 
 ##### Ejemplo Respuesta
 
