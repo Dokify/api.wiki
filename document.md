@@ -13,7 +13,7 @@ Subir un documento de empleado.
 
 ##### URL
 
-https://dokify.net/app/document/:documentid/upload/employee/:employeeVat
+https://app.dokify.net/app/document/:documentid/upload/employee/:employeeVat
 
 ##### Parámetros
 
@@ -32,7 +32,7 @@ expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y
 Queremos subir el documento 'Reconocimiento médico' al empleado con DNI 51324363R
 
 POST
-https://dokify.net/app/document/23/employee/51324363R
+https://app.dokify.net/app/document/23/employee/51324363R
 
 
 ##### Ejemplo Respuesta
@@ -48,7 +48,7 @@ Subir un documento de máquina.
 
 ##### URL
 
-https://dokify.net/app/document/:documentid/upload/machine/:machineVat
+https://app.dokify.net/app/document/:documentid/upload/machine/:machineVat
 
 ##### Parámetros
 
@@ -67,7 +67,7 @@ expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y
 Queremos subir el documento 'Ficha Técnica' a la máquina con Matrícula BH2345R
 
 POST
-https://dokify.net/app/document/170/machine/51324363R
+https://app.dokify.net/app/document/170/machine/51324363R
 
 
 ##### Ejemplo Respuesta
@@ -83,7 +83,7 @@ Subir un documento de empresa.
 
 ##### URL
 
-https://dokify.net/app/document/:documentid/upload/machine/:machineVat
+https://app.dokify.net/app/document/:documentid/upload/machine/:machineVat
 
 ##### Parámetros
 
@@ -102,7 +102,7 @@ expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y
 Queremos subir el documento 'Certificado de estar al corriente de las obligaciones tributarias' a la empresa con CIF E40661795
 
 POST
-https://dokify.net/app/document/802/company/E40661795
+https://app.dokify.net/app/document/802/company/E40661795
 
 
 ##### Ejemplo Respuesta
