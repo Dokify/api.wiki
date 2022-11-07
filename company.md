@@ -17,7 +17,7 @@ Crear una invitación para que una empresa trabaje como mi contrata en dokify.
 
 ##### URL
 
-https://dokify.net/app/company/invitation/send
+https://app.dokify.net/app/company/invitation/send
 
 ##### Parámetros
 
@@ -43,7 +43,7 @@ Queremos invitar a un empresa con los siguientes datos:
 
 
 POST
-https://dokify.net/app/company/invitation/send
+https://app.dokify.net/app/company/invitation/send
 
 ##### Ejemplo Respuesta
 
@@ -189,7 +189,7 @@ Datos por cada grupo:
 
 ##### URL
 
-https://dokify.net/app/company/groups/list
+https://app.dokify.net/app/company/groups/list
 
 ##### Parámetros
 
@@ -199,7 +199,7 @@ organization|int|[opcional] Id del organizador por el que queremos filtrar
 
 ##### Ejemplo Petición
 
-GET https://dokify.net/app/company/groups/list?organization=961
+GET https://app.dokify.net/app/company/groups/list?organization=961
 
 ##### Ejemplo Respuesta
 
@@ -406,7 +406,7 @@ Datos por cada asignación:
 
 ##### URL
 
-https://dokify.net/app/company/:vat/assign/groups?group[]=:groupId1
+https://app.dokify.net/app/company/:vat/assign/groups?group[]=:groupId1
 
 ##### Parámetros
 
@@ -420,7 +420,7 @@ group|array|Ids de los grupos que queremos asignar
 Queremos asignar el grupo con id `68022` a la empresa con cif `N3870474H`
 
 POST
-https://dokify.net/app/company/N3870474H/assign/groups?group[]=68022
+https://app.dokify.net/app/company/N3870474H/assign/groups?group[]=68022
 
 ##### Ejemplo Respuesta
 
@@ -507,7 +507,7 @@ Datos por cada asignación:
 
 ##### URL
 
-https://dokify.net/app/company/Q4651694D/status
+https://app.dokify.net/app/company/Q4651694D/status
 
 ##### Parámetros
 
@@ -521,12 +521,12 @@ client|string|[opcional] CIF de la empresa cliente
 Queremos consultar el estado de la contrata con cif `Q4651694D`
 
 GET
-https://dokify.net/app/company/Q4651694D/status
+https://app.dokify.net/app/company/Q4651694D/status
 
 Queremos consultar el estado de la contrata con cif `Q4651694D` para el cliente con cif `A000000000`
 
 GET
-https://dokify.net/app/company/Q4651694D/status?client=A000000000
+https://app.dokify.net/app/company/Q4651694D/status?client=A000000000
 
 ##### Ejemplo Respuesta
 
@@ -655,7 +655,7 @@ Datos por cada documento anulado:
 
 ##### URL
 
-https://dokify.net/app/company/Q3464627C/reqtype/reject/all?comment=Comentario%20de%20Ejemplo
+https://app.dokify.net/app/company/Q3464627C/reqtype/reject/all?comment=Comentario%20de%20Ejemplo
 
 ##### Parámetros
 
@@ -669,7 +669,7 @@ comment|string|[opcional] Comentario mostrado en la aplicación para tener un co
 Queremos anular toda la documentación de la empresa con id `93443`.
 
 POST
-https://dokify.net/app/company/Q3464627C/reqtype/reject/all
+https://app.dokify.net/app/company/Q3464627C/reqtype/reject/all
 
 ##### Ejemplo Respuesta
 
@@ -1260,7 +1260,7 @@ Devuelve, en formato JSON, las asignaciones que tiene la empresa.
 
 ##### URL
 
-https://dokify.net/app/company/B80406960/assignments
+https://app.dokify.net/app/company/B80406960/assignments
 
 ##### Parámetros
 
@@ -1273,11 +1273,11 @@ client | string | [opcional] CIF del cliente
 
 Se desea consultar el listado de las asignaciones que tiene una empresa con cif `B80406960`.
 
-GET https://dokify.net/app/company/B80406960/assignments
+GET https://app.dokify.net/app/company/B80406960/assignments
 
 Queremos el listado de asignaciones de dicha empresa para el cliente con cif A000000000
 
-GET https://dokify.net/app/company/B80406960/assignments?client=A000000000
+GET https://app.dokify.net/app/company/B80406960/assignments?client=A000000000
 
 ##### Ejemplo Respuesta
 
@@ -1565,7 +1565,7 @@ Devuelve, en formato JSON, la información de la empresa, incluídos los datos a
 
 ##### URL
 
-https://dokify.net/app/company/B61200846/info
+https://app.dokify.net/app/company/B61200846/info
 
 ##### Parámetros
 
@@ -1684,7 +1684,7 @@ Devuelve, en formato JSON, todos los tipos de documento que se solicitan a la em
 
 ##### URL
 
-https://dokify.net/app/company/B61200846/docs
+https://app.dokify.net/app/company/B61200846/docs
 
 ##### Parámetros
 
