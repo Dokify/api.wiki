@@ -10,12 +10,12 @@ Petición que devuelve una colección de clientes.
 
 ##### URL
 
-https://dokify.net/app/clients/list
+https://app.dokify.net/app/clients/list
 
 #### Ejemplo Petición
 
 GET
-https://dokify.net/app/clients/list
+https://app.dokify.net/app/clients/list
 
 ##### Ejemplo Respuesta
 
