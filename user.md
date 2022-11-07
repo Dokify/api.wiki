@@ -86,7 +86,7 @@ Datos por cada asignación:
 
 ##### URL
 
-https://dokify.net/app/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2
+https://app.dokify.net/app/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2
 
 ##### Parámetros
 
@@ -100,7 +100,7 @@ group|array|Ids de los grupos que queremos asignar
 Queremos asignar el grupo con id `79775` al usuario con id `86259`
 
 POST
-https://dokify.net/app/user/86259/assign/groups?group[]=79775
+https://app.dokify.net/app/user/86259/assign/groups?group[]=79775
 
 ##### Ejemplo Respuesta
 
