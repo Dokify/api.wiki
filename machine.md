@@ -40,7 +40,7 @@ Ejemplo:
 
 ##### URL
 
-https://dokify.net/app/machine/offline
+https://app.dokify.net/app/machine/offline
 
 ##### Parámetros
 
@@ -53,7 +53,7 @@ void
 Queremos obtener las máquinas de la red de mi empresa, y su estado de acreditación.
 
 GET
-https://dokify.net/app/machine/offline
+https://app.dokify.net/app/machine/offline
 
 ##### Ejemplo Respuesta
 
@@ -93,7 +93,7 @@ Devuelve, en formato JSON, el estado de la documentación de la máquina.
 
 ##### URL
 
-https://dokify.net/app/machine/6305-HSW/status
+https://app.dokify.net/app/machine/6305-HSW/status
 
 ##### Parámetros
 
@@ -106,11 +106,11 @@ client | string | (opcional) CIF de la empresa cliente
 
 Se desea consultar el estado de la documentación de la máquina con matrícula `6305-HSW`
 
-GET `https://dokify.net/app/machine/6305-HSW/status`
+GET `https://app.dokify.net/app/machine/6305-HSW/status`
 
 Se desea consultar el estado de la documentación de la máquina con matrícula `6305-HSW` para el cliente `A00000000`
 
-GET `https://dokify.net/app/machine/6305-HSW/status?client=A00000000`
+GET `https://app.dokify.net/app/machine/6305-HSW/status?client=A00000000`
 
 ##### Ejemplo Respuesta
 
@@ -128,7 +128,7 @@ Devuelve, en formato JSON, las asignaciones que tiene la máquina.
 
 ##### URL
 
-https://dokify.net/app/machine/1136-FLZ/assignments
+https://app.dokify.net/app/machine/1136-FLZ/assignments
 
 ##### Parámetros
 
@@ -141,11 +141,11 @@ client | string | [opcional] CIF del cliente
 
 Se desea consultar el listado de asignaciones que tiene la máquina con matrícula `1136-FLZ`.
 
-GET https://dokify.net/app/machine/1136-FLZ/assignments
+GET https://app.dokify.net/app/machine/1136-FLZ/assignments
 
 Queremos el listado de asignaciones de dicha máquina para el cliente con cif A000000000
 
-GET https://dokify.net/app/machine/1136-FLZ/assignments?client=A000000000
+GET https://app.dokify.net/app/machine/1136-FLZ/assignments?client=A000000000
 
 ##### Ejemplo Respuesta
 
@@ -162,7 +162,7 @@ Devuelve, en formato JSON, la información de la máquina, incluídos los datos 
 
 ##### URL
 
-https://dokify.net/app/machine/12345ZXC/info
+https://app.dokify.net/app/machine/12345ZXC/info
 
 ##### Parámetros
 
@@ -230,7 +230,7 @@ Devuelve, en formato JSON, todos los tipos de documento que se solicitan a la m�
 
 ##### URL
 
-https://dokify.net/app/machine/6305-HSW/docs
+https://app.dokify.net/app/machine/6305-HSW/docs
 
 ##### Parámetros
 
@@ -638,7 +638,7 @@ Datos por cada asignación:
 
 ##### URL
 
-https://dokify.net/app/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2
+https://app.dokify.net/app/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2
 
 ##### Parámetros
 
@@ -652,7 +652,7 @@ group|array|Ids de los grupos que queremos asignar
 Queremos asignar el grupo con id `79775` a la máquina con matrícula `5968PLN`
 
 POST
-https://dokify.net/app/machine/5968PLN/assign/groups?group[]=79775
+https://app.dokify.net/app/machine/5968PLN/assign/groups?group[]=79775
 
 ##### Ejemplo Respuesta
 
