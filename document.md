@@ -3,6 +3,7 @@
 | [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/upload/employee/:employeeVat`
 | [Subir documento máquina](#subir-documento-de-máquina---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/upload/machine/:machineVat`
 | [Subir documento empresa](#subir-documento-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | POST | `/app/document/:documentid/upload/company/:companyVat`
+| [Solicitar validación urgente](#validación-urgente-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | PUT | `/app/fileid/:fileid/urgent`
 
 -------------------
 
@@ -104,6 +105,26 @@ Queremos subir el documento 'Certificado de estar al corriente de las obligacion
 POST
 https://app.dokify.net/app/document/802/company/E40661795
 
+
+##### Ejemplo Respuesta
+
+HTTP code: `201`
+
+[]
+
+### Solicitar validación urgente - `POST /app/fileid/:fileid/urgent`
+
+Solicitar validación urgente para un file id. El file id es devuelto en el body de la respuesta al subir documentación.
+
+##### URL
+
+https://app.dokify.net/app/fileid/:fileid/urgent
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+fileid|string|Identificador de dokify del documento subido
 
 ##### Ejemplo Respuesta
 
