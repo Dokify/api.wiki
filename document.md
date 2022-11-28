@@ -3,7 +3,7 @@
 | [Subir documento empleado](#subir-documento-empleado---post-appdocumentdocumentidemployeeemployeevat) | POST | `/app/document/:documentid/upload/employee/:employeeVat`
 | [Subir documento máquina](#subir-documento-de-máquina---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/upload/machine/:machineVat`
 | [Subir documento empresa](#subir-documento-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | POST | `/app/document/:documentid/upload/company/:companyVat`
-| [Solicitar validación urgente](#validación-urgente-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | PUT | `/app/fileid/:fileid/urgent`
+| [Solicitar validación urgente](#solicitar-validación-urgente---post-appfileidfileidurgent) | PUT | `/app/fileid/:fileid/urgent`
 
 -------------------
 
