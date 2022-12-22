@@ -9,8 +9,8 @@
 | [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
 | [Enviar a papelera](#trash) | POST | `/employee/:vat/send-trash`
-| [Subir foto](#trash) | POST | `/employee/:vat/image`
 | [Asignar Grupos](#asignar-grupos---post-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Subir foto](#trash) | POST | `/employee/:vat/image`
 
 -------------------
 
