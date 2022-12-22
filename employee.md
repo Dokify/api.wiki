@@ -1135,7 +1135,7 @@ HTTP code: `200`
 
 ##### URL
 
-https://app.dokify.net/app/employee/55555333/send-trash
+https://app.dokify.net/app/employee/55555333/image
 
 ##### Parámetros
 
@@ -1148,6 +1148,7 @@ vat | string | DNI del empleado
 
 POST
 https://app.dokify.net/app/employee/55555333/image
+
 {
 "image": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABAQMAAAAl21bKAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAApJREFUCNdjYAAAAAIAAeIhvDMAAAAASUVORK5CYII="
 }
