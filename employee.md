@@ -9,6 +9,7 @@
 | [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
 | [Enviar a papelera](#trash) | POST | `/employee/:vat/send-trash`
+| [Subir foto](#trash) | POST | `/employee/:vat/image`
 | [Asignar Grupos](#asignar-grupos---post-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 -------------------
@@ -1131,3 +1132,29 @@ HTTP code: `200`
 ```
 
 ---
+
+##### URL
+
+https://app.dokify.net/app/employee/55555333/send-trash
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | DNI del empleado
+{"image": "base64Image"} | json | Contenidode la imagen codificada en base64 enviada como contenido json en el body de la petición
+
+#### Ejemplo Petición
+
+POST
+https://app.dokify.net/app/employee/55555333/image
+{
+"image": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABAQMAAAAl21bKAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAApJREFUCNdjYAAAAAIAAeIhvDMAAAAASUVORK5CYII="
+}
+
+##### Ejemplo Respuesta
+
+HTTP code: `201` si se ha subido correctamente la foto del empleado
+
+-------------------
+
