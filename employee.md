@@ -10,7 +10,7 @@
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
 | [Enviar a papelera](#trash) | POST | `/employee/:vat/send-trash`
 | [Asignar Grupos](#asignar-grupos---post-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
-| [Subir foto](#trash) | POST | `/employee/:vat/image`
+| [Subir foto](#url-10)) | POST | `/employee/:vat/image`
 
 -------------------
 
