@@ -5,7 +5,7 @@
 | [Status empleado](#status-empleado) | GET | `/employee/:vat/status`
 | [Listar asignaciones](#asignacion-empleado) | GET | `/employee/:vat/assignments` 
 | [Información](#datos-asociados) | GET | `/employee/:vat/info` 
-| [Información usando el UID](#datos-asociados-uid) | GET | `/employee/id/:id/info` 
+| [Información usando el ID](#datos-asociados-uid) | GET | `/employee/id/:id/info` 
 | [Documentos](#documentos) | GET | `/employee/:vat/docs`
 | [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
