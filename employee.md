@@ -5,6 +5,7 @@
 | [Status empleado](#status-empleado) | GET | `/employee/:vat/status`
 | [Listar asignaciones](#asignacion-empleado) | GET | `/employee/:vat/assignments` 
 | [Información](#datos-asociados) | GET | `/employee/:vat/info` 
+| [Información usando el UID](#datos-asociados-uid) | GET | `/employee/id/:id/info` 
 | [Documentos](#documentos) | GET | `/employee/:vat/docs`
 | [Información de acceso](#acceso) | GET | `/employee/:vat/access-info/organization/:organization`
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
@@ -419,6 +420,67 @@ Devuelve, en formato JSON, la información del empleado, incluídos los datos as
 ##### URL
 
 https://app.dokify.net/app/employee/58978568T/info
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat | string | DNI del empleado
+
+##### Ejemplo Petición
+
+Se desea consultar la información del empleado con dni `58978568T`.
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```
+{
+   "firstname":"Pablo",
+   "logo":false,
+   "name":"Pablo Prueba",
+   "route":{
+      "name":"employee",
+      "params":{
+         "employee":25791
+      }
+   },
+   "type":"employee",
+   "uid":25791,
+   "uuid":"employee-25791",
+   "vat":"58978568T",
+   "companies":[
+      {
+         "name":"Empresa Prueba",
+         "cif":"B06582753"
+      }
+   ],
+   "extra_data":[
+      {
+         "requirement":"Formaci\u00f3n PRL Puesto de Trabajo",
+         "client":"Gestion@te",
+         "origin":"Mensajero",
+         "data":{
+            "Dato 01":"01 \u00f1apa",
+            "Dato 02":"02",
+            "Dato 03":"03"
+         },
+         "owner":"Empresa Prueba"
+      }
+   ]
+}
+```
+
+-------------------
+
+### Información de empleado - `GET /employee/id/:id/info` <a id="datos-asociados-uid" />
+
+Devuelve, en formato JSON, la información del empleado, incluídos los datos asociados a los anexos.
+
+##### URL
+
+https://app.dokify.net/app/employee/id/25791/info
 
 ##### Parámetros
 
