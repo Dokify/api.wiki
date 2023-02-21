@@ -486,7 +486,7 @@ https://app.dokify.net/app/employee/id/25791/info
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-vat | string | DNI del empleado
+id | string | Identificador de dokify del empleado
 
 ##### Ejemplo Petición
 
