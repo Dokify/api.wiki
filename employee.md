@@ -11,6 +11,7 @@
 | [Configuración de clientes](#config-clients) | POST | `/employee/:vat/config-clients`
 | [Enviar a papelera](#trash) | POST | `/employee/:vat/send-trash`
 | [Asignar Grupos](#asignar-grupos---post-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Desasignar Grupos](#desasignar-grupos---delete-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | DELETE | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Subir foto](#url-10) | POST | `/employee/:vat/image`
 
 -------------------
@@ -1192,6 +1193,33 @@ HTTP code: `200`
   }
 ]
 ```
+-------------------
+
+### Desasignar Grupos - DELETE `/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+
+Elimina la asignación de esos grupos para el empleado indicado.
+
+##### URL
+
+https://app.dokify.net/app/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|string|DNI del empleado al que queremos asignar los grupos
+group|array|Ids de los grupos que queremos asignar
+
+##### Ejemplo Petición
+
+Queremos desasignar el grupo con id `81118` al empleado con dni `55555333`
+
+DELETE
+https://app.dokify.net/app/employee/55555333/assign/groups?group[]=81118
+
+##### Ejemplo Respuesta
+
+HTTP code: `204`
 
 ---
 
