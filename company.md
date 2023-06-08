@@ -3,6 +3,7 @@
 | [Crear invitación empresa](#-crear-invitación-empresa---post-appcompanyinvitationsend) | POST | `/app/company/invitation/send`
  [Listar grupos](#listar-grupos---post-appcompanygroupslist) | GET | `/app/company/groups/list`
 | [Asignar Grupos](#asignar-grupos---post-appcompanyvatassigngroupsgroupgroupid1groupgroupid2) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Desasignar Grupos](#desasignar-grupos---delete-appcompanyvatassigngroupsgroupgroupid1groupgroupid2) | POST | `/app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Estado de la Contrata](#-estado-de-la-contrata---get-appcompanyvatstatus) | GET | `/app/company/:vat/status`
 | [Anular todos los documentos](#anular-todos-los-documentos---post-appcompanyvatreqtyperejectall) | POST | `/app/company/:vat/reqtype/reject/all`
 | [Listar asignaciones](#asignacion-empresa) | GET | `/app/company/:vat/asignments`
@@ -495,6 +496,43 @@ HTTP code: `200`
     "has_all_documents_valid": -1
 }]
 ````
+
+-------------------
+
+
+
+### Desasignar Grupos - `DELETE /app/company/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+
+Elimina la asignación de los grupos para la empresa indicada.
+
+##### URL
+
+https://app.dokify.net/app/company/:vat/assign/groups?group[]=:groupId1
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+cif|string|CIF de la empresa a la que queremos asginar los grupos
+group|array|Ids de los grupos que queremos asignar
+
+##### Ejemplo Petición
+
+Queremos desasignar el grupo con id `68022` a la empresa con cif `N3870474H`
+
+DELETE
+https://app.dokify.net/app/company/N3870474H/assign/groups?group[]=68022
+
+##### Ejemplo Respuesta
+
+HTTP code: `204`
+
+
+
+
+
+
+
 
 <h3 id="estadocontrata"> Estado de la contrata - `GET /app/company/:vat/status`</h3>
 
