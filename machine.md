@@ -7,6 +7,7 @@
 | [Documentos](#documentos) | GET | `/machine/:vat/docs`
 | [Configuración de clientes](#config-clients) | POST | `/machine/:vat/config-clients`
 | [Asignar Grupos](#asignar-grupos---post-appmachinevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Desasignar Grupos](#asignar-grupos---post-appmachinevatassigngroupsgroupgroupid1groupgroupid2) | DELETE | `/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 -------------------
 
@@ -735,3 +736,30 @@ HTTP code: `200`
 ```
 
 ---
+
+
+### Desasignar Grupos - DELETE `/app/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+
+Elimina las asignaciones de esos grupos para la máquina indicada.
+
+##### URL
+
+https://app.dokify.net/app/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|string|matrícula de la máquina a la que queremos desasignar los grupos
+group|array|Ids de los grupos que queremos desasignar
+
+##### Ejemplo Petición
+
+Queremos desasignar el grupo con id `79775` a la máquina con matrícula `5968PLN`
+
+DELETE
+https://app.dokify.net/app/machine/5968PLN/assign/groups?group[]=79775
+
+##### Ejemplo Respuesta
+
+HTTP code: `204`
