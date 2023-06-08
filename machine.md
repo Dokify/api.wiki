@@ -7,7 +7,7 @@
 | [Documentos](#documentos) | GET | `/machine/:vat/docs`
 | [Configuración de clientes](#config-clients) | POST | `/machine/:vat/config-clients`
 | [Asignar Grupos](#asignar-grupos---post-appmachinevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
-| [Desasignar Grupos](#asignar-grupos---delete-appmachinevatassigngroupsgroupgroupid1groupgroupid2) | DELETE | `/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Desasignar Grupos](#desasignar-grupos---delete-appmachinevatassigngroupsgroupgroupid1groupgroupid2) | DELETE | `/machine/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 -------------------
 
