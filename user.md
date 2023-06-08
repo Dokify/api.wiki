@@ -1,6 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 ---
 
@@ -181,5 +182,33 @@ HTTP code: `200`
   }
 ]
 ```
+
+----
+
+### Desasignar Grupos - Delete `/app/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
+
+Elimina las asignaciones de esos grupos para el usuario indicado.
+
+##### URL
+
+https://app.dokify.net/app/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+uid|string|UID del usuario al que queremos asignar los grupos
+group|array|Ids de los grupos que queremos asignar
+
+##### Ejemplo Petición
+
+Queremos desasignar el grupo con id `79775` al usuario con id `86259`
+
+DELETE
+https://app.dokify.net/app/user/86259/assign/groups?group[]=79775
+
+##### Ejemplo Respuesta
+
+HTTP code: `204`
 
 ---
