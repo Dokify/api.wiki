@@ -32,7 +32,7 @@ homologation|int|(opcional) Valor "1" si el usuario tendrá habilitado el módul
 
 #### Ejemplo Petición
 
-Queremos invitar a un empleado con los siguientes datos:
+Queremos dar de alta a un usuario con los siguientes datos:
 
 - name: Pepe
 - surname: Pérez
