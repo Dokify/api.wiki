@@ -18,11 +18,17 @@ https://app.dokify.net/app/user
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-firstname|string|Nombre del empleado
-surname|string|Apellido del empleado
-vat|string|NIF del empleado
-country|string|Identificador del país del empleado. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
-email|string|Email del empleado (opcional)
+name|string|Nombre del usuario
+surname|string|Apellido del usuario.
+username|string|Nombre único de usuario.
+email|string|Email del usuario.
+vat|string|(opcional) NIF del usuario .
+phone|string|(opcional) Teléfono del usuario.
+address|string|(opcional) Dirección postal del usuario.
+ignore_identity_provider|int|(opcional) Valor "1" si queremos que el usuario no tenga obligación de acceder a dokify a través del sistema de identificación de su empresa.
+lock_location|int|(opcional) Valor "1" si queremos que la geolocalización del usuario no se actualice a tiempo real y se mantenga la asociada a su dirección postal.
+security|int|(opcional) Valor "1" si el usuario será responsable del control de accesos.
+homologation|int|(opcional) Valor "1" si el usuario tendrá habilitado el módulo de homologación.
 
 #### Ejemplo Petición
 
