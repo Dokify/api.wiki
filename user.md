@@ -34,45 +34,34 @@ homologation|int|(opcional) Valor "1" si el usuario tendrá habilitado el módul
 
 Queremos invitar a un empleado con los siguientes datos:
 
-- firstname: Pepe
+- name: Pepe
 - surname: Pérez
-- vat: 123457890123
-- country: 008
+- username: PepePer
 - email: prob2an345do12@correo.es
 
 POST
-https://app.dokify.net/app/employee
+https://app.dokify.net/app/user
 
-##### Ejemplo Respuesta
+##### Ejemplo de respuesta si el usuario se crea correctamente
 
 HTTP code: `201`
 
 ````json
 {
-    "firstname": "Pepe",
-    "surname": "Pérez",
-    "vat": "123457890123",
-    "country": {
-        "name": "Albania",
-        "uid": "3"
-    },
-    "email": "prob2an345do12@correo.es",
-    "kind": "new",
-    "pending": false
+    "message:ok": "Todos los cambios se guardaron correctamente",
+    "location": "/app/user/12345678"
 }
 ````
 
-Datos más relevantes en la respuesta:
+##### Ejemplo de respuesta si el usuario ya existe
 
-**kind** (string): Podrá tener uno de estos 4 valores:
+HTTP code: `409`
 
-- "new": Si es el empelado es nuevo en el sistema.
-- "restore": Si estaba en la papelera de mi empresa y no estaba activo en ninguna otra empresa.
-- "transfer": Si el empleado ya existe en el sistema.
-- "own": Si este empleado ya estaba activo en mi empresa.
-
-**pending** (boolean): Si el empleado aún no está disponible porque se ha solicitado la transferencia a otra empresa vendrá con el valor 'true'.
-
+````json
+{
+    "message:error": "El usuario ya existe"
+}
+````
 
 -------------------
 
