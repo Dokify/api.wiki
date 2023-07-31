@@ -1,5 +1,6 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
+| [Crear usuario](#-dar-de-alta-usuario---post-appuser) | POST | `/user` 
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
