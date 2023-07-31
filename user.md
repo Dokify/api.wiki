@@ -4,7 +4,71 @@
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
----
+-------------------
+
+<h3 id="crearusuario"> Dar de alta usuario - `POST /app/user`</h3>
+
+Dar de alta un usuario en una empresa.
+
+##### URL
+
+https://app.dokify.net/app/user
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+firstname|string|Nombre del empleado
+surname|string|Apellido del empleado
+vat|string|NIF del empleado
+country|string|Identificador del país del empleado. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
+email|string|Email del empleado (opcional)
+
+#### Ejemplo Petición
+
+Queremos invitar a un empleado con los siguientes datos:
+
+- firstname: Pepe
+- surname: Pérez
+- vat: 123457890123
+- country: 008
+- email: prob2an345do12@correo.es
+
+POST
+https://app.dokify.net/app/employee
+
+##### Ejemplo Respuesta
+
+HTTP code: `201`
+
+````json
+{
+    "firstname": "Pepe",
+    "surname": "Pérez",
+    "vat": "123457890123",
+    "country": {
+        "name": "Albania",
+        "uid": "3"
+    },
+    "email": "prob2an345do12@correo.es",
+    "kind": "new",
+    "pending": false
+}
+````
+
+Datos más relevantes en la respuesta:
+
+**kind** (string): Podrá tener uno de estos 4 valores:
+
+- "new": Si es el empelado es nuevo en el sistema.
+- "restore": Si estaba en la papelera de mi empresa y no estaba activo en ninguna otra empresa.
+- "transfer": Si el empleado ya existe en el sistema.
+- "own": Si este empleado ya estaba activo en mi empresa.
+
+**pending** (boolean): Si el empleado aún no está disponible porque se ha solicitado la transferencia a otra empresa vendrá con el valor 'true'.
+
+
+-------------------
 
 
 ### Asignar Grupos - POST `/app/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
