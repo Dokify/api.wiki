@@ -65,7 +65,7 @@ HTTP code: `409`
 ````
 -------------------
 
-<h3 id="usuariopapelera"> [Enviar a papelera](https://github.com/Dokify/api/wiki/employee#trash) - `POST /app/user/prob2an345do12%40correo.es/trash`</h3>
+<h3 id="usuariopapelera"> [Enviar a papelera] - `POST /app/user/prob2an345do12%40correo.es/trash`</h3>
 
 Enviar a un usuario a la papelera de una empresa.
 
