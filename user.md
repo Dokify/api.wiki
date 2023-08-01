@@ -1,7 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Crear usuario](#crearusuario) | POST | `/user` 
-| [Enviar usuario a la papelera](#usuariopapelera) | POST | `/user/:email/trash` 
+| [[Enviar a papelera](https://github.com/Dokify/api/wiki/employee#trash)](#usuariopapelera) | POST | `/user/:email/trash` 
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
@@ -65,7 +65,7 @@ HTTP code: `409`
 ````
 -------------------
 
-<h3 id="usuariopapelera"> Dar de alta usuario - `POST /app/user/prob2an345do12%40correo.es/trash`</h3>
+<h3 id="usuariopapelera"> [Enviar a papelera](https://github.com/Dokify/api/wiki/employee#trash) - `POST /app/user/prob2an345do12%40correo.es/trash`</h3>
 
 Enviar a un usuario a la papelera de una empresa.
 
