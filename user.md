@@ -1,6 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Crear usuario](#crearusuario) | POST | `/user` 
+| [Enviar usuario a la papelera](#usuariopapelera) | POST | `/user/:email/trash` 
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
@@ -60,6 +61,46 @@ HTTP code: `409`
 ````json
 {
     "message:error": "El usuario ya existe"
+}
+````
+-------------------
+
+<h3 id="usuariopapelera"> Dar de alta usuario - `POST /app/user/prob2an345do12%40correo.es/trash`</h3>
+
+Enviar a un usuario a la papelera de una empresa.
+
+**Nota:** Por favor, asegúrate de codificar el email en la URL utilizando URL encoding. Reemplaza el símbolo "@" por "%40" en el email que desees eliminar. Ejemplo: /app/user/usuario%40example.com/trash
+
+##### URL
+
+https://app.dokify.net/app/user/prob2an345do12%40correo.es/trash
+
+#### Ejemplo Petición
+
+Queremos enviar a la papelera al usuario con email prob2an345do12@correo.es
+
+POST
+https://app.dokify.net/app/user/prob2an345do12%40correo.es/trash
+
+##### Ejemplo de respuesta si el usuario se envía a la papelera correctamente
+
+HTTP code: `200`
+
+````json
+{
+    "location": "/app/user",
+    "message:ok": "El usuario ha sido deshabilitado"
+}
+````
+
+##### Ejemplo de respuesta si el usuario no está en la empresa
+
+HTTP code: `404`
+
+````json
+{
+    "stop": true,
+    "message:error": "Lo sentimos, la página que buscas no existe"
 }
 ````
 
