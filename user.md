@@ -1,7 +1,7 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Crear usuario](#crearusuario) | POST | `/user` 
-| [Enviar a papelera](https://github.com/Dokify/api/wiki/employee#trash)](#usuariopapelera) | POST | `/user/:email/trash` 
+| [Enviar a papelera](#usuariopapelera) | POST | `/user/:email/trash` 
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
