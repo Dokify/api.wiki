@@ -30,6 +30,7 @@ ignore_identity_provider|int|(opcional) Valor "1" si queremos que el usuario no 
 lock_location|int|(opcional) Valor "1" si queremos que la geolocalización del usuario no se actualice a tiempo real y se mantenga la asociada a su dirección postal.
 security|int|(opcional) Valor "1" si el usuario será responsable del control de accesos.
 homologation|int|(opcional) Valor "1" si el usuario tendrá habilitado el módulo de homologación.
+role|int|(opcional) Identificador del rol que tendrá el usuario en la aplicación (consultar los identificadores disponibles con soporte).
 
 #### Ejemplo Petición
 
