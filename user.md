@@ -2,6 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Crear usuario](#crearusuario) | POST | `/user` 
 | [Enviar a papelera](#usuariopapelera) | POST | `/user/:email/trash` 
+| [Restaurar de papelera](#usuariorestaurar) | POST | `/user/:email/restore` 
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
@@ -91,6 +92,47 @@ HTTP code: `200`
 {
     "location": "/app/user",
     "message:ok": "El usuario ha sido deshabilitado"
+}
+````
+
+##### Ejemplo de respuesta si el usuario no está en la empresa
+
+HTTP code: `404`
+
+````json
+{
+    "stop": true,
+    "message:error": "Lo sentimos, la página que buscas no existe"
+}
+````
+
+-------------------
+
+<h3 id="usuariorestaurar"> [Enviar a papelera] - `POST /app/user/prob2an345do12%40correo.es/restore`</h3>
+
+Restaurar a un usuario de la papelera de una empresa.
+
+**Nota:** Por favor, asegúrate de codificar el email en la URL utilizando URL encoding. Reemplaza el símbolo "@" por "%40" en el email que desees eliminar. Ejemplo: /app/user/usuario%40example.com/restore
+
+##### URL
+
+https://app.dokify.net/app/user/prob2an345do12%40correo.es/restore
+
+#### Ejemplo Petición
+
+Queremos restaurar de la papelera al usuario con email prob2an345do12@correo.es
+
+POST
+https://app.dokify.net/app/user/prob2an345do12%40correo.es/restaurar
+
+##### Ejemplo de respuesta si el usuario se restaura de la papelera correctamente
+
+HTTP code: `200`
+
+````json
+{
+    "reload": true,
+    "message:ok": "El usuario ha sido restaurado"
 }
 ````
 
