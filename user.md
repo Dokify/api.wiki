@@ -108,7 +108,7 @@ HTTP code: `404`
 
 -------------------
 
-<h3 id="usuariorestaurar"> [Enviar a papelera] - `POST /app/user/prob2an345do12%40correo.es/restore`</h3>
+<h3 id="usuariorestaurar"> [Restaurar de papelera] - `POST /app/user/prob2an345do12%40correo.es/restore`</h3>
 
 Restaurar a un usuario de la papelera de una empresa.
 
