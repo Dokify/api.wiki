@@ -27,6 +27,7 @@ contentType|string|Extensión del fichero
 document|string|Binario del documento codificado en base64
 fileName|string (opcional)|Nombre del documento
 expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y-m-d\TH:i:sP'
+client|string (opcional)|CIF del cliente. Sólo se anexarán los documentos solicitados por dicho cliente.
 
 ##### Ejemplo Petición
 
@@ -62,6 +63,7 @@ contentType|string|Extensión del fichero
 document|string|Binario del documento codificado en base64
 fileName|string (opcional)|Nombre del documento
 expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y-m-d\TH:i:sP'
+client|string (opcional)|CIF del cliente. Sólo se anexarán los documentos solicitados por dicho cliente.
 
 ##### Ejemplo Petición
 
@@ -97,6 +99,7 @@ contentType|string|Extensión del fichero
 document|string|Binario del documento codificado en base64
 fileName|string (opcional)|Nombre del documento
 expireDate|string (opcional)|Fecha de caducidad documento Formato UTC ISO8601 'Y-m-d\TH:i:sP'
+client|string (opcional)|CIF del cliente. Sólo se anexarán los documentos solicitados por dicho cliente.
 
 ##### Ejemplo Petición
 
