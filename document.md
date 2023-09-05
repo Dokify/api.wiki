@@ -84,7 +84,7 @@ Subir un documento de empresa.
 
 ##### URL
 
-https://app.dokify.net/app/document/:documentid/upload/machine/:machineVat
+https://app.dokify.net/app/document/:documentid/upload/company/:machineVat
 
 ##### Parámetros
 
