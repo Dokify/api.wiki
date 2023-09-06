@@ -123,7 +123,7 @@ https://app.dokify.net/app/user/prob2an345do12%40correo.es/restore
 Queremos restaurar de la papelera al usuario con email prob2an345do12@correo.es
 
 POST
-https://app.dokify.net/app/user/prob2an345do12%40correo.es/restaurar
+https://app.dokify.net/app/user/prob2an345do12%40correo.es/restore
 
 ##### Ejemplo de respuesta si el usuario se restaura de la papelera correctamente
 
