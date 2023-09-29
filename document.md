@@ -121,6 +121,7 @@ Solicitar validación urgente para un file id. El file id es devuelto en el body
 
 ##### URL
 
+PUT
 https://app.dokify.net/app/fileid/:fileid/urgent
 
 ##### Parámetros
