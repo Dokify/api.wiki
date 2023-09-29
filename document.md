@@ -115,13 +115,12 @@ HTTP code: `201`
 
 []
 
-### Solicitar validación urgente - `POST /app/fileid/:fileid/urgent`
+### Solicitar validación urgente - `PUT /app/fileid/:fileid/urgent`
 
 Solicitar validación urgente para un file id. El file id es devuelto en el body de la respuesta al subir documentación.
 
 ##### URL
 
-PUT
 https://app.dokify.net/app/fileid/:fileid/urgent
 
 ##### Parámetros
