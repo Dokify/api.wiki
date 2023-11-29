@@ -3,7 +3,7 @@ IT Cada registro de acceso de empleado a un centro de trabajo lo guardamos como 
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Listar checkins](#listar-m%C3%A1quinas---get-machineoffline) | GET | `/checkin`
-| [Crear checkin](#crear-checkin--post-checkin) | POST | `/checkin`
+| [Crear checkin](#creare-checkin--post-checkin) | POST | `/checkin`
 | [Crear checkin](#crear-checkin--post-qrid) | POST | `/qr/:id`
 | [Recuperar un checkin](#recuperar-un-checkin---get-checkinid) | GET | `/checkin/:id`
 
