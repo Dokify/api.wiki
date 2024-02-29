@@ -5,7 +5,7 @@
 | [Subir documento empresa](#subir-documento-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | POST | `/app/document/:documentid/upload/company/:companyVat`
 | [Solicitar validación urgente](#solicitar-validación-urgente---post-appfileidfileidurgent) | PUT | `/app/fileid/:fileid/urgent`
 | [Obtener documento binario empleado](#obtener-documento-binario-empleado---get-appdocumentreqtypeemployeeemployee) | GET | ` /app/document/:reqtype/employee/:employee`
-| [Obtener documento binario máquina](#obtener-documento-binario-maquina---get-appdocumentreqtypemachinemachine) | GET | ` /app/document/:reqtype/machine/:machine` |
+| [Obtener documento binario máquina](#obtener-documento-binario-máquina---get-appdocumentreqtypemachinemachine) | GET | ` /app/document/:reqtype/machine/:machine` |
 | [Obtener documento binario empresa](#obtener-documento-binario-empresa---get-appdocumentreqtypecompanycompany) | GET | ` /app/document/:reqtype/company/:company`|
 -------------------
 
