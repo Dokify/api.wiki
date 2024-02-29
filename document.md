@@ -4,7 +4,9 @@
 | [Subir documento máquina](#subir-documento-de-máquina---post-appdocumentdocumentidmachinemachinevat) | POST | `/app/document/:documentid/upload/machine/:machineVat`
 | [Subir documento empresa](#subir-documento-de-empresa---post-appdocumentdocumentidcompanycompanyvat) | POST | `/app/document/:documentid/upload/company/:companyVat`
 | [Solicitar validación urgente](#solicitar-validación-urgente---post-appfileidfileidurgent) | PUT | `/app/fileid/:fileid/urgent`
-
+| [Obtener documento binario empleado](#obtener-documento-binario-empleado---get-appdocumentreqtypeemployeeemployee`) | GET | ` /app/document/:reqtype/employee/:employee`
+| [Obtener documento binario máquina](#obtener-documento-binario-maquina---get-appdocumentreqtypemachinemachine`) | GET | ` /app/document/:reqtype/machine/:machine` |
+| [Obtener documento binario empresa](#obtener-documento-binario-empresa---get-appdocumentreqtypecompanycompany`) | GET | ` /app/document/:reqtype/company/:company`|
 -------------------
 
 
@@ -134,3 +136,153 @@ fileid|string|Identificador de dokify del documento subido
 HTTP code: `201`
 
 []
+
+### Obtener documento binario empleado - `GET /app/document/:reqtype/employee/:employee`
+
+Obtener el documento binario más reciente de un empleado.
+
+##### URL
+
+https://app.dokify.net/app/document/:reqtype/employee/:employee
+
+##### Parámetros de ruta
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+reqtype|string|Identificador de dokify del documento
+employee|string|DNI del empleado
+
+##### Parámetros de consulta
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+company|string|CIF de la empresa de referencia|No
+
+##### Ejemplo Petición
+
+Queremos obtener el documento binario 'ITA (Informe de Trabajadores en Alta)' más reciente del empleado con DNI 47648646Y cuya empresa referencia es B64350234
+
+GET
+https://app.dokify.net/app/document/5141/employee/47648646Y?company= B64350234
+
+
+##### Ejemplo Respuesta con Éxito
+
+HTTP code: `200`
+
+````
+{
+    "type": "ITA (Informe de Trabajadores en Alta)",
+    "uploadedAt": "2024-02-20T08:27:20+00:00",
+    "issuedAt": "2024-02-20T00:00:00+00:00",
+    "document": "JVBERi0xLjIgCiXi48/TIAoxIDAgb2JqIAo8PCAKL1R5cGUgL0NhdGFsb2cgCi9QYWdlcyAyIDAgUiAKL1BhZ2VNb...",
+    "contentType": "application/pdf",
+    "fileName": "ITA OT 20022024.pdf"
+}
+````
+
+##### Ejemplo Respuesta No Encontrado (cuando no se encuentra el empleado, no se encuentra el documento, no se encuentra la empresa referencia o la empresa no es referencia si se ha especificado)
+
+HTTP code: `404`
+
+````
+[]
+````
+
+### Obtener documento binario máquina - `GET /app/document/:reqtype/machine/:machine`
+
+Obtener el documento binario más reciente de una máquina.
+
+##### URL
+
+https://app.dokify.net/app/document/:reqtype/machine/:machine
+
+##### Parámetros de ruta
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+reqtype|string|Identificador de dokify del documento
+machine|string|Matrícula de la máquina
+
+##### Parámetros de consulta
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+company|string|CIF de la empresa de referencia|No
+
+##### Ejemplo Petición
+
+Queremos obtener el documento binario 'Inspección Reglamentaria Periódica (ECA/ITC)' más reciente de la máquina con matrícula 0773400000N000600 cuya empresa referencia es B15076086
+
+GET
+https://app.dokify.net/app/document/206/employee/0773400000N000600?company= B15076086
+
+
+##### Ejemplo Respuesta con Éxito
+
+HTTP code: `200`
+
+````
+{
+    "type": "Inspección Reglamentaria Periódica (ECA/ITC)",
+    "uploadedAt": "2024-02-20T08:27:20+00:00",
+    "issuedAt": "2024-02-20T00:00:00+00:00",
+    "document": "JVBERi0xLjIgCiXi48/TIAoxIDAgb2JqIAo8PCAKL1R5cGUgL0NhdGFsb2cgCi9QYWdlcyAyIDAgUiAKL1BhZ2VNb...",
+    "contentType": "application/pdf",
+    "fileName": "BP-70C31_20231205_084607.pdf"
+}
+````
+
+##### Ejemplo Respuesta No Encontrado (cuando no se encuentra la máquina, no se encuentra el documento, no se encuentra la empresa referencia o la empresa no es referencia si se ha especificado)
+
+HTTP code: `404`
+
+````
+[]
+````
+
+### Obtener documento binario empresa - `GET /app/document/:reqtype/company/:company`
+
+Obtener el documento binario más reciente de una empresa.
+
+##### URL
+
+https://app.dokify.net/app/document/:reqtype/company/:company
+
+##### Parámetros de ruta
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+reqtype|string|Identificador de dokify del documento
+company|string|CIF de la empresa
+
+##### Ejemplo Petición
+
+Queremos obtener el documento binario 'Recibo de pago o certificado del Servicio de prevención Ajeno' más reciente de la empresa con CIF B86311693
+
+GET
+https://app.dokify.net/app/document/1791/employee/B86311693
+
+
+##### Ejemplo Respuesta con Éxito
+
+HTTP code: `200`
+
+````
+{
+    "type": "Recibo de pago o certificado del Servicio de prevención Ajeno",
+    "uploadedAt": "2024-02-20T08:27:20+00:00",
+    "issuedAt": "2024-02-20T00:00:00+00:00",
+    "document": "JVBERi0xLjIgCiXi48/TIAoxIDAgb2JqIAo8PCAKL1R5cGUgL0NhdGFsb2cgCi9QYWdlcyAyIDAgUiAKL1BhZ2VNb...",
+    "contentType": "application/pdf",
+    "fileName": "BP-70C31_20231205_084607.pdf"
+}
+````
+
+##### Ejemplo Respuesta No Encontrado (cuando no se encuentra la empresa o no se encuentra el documento)
+
+HTTP code: `404`
+
+````
+[]
+````
