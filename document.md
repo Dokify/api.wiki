@@ -141,6 +141,9 @@ HTTP code: `201`
 
 Obtener el documento binario más reciente de un empleado.
 
+##### Autenticación
+Requiere autenticación OAuth Client Credentials Grant Type
+
 ##### URL
 
 https://app.dokify.net/app/document/:reqtype/employee/:employee
@@ -193,6 +196,9 @@ HTTP code: `404`
 
 Obtener el documento binario más reciente de una máquina.
 
+##### Autenticación
+Requiere autenticación OAuth Client Credentials Grant Type
+
 ##### URL
 
 https://app.dokify.net/app/document/:reqtype/machine/:machine
@@ -244,6 +250,9 @@ HTTP code: `404`
 ### Obtener documento binario empresa - `GET /app/document/:reqtype/company/:company`
 
 Obtener el documento binario más reciente de una empresa.
+
+##### Autenticación
+Requiere autenticación OAuth Client Credentials Grant Type
 
 ##### URL
 
