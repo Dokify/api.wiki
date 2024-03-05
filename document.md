@@ -142,7 +142,7 @@ HTTP code: `201`
 Obtener el documento binario más reciente de un empleado.
 
 ##### Autenticación
-Requiere autenticación OAuth Client Credentials Grant Type
+Requiere autenticación OAuth o JWT
 
 ##### URL
 
@@ -159,6 +159,7 @@ employee|string|DNI del empleado
 
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
+attachment|int|Uid del fichero concreto que se debe obtener. Cuando esté presente en la petición, anulará el efecto del parámetro company si está presente|No
 company|string|CIF de la empresa de referencia|No
 
 ##### Ejemplo Petición
@@ -166,7 +167,7 @@ company|string|CIF de la empresa de referencia|No
 Queremos obtener el documento binario 'ITA (Informe de Trabajadores en Alta)' más reciente del empleado con DNI 47648646Y cuya empresa referencia es B64350234
 
 GET
-https://app.dokify.net/app/document/5141/employee/47648646Y?company=B64350234
+https://app.dokify.net/app/document/5141/employee/47648646Y?attachment=29882882
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -178,6 +179,8 @@ HTTP code: `200`
     "type": "ITA (Informe de Trabajadores en Alta)",
     "uploadedAt": "2024-02-20T08:27:20+00:00",
     "issuedAt": "2024-02-20T00:00:00+00:00",
+    "expirationAt": "2024-04-05T00:00:00+00:00",
+    "status": "Validado",
     "document": "JVBERi0xLjIgCiXi48/TIAoxIDAgb2JqIAo8PCAKL1R5cGUgL0NhdGFsb2cgCi9QYWdlcyAyIDAgUiAKL1BhZ2VNb...",
     "contentType": "application/pdf",
     "fileName": "ITA OT 20022024.pdf"
@@ -185,6 +188,8 @@ HTTP code: `200`
 ````
 
 ##### Ejemplo Respuesta No Encontrado (cuando no se encuentra el empleado, no se encuentra el documento, no se encuentra la empresa referencia o la empresa no es referencia si se ha especificado)
+
+##### Ejemplo Respuesta No Encontrado
 
 HTTP code: `404`
 
@@ -197,7 +202,7 @@ HTTP code: `404`
 Obtener el documento binario más reciente de una máquina.
 
 ##### Autenticación
-Requiere autenticación OAuth Client Credentials Grant Type
+Requiere autenticación OAuth o JWT
 
 ##### URL
 
@@ -214,6 +219,7 @@ machine|string|Matrícula de la máquina
 
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
+attachment|int|Uid del fichero concreto que se debe obtener. Cuando esté presente en la petición, anulará el efecto del parámetro company si está presente|No
 company|string|CIF de la empresa de referencia|No
 
 ##### Ejemplo Petición
@@ -221,7 +227,7 @@ company|string|CIF de la empresa de referencia|No
 Queremos obtener el documento binario 'Inspección Reglamentaria Periódica (ECA/ITC)' más reciente de la máquina con matrícula 0773400000N000600 cuya empresa referencia es B15076086
 
 GET
-https://app.dokify.net/app/document/206/machine/0773400000N000600?company=B15076086
+https://app.dokify.net/app/document/206/machine/0773400000N000600?attachment=29882882
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -233,6 +239,8 @@ HTTP code: `200`
     "type": "Inspección Reglamentaria Periódica (ECA/ITC)",
     "uploadedAt": "2024-02-20T08:27:20+00:00",
     "issuedAt": "2024-02-20T00:00:00+00:00",
+    "expirationAt": "2024-04-05T00:00:00+00:00",
+    "status": "Validado",
     "document": "JVBERi0xLjIgCiXi48/TIAoxIDAgb2JqIAo8PCAKL1R5cGUgL0NhdGFsb2cgCi9QYWdlcyAyIDAgUiAKL1BhZ2VNb...",
     "contentType": "application/pdf",
     "fileName": "BP-70C31_20231205_084607.pdf"
@@ -240,6 +248,8 @@ HTTP code: `200`
 ````
 
 ##### Ejemplo Respuesta No Encontrado (cuando no se encuentra la máquina, no se encuentra el documento, no se encuentra la empresa referencia o la empresa no es referencia si se ha especificado)
+
+##### Ejemplo Respuesta No Encontrado
 
 HTTP code: `404`
 
@@ -252,7 +262,7 @@ HTTP code: `404`
 Obtener el documento binario más reciente de una empresa.
 
 ##### Autenticación
-Requiere autenticación OAuth Client Credentials Grant Type
+Requiere autenticación OAuth o JWT
 
 ##### URL
 
@@ -265,12 +275,18 @@ Nombre  | Tipo | Descripción
 reqtype|string|Identificador de dokify del documento
 company|string|CIF de la empresa
 
+##### Parámetros de consulta
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+attachment|int|Uid del fichero concreto que se debe obtener|No
+
 ##### Ejemplo Petición
 
 Queremos obtener el documento binario 'Recibo de pago o certificado del Servicio de prevención Ajeno' más reciente de la empresa con CIF B86311693
 
 GET
-https://app.dokify.net/app/document/1791/company/B86311693
+https://app.dokify.net/app/document/1791/company/B86311693?attachment=29882882
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -282,6 +298,8 @@ HTTP code: `200`
     "type": "Recibo de pago o certificado del Servicio de prevención Ajeno",
     "uploadedAt": "2024-02-20T08:27:20+00:00",
     "issuedAt": "2024-02-20T00:00:00+00:00",
+    "expirationAt": "No Caduca",
+    "status": "Validado",
     "document": "JVBERi0xLjIgCiXi48/TIAoxIDAgb2JqIAo8PCAKL1R5cGUgL0NhdGFsb2cgCi9QYWdlcyAyIDAgUiAKL1BhZ2VNb...",
     "contentType": "application/pdf",
     "fileName": "BP-70C31_20231205_084607.pdf"
@@ -289,6 +307,8 @@ HTTP code: `200`
 ````
 
 ##### Ejemplo Respuesta No Encontrado (cuando no se encuentra la empresa o no se encuentra el documento)
+
+##### Ejemplo Respuesta No Encontrado
 
 HTTP code: `404`
 
