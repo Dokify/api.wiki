@@ -137,7 +137,7 @@ HTTP code: `201`
 
 []
 
-### Obtener documento binario empleado - `GET /app/document/:reqtype/employee/:employee`
+### Obtener documento binario empleado - `GET /app/document/:reqtype/employee/:vat`
 
 Obtener el documento binario más reciente de un empleado.
 
@@ -146,14 +146,14 @@ Requiere autenticación OAuth o JWT
 
 ##### URL
 
-https://app.dokify.net/app/document/:reqtype/employee/:employee
+https://app.dokify.net/app/document/:reqtype/employee/:vat
 
 ##### Parámetros de ruta
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 reqtype|string|Identificador de dokify del documento
-employee|string|DNI del empleado
+vat|string|DNI del empleado
 
 ##### Parámetros de consulta
 
@@ -197,7 +197,18 @@ HTTP code: `404`
 []
 ````
 
-### Obtener documento binario máquina - `GET /app/document/:reqtype/machine/:machine`
+##### Ejemplo Respuesta Prohibido
+
+HTTP code: `403`
+
+````
+{
+    "stop": true,
+    "message:error": "No tienes acceso a esta página"
+}
+````
+
+### Obtener documento binario máquina - `GET /app/document/:reqtype/machine/:vat`
 
 Obtener el documento binario más reciente de una máquina.
 
@@ -206,14 +217,14 @@ Requiere autenticación OAuth o JWT
 
 ##### URL
 
-https://app.dokify.net/app/document/:reqtype/machine/:machine
+https://app.dokify.net/app/document/:reqtype/machine/:vat
 
 ##### Parámetros de ruta
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 reqtype|string|Identificador de dokify del documento
-machine|string|Matrícula de la máquina
+vat|string|Matrícula de la máquina
 
 ##### Parámetros de consulta
 
@@ -257,7 +268,18 @@ HTTP code: `404`
 []
 ````
 
-### Obtener documento binario empresa - `GET /app/document/:reqtype/company/:company`
+##### Ejemplo Respuesta Prohibido
+
+HTTP code: `403`
+
+````
+{
+    "stop": true,
+    "message:error": "No tienes acceso a esta página"
+}
+````
+
+### Obtener documento binario empresa - `GET /app/document/:reqtype/company/:vat`
 
 Obtener el documento binario más reciente de una empresa.
 
@@ -266,14 +288,14 @@ Requiere autenticación OAuth o JWT
 
 ##### URL
 
-https://app.dokify.net/app/document/:reqtype/company/:company
+https://app.dokify.net/app/document/:reqtype/company/:vat
 
 ##### Parámetros de ruta
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 reqtype|string|Identificador de dokify del documento
-company|string|CIF de la empresa
+vat|string|CIF de la empresa
 
 ##### Parámetros de consulta
 
@@ -314,4 +336,15 @@ HTTP code: `404`
 
 ````
 []
+````
+
+##### Ejemplo Respuesta Prohibido
+
+HTTP code: `403`
+
+````
+{
+    "stop": true,
+    "message:error": "No tienes acceso a esta página"
+}
 ````
