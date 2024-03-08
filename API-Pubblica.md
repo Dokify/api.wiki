@@ -5,7 +5,7 @@ Header
 Authorization: TOKENAUTHORIZATION
 ````
 
-[checkin](https://github.com/Dokify/api/wiki/Check%E2%80%90in)
+[checkin](https://github.com/Dokify/api/wiki/IT-%E2%80%90-Check%E2%80%90in)
 
 [machine](https://github.com/Dokify/api/wiki/machine)
 
