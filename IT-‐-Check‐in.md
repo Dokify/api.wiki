@@ -2,7 +2,7 @@ IT -> Cada registro de acceso de empleado a un centro de trabajo lo guardamos co
 
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Listar checkins](#elencare-checkins---get-checkin) | GET | `/checkin`
+| [Elencare checkins](#elencare-checkins---get-checkin) | GET | `/checkin`
 | [Crear checkin](#creare-checkin--post-checkin) | POST | `/checkin`
 | [Crear checkin](#crear-checkin--post-qrid) | POST | `/qr/:id`
 | [Recuperar un checkin](#recuperar-un-checkin---get-checkinid) | GET | `/checkin/:id`
