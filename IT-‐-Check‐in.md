@@ -191,7 +191,7 @@ Ejemplo
 
 -------------------
 
-### Listar checkins - `GET /checkin`
+### Elencare checkins - `GET /checkin`
 
 Devuelve el número de checkins realizados en los centros de trabajo del usuario vinculado.
 
