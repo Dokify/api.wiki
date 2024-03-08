@@ -3,15 +3,15 @@ IT -> Cada registro de acceso de empleado a un centro de trabajo lo guardamos co
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
 | [Elencare checkins](#elencare-checkins---get-checkin) | GET | `/checkin`
-| [Crear checkin](#creare-checkin--post-checkin) | POST | `/checkin`
-| [Crear checkin](#crear-checkin--post-qrid) | POST | `/qr/:id`
-| [Recuperar un checkin](#recuperar-un-checkin---get-checkinid) | GET | `/checkin/:id`
+| [Creare checkin](#creare-checkin--post-checkin) | POST | `/checkin`
+| [Creare checkin](#creare-checkin--post-qrid) | POST | `/qr/:id`
+| [Recuperare un checkin](#recuperar-un-checkin---get-checkinid) | GET | `/checkin/:id`
 
-### Recurso
+### Risorsa
 
-El checkin está representado por un objeto `JSON`. La variable status representa el estado en el que se encuentra el checkin. [Ver más](https://github.com/Dokify/api/wiki/Checkin-Status)
+Il check-in è rappresentato da un oggetto "JSON". La variabile status rappresenta lo stato in cui si trova il check-in. [Vedi altro](https://github.com/Dokify/api/wiki/Checkin-Status)
 
-Ejemplo
+Esempio
 
 ````json
 {
@@ -193,22 +193,22 @@ Ejemplo
 
 ### Elencare checkins - `GET /checkin`
 
-Devuelve el número de checkins realizados en los centros de trabajo del usuario vinculado.
+Restituisce il numero di check-in effettuati nei centri di lavoro dell'utente collegato.
 
 ##### URL
 
 https://app.dokify.net/app/checkin
 
-##### Parámetros
+##### Parametri
 
-Nombre  | Tipo | Descripción
+Nome  | Tipo | Descrizione
 ------- | ---- | -----------
-count  | string | 'total' 'wrongs' 'valids' - Indica si queremos obtener el número de checkins válidos, no válidos o el total
-interval  | [interval_spec](http://php.net/manual/es/dateinterval.construct.php) | Intervalo de tiempo que queremos que tenga en cuenta para obtener los checkins.
+count  | string | 'total' 'wrongs' 'valids' - Indica se vogliamo ottenere il numero di check-in validi, non validi o totali
+intervallo  | [interval_spec](http://php.net/manual/es/dateinterval.construct.php) | Intervallo di tempo che vogliamo che teniate in considerazione per ottenere i checkin.
 
-##### Ejemplo Petición
+##### Esempio Petizione
 
-Queremos obtener el número total de checkins en un día.
+Vogliamo ottenere il numero totale di check-in in un giorno.
 
 `count=total`
 `interval=P1D`
@@ -216,7 +216,7 @@ Queremos obtener el número total de checkins en un día.
 GET
 https://app.dokify.net/app/checkin?interval=P1D&count=total
 
-##### Ejemplo Respuesta
+##### Esempio Risposta
 
 HTTP code: `200`
 
@@ -228,7 +228,7 @@ HTTP code: `200`
 
 ### Creare checkin -`POST /checkin`
 
-Realizar un checkin para un empleado perteneciente a una empresa concreta. El checkin se registrará asociado al usuario que está vinculado a la API.
+Effettuare il check-in per un dipendente appartenente ad una specifica azienda. Il check-in verrà registrato associato all'utente collegato all'API.
 
 ##### URL
 
@@ -236,12 +236,12 @@ https://app.dokify.net/app/checkin
 
 ##### Parámetros
 
-Nombre  | Tipo | Descripción
+Nome  | Tipo | Descrizione
 ------- | ---- | -----------
-employee  | string | DNI del empleado del que queremos registrar el acceso.
-company  | string | CIF de la empresa para la que trabaja el empleado.
+employee  | string | CF del dipendente di cui vogliamo registrare l'accesso.
+company  | string | P.IVA dell’azienda per la quale lavora il dipendente.
 
-##### Respuesta
+##### Risposta
 
 Formato: `JSON`
 
@@ -249,49 +249,49 @@ HTTP code: `201`
 
 Header: `Location: /app/checkin/:id`
 
-El objeto JSON devuelto representa el checkin registrado, ver [Recurso.] (#recurso)
+L'oggetto JSON restituito rappresenta il check-in registrato, vedere [Risorsa.] (#risorsa)
 
-**Errores**
+**Errori**
 
-Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
+È possibile ottenere il codice HTTP: risposta `403` con i seguenti presupposti:
 
-- La empresa no está registrada en dokify
+- L'azienda non è registrata su dokify
 
-- El empleado no está registrado en dokify
+- Il dipendente non è registrato in dokify
 
-- El empleado no pertenece a la empresa indicada
+- Il dipendente non appartiene all'azienda indicata
 
-##### Ejemplo Petición
+##### Esempio Petizione
 
 POST
 https://app.dokify.net/app/checkin?company=50546166D&employee=79777848W
 
-##### Ejemplo Respuesta
+##### Esempio Risposta
 
 HTTP code: `201`
 
 Header: `Location: /app/checkin/861713`
 
-Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+Oggetto JSON risorsa check-in vedere [Risorsa.] (#risorsa)
 
 -----------------------
 
-### Crear checkin -`POST /qr/:id`
+### Creare checkin -`POST /qr/:id`
 
-Realizar un checkin para un empleado utilizando el carnet QR generado por dokify. El empleado debe tener todos los documentos válidos para todas las empresas para las que trabaje.
-Una vez hayan pasado 3 minutos la siguiente petición registrará el checkout del empleado.
+Effettua il check-in per un dipendente utilizzando la QR card generata da dokify. Il dipendente deve avere tutti i documenti validi per tutte le aziende per cui lavora.
+Trascorsi 3 minuti, la richiesta successiva registrerà il check-out del dipendente.
 
 ##### URL
 
 https://app.dokify.net/app/qr/:id
 
-##### Parámetros
+##### Parametri
 
-Nombre  | Tipo | Descripción
+Nome  | Tipo | Descrizione
 ------- | ---- | -----------
-id  | string | Id del empleado. La ruta obtenida del carnet QR generado por dokify
+id  | string | Id del dipendente. Il percorso ottenuto dalla QR card generata da dokify
 
-##### Respuesta
+##### Risposta
 
 Formato: `JSON`
 
@@ -299,60 +299,60 @@ HTTP code: `201`
 
 Header: `Location: /app/checkin/:id`
 
-El objeto JSON devuelto representa el checkin registrado, ver [Recurso.] (#recurso)
+L'oggetto JSON restituito rappresenta il check-in registrato, vedere [Risorsa.] (#risorsa)
 
-**Errores**
+**Errori**
 
-Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
+E' possibile ottenere una risposta HTTP code: `403` con i siguenti presupposti:
 
-- La empresa no está registrada en dokify
+- L'azienda non è registrata su dokify
 
-- El empleado no está registrado en dokify
+- Il dipendente non è registrato in dokify
 
-- El empleado no pertenece a la empresa indicada
+- Il dipendente non appartiene all'azienda indicata
 
-##### Ejemplo Petición
+##### Esempio Petizioni
 
 POST
 https://app.dokify.net/app/qr/678136
 
-##### Ejemplo Respuesta
+##### Esempio Risposta
 
 HTTP code: `201`
 
 Header: `Location: /app/checkin/861713`
 
-Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+Oggetto JSON risorsa checkin, vedere [Risorsa.] (#risorsa)
 
 -----------------------
 
-### Recuperar un checkin - `GET /checkin/:id`
+### Recuperare un checkin - `GET /checkin/:id`
 
-Devuelve el recurso `checkin` deseado.
+Restituisce la risorsa "checkin" desiderata.
 
 ##### URL
 
 https://app.dokify.net/app/checkin/:id
 
-##### Parámetros
+##### Parametri
 
 _none_
 
-##### Respuesta
+##### Risposta
 
 Formato: `JSON`
 
 HTTP code: `200`
 
-Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+Oggetto JSON risorsa checkin, vedere [Risorsa.] (#risorsa)
 
-##### Ejemplo Petición
+##### Esempio Petizione
 
 GET
 https://app.dokify.net/app/checkin/861713
 
-##### Ejemplo Respuesta
+##### Esempio Risposta
 
 HTTP code: `200`
 
-Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+Oggetto JSON risorsa checkin, vedere [Risorsa.] (#risorsa)
