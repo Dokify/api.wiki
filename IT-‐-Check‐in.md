@@ -1,4 +1,4 @@
-IT Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
+IT -> Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un checkin.
 
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
