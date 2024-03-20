@@ -2288,3 +2288,75 @@ HTTP code: `200`
     }
 }
 ```
+
+-------------------
+
+### Obtener empleados de una empresa - `GET /app/company/:vat/employees`
+
+Obtener el documento binario más reciente de una máquina.
+
+##### Autenticación
+Requiere autenticación OAuth o JWT
+
+##### URL
+
+https://app.dokify.net/app/company/:vat/employees
+
+##### Parámetros de ruta
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|string|CIF de la empresa
+
+##### Parámetros de consulta
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+search|string|nombre, apellidos o DNI del empleado|No
+
+##### Ejemplo Petición
+
+Queremos obtener los empleados de la empresa con CIF B15076086 y buscar entre sus empleados aquellos que se llamen Juan
+
+GET
+https://app.dokify.net/app/company/B15076086/employees?search=Juan
+
+
+##### Ejemplo Respuesta con Éxito
+
+HTTP code: `200`
+
+````
+{
+    []
+}
+````
+
+##### Ejemplo Respuesta con Éxito sin resultados
+
+HTTP code: `200`
+
+````
+[]
+````
+
+##### Ejemplo Respuesta Bad Request
+
+Cuando no se encuentra la empresa indicada en la petición
+
+HTTP code: `400`
+
+````
+[]
+````
+
+##### Ejemplo Respuesta Prohibido
+
+HTTP code: `403`
+
+````
+{
+    "stop": true,
+    "message:error": "No tienes acceso a esta página"
+}
+````
