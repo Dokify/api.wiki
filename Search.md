@@ -38,13 +38,16 @@ HTTP code: `200`
 [
   {
     "uid": 100,
-    "name": "John",
+    "firstname": "John",
     "surname": "Doe",
     "vat": "123456789A",
     "email": "123456789A@dokify.net",
     "country": {
       "uid": 174,
-      "name": "España"
+      "code": "724",
+      "name": "España",
+      "language": "es",
+      "charCode": "ES"
     }
   }
 ]
