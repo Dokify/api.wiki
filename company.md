@@ -2431,7 +2431,11 @@ HTTP code: `200`
 
 ````
 [
-    
+    {
+        "name": "CLIENTE - Dokify Demo",
+        "uid": "238631",
+        "vat": "X15076086"
+    }
 ]
 ````
 
