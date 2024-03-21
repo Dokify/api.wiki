@@ -8,7 +8,7 @@ Consultas dokify
 
 ### Buscar Empleados - `GET /app/search/global/employee`
 
-Realizar una búsqueda por DNI para encontrar empleados registrados en dokify
+Realizar una búsqueda para encontrar empleados registrados en dokify
 
 ##### URL
 
@@ -19,6 +19,13 @@ https://app.dokify.net/app/search/global/employee
 Nombre  | Tipo    | Longitud Minima |Descripción
 ------- |---------|-----------------| -----------
 vat  | string | 8 carácteres | Identificación del empleado: Acepta DNI o documento equivalente del país para la verificación de identidad del empleado. 
+
+##### Ejemplo Petición
+
+Queremos buscar el empleado con DNI 123456789A
+
+GET
+https://app.dokify.net/app/search/global/employee?vat=123456789A
 
 ##### Posibles respuestas
 
