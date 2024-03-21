@@ -28,7 +28,7 @@ workplace_required  | int | (0 o 1) Indica si se requiere centro de trabajo.
 workplace  | int | Uid del centro de trabajo.
 workplace_label  | int | Uid de la etiqueta que corresponda para la actividad que desempeñará la persona que accederá al centro.
 email  | string | Email de la persona que accederá al centro.
-description  | string | Motivo de la visita.
+description  | string | (Opcional) Motivo de la visita.
 send_email  | int | (0 o 1) Indica si se quiere enviar un email a la persona que accederá al centro con el QR de acceso a los centros.
 visit_to  | string | Nombre de la persona a la que se visitará en el centro.
 has_associate_vehicle  | int | (0 o 1) Indica si la persona que accederá al centro lo hace con un vehículo.
