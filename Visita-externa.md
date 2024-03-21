@@ -40,31 +40,14 @@ company_name  | string | Nombre de la empresa de la persona que accederá al cen
 Formato: `JSON`
 
 HTTP code: `200`
+{
+    "message:ok": "Has registrado la entrada del empleado",
+    "location": "/app/external-visit",
+    "extra_data": {
+        "message": "Has registrado la entrada del empleado"
+    }
+}
 
-Header: `Location: /app/external-visit/create`
-
-El objeto JSON devuelto representa el checkin registrado, ver [Recurso.] (#recurso)
 
 **Errores**
-
-Es posible obtener respuesta HTTP code: `403` con los siguiente supuestos:
-
-- La empresa no está registrada en dokify
-
-- El empleado no está registrado en dokify
-
-- El empleado no pertenece a la empresa indicada
-
-##### Ejemplo Petición
-
-POST
-https://app.dokify.net/app/checkin?company=50546166D&employee=79777848W
-
-##### Ejemplo Respuesta
-
-HTTP code: `201`
-
-Header: `Location: /app/checkin/861713`
-
-Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
