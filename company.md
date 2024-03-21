@@ -2371,26 +2371,22 @@ HTTP code: `200`
 []
 ````
 
-##### Ejemplo Respuesta Bad Request
+##### Respuesta Bad Request
 
 Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
 
 HTTP code: `400`
 
 ````
-[]
+{
+    "error": "No se encuentra la empresa con CIF E15070000"
+}
 ````
 
-##### Ejemplo Respuesta Prohibido
+##### Respuesta Prohibido
 
 HTTP code: `403`
 
-````
-{
-    "stop": true,
-    "message:error": "No tienes acceso a esta página"
-}
-````
 
 -------------------
 
@@ -2447,23 +2443,18 @@ HTTP code: `200`
 []
 ````
 
-##### Ejemplo Respuesta Bad Request
+##### Respuesta Bad Request
 
 Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
 
 HTTP code: `400`
 
 ````
-[]
-````
-
-##### Ejemplo Respuesta Prohibido
-
-HTTP code: `403`
-
-````
 {
-    "stop": true,
-    "message:error": "No tienes acceso a esta página"
+    "error": "No se encuentra la empresa con CIF E15070000"
 }
 ````
+
+##### Respuesta Prohibido
+
+HTTP code: `403`
