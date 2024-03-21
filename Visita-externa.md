@@ -112,7 +112,7 @@ HTTP code: `200`
 }
 ````
 
-** Otros errores**
+### Otros errores
 
 * Acceso no autorizado
 
