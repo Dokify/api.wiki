@@ -6,7 +6,7 @@ Cada registro de acceso en un centro de trabajo de una persona que no forma part
 
 -----------
 
-### Crear visita externa -`POST /app/external-visit/create`
+### Crear visita externa - `POST /app/external-visit/create`
 
 Realizar una visita externa para una persona no registrada en dokify para un centro de trabajo concreto. La visita externa se registrará asociada al usuario que está vinculado a la API.
 
