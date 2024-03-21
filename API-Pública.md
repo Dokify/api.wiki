@@ -7,6 +7,8 @@ Authorization: TOKENAUTHORIZATION
 
 [checkin](https://github.com/Dokify/api/wiki/checkin)
 
+[external_visit](https://github.com/Dokify/api/wiki/external_visit)
+
 [machine](https://github.com/Dokify/api/wiki/machine)
 
 [employee](https://github.com/Dokify/api/wiki/employee)
