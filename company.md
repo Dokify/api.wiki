@@ -2371,17 +2371,11 @@ HTTP code: `200`
 []
 ````
 
-##### Respuesta Bad Request
+##### Respuesta Not Found
 
 Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
 
-HTTP code: `400`
-
-````
-{
-    "error": "No se encuentra la empresa con CIF E15070000"
-}
-````
+HTTP code: `404`
 
 ##### Respuesta Prohibido
 
@@ -2443,17 +2437,12 @@ HTTP code: `200`
 []
 ````
 
-##### Respuesta Bad Request
+##### Respuesta Not Found
 
 Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
 
-HTTP code: `400`
+HTTP code: `404`
 
-````
-{
-    "error": "No se encuentra la empresa con CIF E15070000"
-}
-````
 
 ##### Respuesta Prohibido
 
