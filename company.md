@@ -2294,7 +2294,7 @@ HTTP code: `200`
 
 ### Obtener empleados de una empresa - `GET /app/company/:vat/employees`
 
-Obtener el documento binario más reciente de una máquina.
+Obtener los empleados de una empresa pudiendo filtrar la búsqueda por nombre, apellidos o DNI del mismo.
 
 ##### Autenticación
 Requiere autenticación OAuth o JWT
