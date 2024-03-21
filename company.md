@@ -2328,9 +2328,38 @@ https://app.dokify.net/app/company/B15076086/employees?search=Juan
 HTTP code: `200`
 
 ````
-{
-    []
-}
+[
+    {
+        "country": {
+            "uid": 174,
+            "code": "724",
+            "name": "España",
+            "language": "es",
+            "charCode": "ES"
+        },
+        "email": "juanperezsanchez@domain.com",
+        "firstname": "Juan",
+        "name": "Juan Pérez Sánchez",
+        "surname": "Pérez Sánchez",
+        "uid": 1083425,
+        "vat": "12345678A"
+    },
+    {
+        "country": {
+            "uid": 174,
+            "code": "724",
+            "name": "España",
+            "language": "es",
+            "charCode": "ES"
+        },
+        "email": "juanrodriguezlopez@domain.com",
+        "firstname": "Juan",
+        "name": "Juan Rodríguez López",
+        "surname": "Rodríguez López",
+        "uid": 848502,
+        "vat": "12345678B"
+    }
+]
 ````
 
 ##### Ejemplo Respuesta con Éxito sin resultados
