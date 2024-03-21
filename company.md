@@ -2297,7 +2297,7 @@ HTTP code: `200`
 Obtener los empleados de una empresa pudiendo filtrar la búsqueda por nombre, apellidos o DNI del mismo.
 
 ##### Autenticación
-Requiere autenticación OAuth o JWT
+Requiere autenticación OAuth Client Credentials Grant Type
 
 ##### URL
 
