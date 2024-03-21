@@ -10,6 +10,7 @@
 | [Información](#datos-asociados) | GET | `/app/company/:vat/info`
 | [Documentos](#documentos) | GET | `/app/company/:vat/docs`
 | [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyvatemployees)| GET | `/app/company/:vat/employees`
+| [Network de una empresa] (#obtener-la-red-de-contrataci%C3%B3n-de-una-empresa---get-appcompanyvatnetwork) | GET `/app/company/:vat/network`
 
 -------------------
 
