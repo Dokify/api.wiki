@@ -38,6 +38,7 @@ HTTP code: `200`
 [
   {
     "uid": 100,
+    "name": "John Doe",
     "firstname": "John",
     "surname": "Doe",
     "vat": "123456789A",
