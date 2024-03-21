@@ -42,6 +42,7 @@ company_name  | string | Nombre de la empresa de la persona que accederá al cen
 Formato: `JSON`
 
 HTTP code: `200`
+````json
 {
     "message:ok": "Has registrado la entrada del empleado",
     "location": "/app/external-visit",
@@ -49,24 +50,28 @@ HTTP code: `200`
         "message": "Has registrado la entrada del empleado"
     }
 }
+````
 
 * Checkout de la visita externa (la persona ya se encontraba dentro del centro)
 
 Formato: `JSON`
 
 HTTP code: `200`
+````json
 {
     "location": "/app/external-visit?modal=/app/external-visit/<uid_external_visit>/checkout",
     "extra_data": {
         "externalVisit": <uid_external_visit>
     }
 }
+````
 
 * Falta especificar el centro de trabajo
 
 Formato: `JSON`
 
 HTTP code: `200`
+````json
 {
     "location": "/app/external-visit?modal=/app/external-visit/create...",
     "extra_data": {
@@ -74,12 +79,14 @@ HTTP code: `200`
     },
     "reload": true
 }
+````
 
 * Falta especificar el uid de la etiqueta de la actividad que desempeñará la persona que accederá al centro
 
 Formato: `JSON`
 
 HTTP code: `200`
+````json
 {
     "location": "/app/external-visit?modal=/app/external-visit/create...",
     "extra_data": {
@@ -87,12 +94,14 @@ HTTP code: `200`
     },
     "reload": true
 }
+````
 
 * Algún campo es incorrecto
 
 Formato: `JSON`
 
 HTTP code: `200`
+````json
 {
     "location": "/app/external-visit?modal=/app/external-visit/create...",
     "extra_data": {
@@ -101,6 +110,7 @@ HTTP code: `200`
         }
     }
 }
+````
 
 ** Otros errores**
 
@@ -109,6 +119,8 @@ HTTP code: `200`
 Formato: `JSON`
 
 HTTP code: `401`
+````json
 {
     "error": "..."
 }
+````
