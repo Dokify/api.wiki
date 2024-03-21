@@ -9,6 +9,7 @@
 | [Listar asignaciones](#asignacion-empresa) | GET | `/app/company/:vat/asignments`
 | [Información](#datos-asociados) | GET | `/app/company/:vat/info`
 | [Documentos](#documentos) | GET | `/app/company/:vat/docs`
+| [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyvatemployees)| GET | `/app/company/:vat/employees`
 
 -------------------
 
@@ -2342,7 +2343,7 @@ HTTP code: `200`
 
 ##### Ejemplo Respuesta Bad Request
 
-Cuando no se encuentra la empresa indicada en la petición
+Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
 
 HTTP code: `400`
 
