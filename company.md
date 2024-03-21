@@ -2313,14 +2313,14 @@ vat|string|CIF de la empresa
 
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
-search|string|nombre, apellidos o DNI del empleado|No
+q|string|filtra la búsqueda por nombre, apellidos o DNI del empleado|No
 
 ##### Ejemplo Petición
 
-Queremos obtener los empleados de la empresa con CIF B15076086 y buscar entre sus empleados aquellos que se llamen Juan
+Queremos obtener los empleados de la empresa con CIF B15076086 y filtrar entre aquellos que se llamen Juan
 
 GET
-https://app.dokify.net/app/company/B15076086/employees?search=Juan
+https://app.dokify.net/app/company/B15076086/employees?q=Juan
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -2359,6 +2359,78 @@ HTTP code: `200`
         "uid": 848502,
         "vat": "12345678B"
     }
+]
+````
+
+##### Ejemplo Respuesta con Éxito sin resultados
+
+HTTP code: `200`
+
+````
+[]
+````
+
+##### Ejemplo Respuesta Bad Request
+
+Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
+
+HTTP code: `400`
+
+````
+[]
+````
+
+##### Ejemplo Respuesta Prohibido
+
+HTTP code: `403`
+
+````
+{
+    "stop": true,
+    "message:error": "No tienes acceso a esta página"
+}
+````
+
+-------------------
+
+### Obtener la red de contratación de una empresa - `GET /app/company/:vat/network`
+
+Obtener la red de contratación de una empresa pudiendo filtrar la búsqueda por nombre o CIF de una empresa perteneciente a la red.
+
+##### Autenticación
+Requiere autenticación OAuth Client Credentials Grant Type
+
+##### URL
+
+https://app.dokify.net/app/company/:vat/network
+
+##### Parámetros de ruta
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|string|CIF de la empresa
+
+##### Parámetros de consulta
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+q|string|filtra la búsqueda por nombre o CIF de una empresa perteneciente a la red|No
+
+##### Ejemplo Petición
+
+Queremos obtener las empresas pertenecientes a la red de la empresa con CIF B15076086 y filtrar entre aquellas cuyo CIF sea X15076086
+
+GET
+https://app.dokify.net/app/company/B15076086/network?q=X15076086
+
+
+##### Ejemplo Respuesta con Éxito
+
+HTTP code: `200`
+
+````
+[
+    
 ]
 ````
 
