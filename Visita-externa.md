@@ -26,7 +26,7 @@ country  | int | Uid del país al que pertenece la persona que accederá al cent
 workplace_label_required  | int | (0 o 1) Indica si el centro de trabajo requiere que se elija una etiqueta.
 workplace_required  | int | (0 o 1) Indica si se requiere centro de trabajo.
 workplace  | int | Uid del centro de trabajo.
-workplace_label  | int | Uid de la etiqueta que corresponda para la persona que accederá al centro.
+workplace_label  | int | Uid de la etiqueta que corresponda para la actividad que desempeñará la persona que accederá al centro.
 email  | string | Email de la persona que accederá al centro.
 description  | string | Motivo de la visita.
 send_email  | int | (0 o 1) Indica si se quiere enviar un email a la persona que accederá al centro con el QR de acceso a los centros.
@@ -35,7 +35,9 @@ has_associate_vehicle  | int | (0 o 1) Indica si la persona que accederá al cen
 vehicle_plate  | string | Matrícula del vehículo de la persona que accederá al centro.
 company_name  | string | Nombre de la empresa de la persona que accederá al centro.
 
-##### Respuesta
+##### Posibles respuestas
+
+* Visita registrada correctamente
 
 Formato: `JSON`
 
@@ -48,6 +50,65 @@ HTTP code: `200`
     }
 }
 
+* Checkout de la visita externa (la persona ya se encontraba dentro del centro)
 
-**Errores**
+Formato: `JSON`
 
+HTTP code: `200`
+{
+    "location": "/app/external-visit?modal=/app/external-visit/<uid_external_visit>/checkout",
+    "extra_data": {
+        "externalVisit": <uid_external_visit>
+    }
+}
+
+* Falta especificar el centro de trabajo
+
+Formato: `JSON`
+
+HTTP code: `200`
+{
+    "location": "/app/external-visit?modal=/app/external-visit/create...",
+    "extra_data": {
+        "workplace": "Seleccione un centro de trabajo"
+    },
+    "reload": true
+}
+
+* Falta especificar el uid de la etiqueta de la actividad que desempeñará la persona que accederá al centro
+
+Formato: `JSON`
+
+HTTP code: `200`
+{
+    "location": "/app/external-visit?modal=/app/external-visit/create...",
+    "extra_data": {
+        "workplace_label": "Seleccione la actividad del centro"
+    },
+    "reload": true
+}
+
+* Algún campo es incorrecto
+
+Formato: `JSON`
+
+HTTP code: `200`
+{
+    "location": "/app/external-visit?modal=/app/external-visit/create...",
+    "extra_data": {
+        "error": {
+            "vat": "El DNI que has introducido no es válido"
+        }
+    }
+}
+
+** Otros errores**
+
+* Acceso no autorizado
+
+Formato: `JSON`
+
+HTTP code: `401`
+{
+    "error": "..."
+}
