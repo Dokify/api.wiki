@@ -22,3 +22,5 @@ Authorization: TOKENAUTHORIZATION
 [clients](https://github.com/Dokify/api/wiki/clients)
 
 [user](https://github.com/Dokify/api/wiki/user)
+
+[search](https://github.com/Dokify/api/wiki/Search)

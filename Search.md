@@ -1,0 +1,77 @@
+Consultas dokify
+
+| Descripción                           | Método | Ruta |
+|---------------------------------------|--------|-----|
+| [Buscar empleados](#buscar-empleados) | GET    | `/app/search/global/employee`
+
+-----------
+
+### Buscar Empleados - `GET /app/search/global/employee`
+
+Realizar una búsqueda por DNI para encontrar empleados registrados en dokify
+
+##### URL
+
+https://app.dokify.net/app/search/global/employee
+
+##### Parámetros
+
+Nombre  | Tipo    | Longitud Minima |Descripción
+------- |---------|-----------------| -----------
+vat  | string | 8 carácteres | Identificación del empleado: Acepta DNI o documento equivalente del país para la verificación de identidad del empleado. 
+
+##### Posibles respuestas
+
+* Uno o más empleados encontrados, devuelve una colección con los empleados
+
+Formato: `JSON`
+
+HTTP code: `200`
+````json
+[
+  {
+    "uid": 100,
+    "name": "John",
+    "surname": "Doe",
+    "vat": "123456789A",
+    "email": "123456789A@dokify.net",
+    "country": {
+      "uid": 174,
+      "name": "España"
+    }
+  }
+]
+````
+
+* No se encontraron empleados en la búsqueda, devuelve una colección vacia
+
+Formato: `JSON`
+
+HTTP code: `200`
+````json
+[]
+````
+
+* Falta especificar el centro de trabajo
+
+Formato: `JSON`
+
+HTTP code: `400`
+````json
+{
+  "error": "The length of the querystring parameter (vat) must be 8 characters or greater."
+}
+````
+
+### Otros errores
+
+* Acceso no autorizado
+
+Formato: `JSON`
+
+HTTP code: `401`
+````json
+{
+    "error": "..."
+}
+````
