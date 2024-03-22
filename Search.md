@@ -63,7 +63,7 @@ HTTP code: `200`
 []
 ````
 
-* Falta especificar el centro de trabajo
+* Falta especificar el campo vat o no esta especificado completamente.
 
 Formato: `JSON`
 
