@@ -2,38 +2,34 @@ Cada registro de acceso en un centro de trabajo de una persona que no forma part
 
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Crear visita externa](#crear-visita-externa-post-checkin) | POST | `/app/external-visit/create`
+| [Crear visita externa](#crear-visita-externa-post-checkin) | POST | `/app/external-visit`
 
 -----------
 
-### Crear visita externa - `POST /app/external-visit/create`
+### Crear visita externa - `POST /app/external-visit`
 
 Realizar una visita externa para una persona no registrada en dokify para un centro de trabajo concreto. La visita externa se registrará asociada al usuario que está vinculado a la API.
 
 ##### URL
 
-https://app.dokify.net/app/external-visit/create
+https://app.dokify.net/app/external-visit
 
 ##### Parámetros
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-employee  | int | (Opcional) Uid del empleado si ya existiera en dokify.
 name  | string | Nombre de la persona que accederá al centro.
 surname  | string | Apellido de la persona que accederá al centro.
 vat  | string | NIF de la persona que accederá al centro.
-country  | int | Uid del país al que pertenece la persona que accederá al centro.
-workplace_label_required  | int | (0 o 1) Indica si el centro de trabajo requiere que se elija una etiqueta.
-workplace_required  | int | (0 o 1) Indica si se requiere centro de trabajo.
-workplace  | int | Uid del centro de trabajo.
-workplace_label  | int | Uid de la etiqueta que corresponda para la actividad que desempeñará la persona que accederá al centro.
+country  | string | Código de país ISO 3166 (Alpha-2) (https://www.iso.org/obp/ui/#search)
+workplace_label  | int | (Opcional) Uid de la etiqueta que corresponda para la actividad que desempeñará la persona que accederá al centro.
 email  | string | Email de la persona que accederá al centro.
 description  | string | (Opcional) Motivo de la visita.
 send_email  | int | (0 o 1) Indica si se quiere enviar un email a la persona que accederá al centro con el QR de acceso a los centros.
-visit_to  | string | Nombre de la persona a la que se visitará en el centro.
+visit_to  | string | (Opcional) Nombre de la persona a la que se visitará en el centro.
 has_associate_vehicle  | int | (0 o 1) Indica si la persona que accederá al centro lo hace con un vehículo.
-vehicle_plate  | string | Matrícula del vehículo de la persona que accederá al centro.
-company_name  | string | Nombre de la empresa de la persona que accederá al centro.
+vehicle_plate  | string | (Opcional) Matrícula del vehículo de la persona que accederá al centro.
+company_name  | string | (Opcional) Nombre de la empresa de la persona que accederá al centro.
 
 ##### Posibles respuestas
 
@@ -41,28 +37,207 @@ company_name  | string | Nombre de la empresa de la persona que accederá al cen
 
 Formato: `JSON`
 
-HTTP code: `200`
+HTTP code: `201`
 ````json
 {
-    "message:ok": "Has registrado la entrada del empleado",
-    "location": "/app/external-visit",
-    "extra_data": {
-        "message": "Has registrado la entrada del empleado"
-    }
+    "uid": 325069,
+    "employee": {
+        "address": null,
+        "alerts": null,
+        "birth": null,
+        "can_suggest": null,
+        "checkbox": null,
+        "checkin": null,
+        "companies": null,
+        "completed": null,
+        "connection": null,
+        "contact": null,
+        "country": null,
+        "current_workplace": null,
+        "docs": null,
+        "email": null,
+        "firstname": "Pepe",
+        "gender": null,
+        "has_pending_assignments": null,
+        "in_trash": null,
+        "instanceof": null,
+        "is_login": null,
+        "is_own": null,
+        "is_preventive_resource": null,
+        "kind": null,
+        "location": null,
+        "logo": false,
+        "logo_url": null,
+        "manager": null,
+        "mobile": null,
+        "module": null,
+        "name": "Pepe Pérez Gómez",
+        "nif": null,
+        "ok": null,
+        "phone": null,
+        "postal": null,
+        "professional_category": null,
+        "progress": null,
+        "requests": null,
+        "route": {
+            "name": "employee",
+            "params": {
+                "employee": 686947
+            }
+        },
+        "secretaryemail": null,
+        "signup_at": null,
+        "ss_number": null,
+        "state": null,
+        "suitable": null,
+        "surname": "Pérez Gómez",
+        "town": null,
+        "transferable": null,
+        "trash_companies": null,
+        "type": "employee",
+        "uid": 686947,
+        "unit": null,
+        "uuid": "employee-686947",
+        "vat": "52247053T",
+        "num_clients": null,
+        "timezone": null,
+        "tz_offset": null,
+        "locale": null,
+        "ua": null
+    },
+    "company": {
+        "uid": 5
+    },
+    "checkin_date": 1711115676,
+    "checkin_profile": {
+        "uid": 92388
+    },
+    "workplace": {
+        "uid": 313167
+    },
+    "label": {
+        "uid": null
+    },
+    "checkout_date": null,
+    "checkout_profile": {
+        "uid": null
+    },
+    "duration": null,
+    "latlng": "40.4053713,-3.5594026",
+    "status": 6,
+    "description": "",
+    "user_address": "",
+    "user_timezone": {
+        "timezone_type": 3,
+        "timezone": "Europe/Madrid"
+    },
+    "format": "externalvisit",
+    "type": "externalvisit",
+    "state_rgpd": null
 }
 ````
 
-* Checkout de la visita externa (la persona ya se encontraba dentro del centro)
+* La persona ya se encontraba dentro del centro
 
 Formato: `JSON`
 
 HTTP code: `200`
 ````json
 {
-    "location": "/app/external-visit?modal=/app/external-visit/<uid_external_visit>/checkout",
-    "extra_data": {
-        "externalVisit": <uid_external_visit>
-    }
+    "uid": 325069,
+    "employee": {
+        "address": null,
+        "alerts": null,
+        "birth": null,
+        "can_suggest": null,
+        "checkbox": null,
+        "checkin": null,
+        "companies": null,
+        "completed": null,
+        "connection": null,
+        "contact": null,
+        "country": null,
+        "current_workplace": null,
+        "docs": null,
+        "email": null,
+        "firstname": "Pepe",
+        "gender": null,
+        "has_pending_assignments": null,
+        "in_trash": null,
+        "instanceof": null,
+        "is_login": null,
+        "is_own": null,
+        "is_preventive_resource": null,
+        "kind": null,
+        "location": null,
+        "logo": false,
+        "logo_url": null,
+        "manager": null,
+        "mobile": null,
+        "module": null,
+        "name": "Pepe Pérez Gómez",
+        "nif": null,
+        "ok": null,
+        "phone": null,
+        "postal": null,
+        "professional_category": null,
+        "progress": null,
+        "requests": null,
+        "route": {
+            "name": "employee",
+            "params": {
+                "employee": 686947
+            }
+        },
+        "secretaryemail": null,
+        "signup_at": null,
+        "ss_number": null,
+        "state": null,
+        "suitable": null,
+        "surname": "Pérez Gómez",
+        "town": null,
+        "transferable": null,
+        "trash_companies": null,
+        "type": "employee",
+        "uid": 686947,
+        "unit": null,
+        "uuid": "employee-686947",
+        "vat": "52247053T",
+        "num_clients": null,
+        "timezone": null,
+        "tz_offset": null,
+        "locale": null,
+        "ua": null
+    },
+    "company": {
+        "uid": 5
+    },
+    "checkin_date": 1711115676,
+    "checkin_profile": {
+        "uid": 92388
+    },
+    "workplace": {
+        "uid": 313167
+    },
+    "label": {
+        "uid": null
+    },
+    "checkout_date": null,
+    "checkout_profile": {
+        "uid": null
+    },
+    "duration": null,
+    "latlng": "40.4053713,-3.5594026",
+    "status": 6,
+    "description": "",
+    "user_address": "",
+    "user_timezone": {
+        "timezone_type": 3,
+        "timezone": "Europe/Madrid"
+    },
+    "format": "externalvisit",
+    "type": "externalvisit",
+    "state_rgpd": null
 }
 ````
 
@@ -70,14 +245,17 @@ HTTP code: `200`
 
 Formato: `JSON`
 
-HTTP code: `200`
+HTTP code: `400`
 ````json
 {
-    "location": "/app/external-visit?modal=/app/external-visit/create...",
-    "extra_data": {
-        "workplace": "Seleccione un centro de trabajo"
-    },
-    "reload": true
+    "status": 400,
+    "global_error": "Es obligatorio especificar un centro de trabajo para este usuario",
+    "field_errors": {
+        "key": "workplace",
+        "value": [
+          null
+        ]
+    }
 }
 ````
 
@@ -85,14 +263,17 @@ HTTP code: `200`
 
 Formato: `JSON`
 
-HTTP code: `200`
+HTTP code: `400`
 ````json
 {
-    "location": "/app/external-visit?modal=/app/external-visit/create...",
-    "extra_data": {
-        "workplace_label": "Seleccione la actividad del centro"
-    },
-    "reload": true
+    "status": 400,
+    "global_error": "Es obligatorio especificar la actividad a desempeñar en este centro de trabajo",
+    "field_errors": {
+        "key": "workplace_label",
+        "value": [
+          null
+        ]
+    }
 }
 ````
 
@@ -100,19 +281,20 @@ HTTP code: `200`
 
 Formato: `JSON`
 
-HTTP code: `200`
+HTTP code: `400`
 ````json
 {
-    "location": "/app/external-visit?modal=/app/external-visit/create...",
-    "extra_data": {
-        "error": {
-            "vat": "El DNI que has introducido no es válido"
-        }
+    "status": 400,
+    "global_error": "El DNI que has introducido no es válido",
+    "field_errors": {
+        "key": "vat",
+        "value": [
+          1234
+        ]
     }
 }
 ````
 
-### Otros errores
 
 * Acceso no autorizado
 
