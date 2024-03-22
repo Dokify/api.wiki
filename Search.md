@@ -6,7 +6,7 @@ Consultas dokify
 
 -----------
 
-### Buscar Empleados - `GET /app/search/global/employee`
+### Buscar Empleados - `GET /app/search/global/employee?vat=:vat`
 
 Realizar una búsqueda para encontrar empleados registrados en dokify
 
