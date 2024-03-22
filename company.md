@@ -2329,38 +2329,60 @@ https://app.dokify.net/app/company/B15076086/employees?q=Juan
 HTTP code: `200`
 
 ````
-[
-    {
-        "country": {
-            "uid": 174,
-            "code": "724",
-            "name": "España",
-            "language": "es",
-            "charCode": "ES"
+{
+    "links": {
+        "first": {
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=1&size=10&sort=name,asc&limit=10"
         },
-        "email": "juanperezsanchez@domain.com",
-        "firstname": "Juan",
-        "name": "Juan Pérez Sánchez",
-        "surname": "Pérez Sánchez",
-        "uid": 1083425,
-        "vat": "12345678A"
+        "self": {
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=2&size=10&sort=name,asc&limit=10"
+        },
+        "next": {
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=3&size=10&sort=name,asc&limit=10"
+        },
+        "last": {
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=4&size=10&sort=name,asc&limit=10"
+        }
     },
-    {
-        "country": {
-            "uid": 174,
-            "code": "724",
-            "name": "España",
-            "language": "es",
-            "charCode": "ES"
+    "employees": [
+        {
+            "country": {
+                "uid": 174,
+                "code": "724",
+                "name": "España",
+                "language": "es",
+                "charCode": "ES"
+            },
+            "email": "juanperezsanchez@domain.com",
+            "firstname": "Juan",
+            "name": "Juan Pérez Sánchez",
+            "surname": "Pérez Sánchez",
+            "uid": 1083425,
+            "vat": "12345678A"
         },
-        "email": "juanrodriguezlopez@domain.com",
-        "firstname": "Juan",
-        "name": "Juan Rodríguez López",
-        "surname": "Rodríguez López",
-        "uid": 848502,
-        "vat": "12345678B"
+        {
+            "country": {
+                "uid": 174,
+                "code": "724",
+                "name": "España",
+                "language": "es",
+                "charCode": "ES"
+            },
+            "email": "juanrodriguezlopez@domain.com",
+            "firstname": "Juan",
+            "name": "Juan Rodríguez López",
+            "surname": "Rodríguez López",
+            "uid": 848502,
+            "vat": "12345678B"
+        }
+    ],
+    "page": {
+        "size": 10,
+        "totalElements": 40,
+        "totalPages": 4,
+        "number": 2
     }
-]
+}
 ````
 
 ##### Ejemplo Respuesta con Éxito sin resultados
@@ -2368,7 +2390,20 @@ HTTP code: `200`
 HTTP code: `200`
 
 ````
-[]
+{
+    "links": {
+        "first": {
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=1&size=10&sort=name,asc&limit=10"
+        }
+    },
+    "employees": [],
+    "page": {
+        "size": 10,
+        "totalElements": 0,
+        "totalPages": 0,
+        "number": 1
+    }
+}
 ````
 
 ##### Respuesta Not Found
@@ -2420,13 +2455,37 @@ https://app.dokify.net/app/company/B15076086/network?q=X15076086
 HTTP code: `200`
 
 ````
-[
-    {
-        "name": "CLIENTE - Dokify Demo",
-        "uid": "238631",
-        "vat": "X15076086"
+{
+    "links": {
+        "first": {
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc&limit=10"
+        },
+        "self": {
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc&limit=10"
+        },
+        "next": {
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=2&size=10&sort=name,asc&limit=10"
+        },
+        "last": {
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=4&size=10&sort=name,asc&limit=10"
+        }
+    },
+    "network": [
+        [
+            {
+                "name": "CLIENTE - Dokify Demo",
+                "uid": "238631",
+                "vat": "X15076086"
+            }
+        ]
+    ],
+    "page": {
+        "size": 10,
+        "totalElements": 40,
+        "totalPages": 4,
+        "number": 1
     }
-]
+}
 ````
 
 ##### Ejemplo Respuesta con Éxito sin resultados
@@ -2434,7 +2493,22 @@ HTTP code: `200`
 HTTP code: `200`
 
 ````
-[]
+{
+    "links": {
+        "first": {
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc&limit=10"
+        }
+    },
+    "network": [
+        
+    ],
+    "page": {
+        "size": 10,
+        "totalElements": 0,
+        "totalPages": 0,
+        "number": 1
+    }
+}
 ````
 
 ##### Respuesta Not Found
