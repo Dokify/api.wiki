@@ -2,7 +2,7 @@ Consultas dokify
 
 | Descripción                           | Método | Ruta |
 |---------------------------------------|--------|-----|
-| [Buscar empleados](#buscar-empleados---get-appsearchglobalemployee) | GET    | `/app/search/global/employee?vat=:vat`
+| [Buscar empleados](#buscar-empleados---get-appsearchglobalemployeevatvat) | GET    | `/app/search/global/employee?vat=:vat`
 
 -----------
 
