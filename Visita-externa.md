@@ -30,9 +30,6 @@ visit_to  | string | (Opcional) Nombre de la persona a la que se visitará en el
 has_associate_vehicle  | int | (0 o 1) Indica si la persona que accederá al centro lo hace con un vehículo.
 vehicle_plate  | string | (Opcional) Matrícula del vehículo de la persona que accederá al centro.
 company_name  | string | (Opcional) Nombre de la empresa de la persona que accederá al centro.
-state_rgpd  | int | (Opcional) Nombre de la empresa de la persona que accederá al centro.
-state_workplace_risk  | int | (Opcional) Nombre de la empresa de la persona que accederá al centro.
-state_upload_documents  | int | (Opcional) Nombre de la empresa de la persona que accederá al centro.
 
 ##### Posibles respuestas
 
