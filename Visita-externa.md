@@ -134,6 +134,8 @@ HTTP code: `201`
     "format": "externalvisit",
     "type": "externalvisit",
     "state_rgpd": null
+    "state_workplace_risk": null
+    "state_upload_documents": null
 }
 ````
 
@@ -238,6 +240,8 @@ HTTP code: `200`
     "format": "externalvisit",
     "type": "externalvisit",
     "state_rgpd": null
+    "state_workplace_risk": null
+    "state_upload_documents": null
 }
 ````
 
