@@ -2316,12 +2316,21 @@ Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
 q|string|filtra la búsqueda por nombre, apellidos o DNI del empleado|No
 
+
+##### Parámetros de paginación
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+page|entero|Indica el número de página a partir de la cual se requieren los resultados. La primera página empieza desde 0. Por defecto, el valor es 0|No
+size|entero|Indica el número de elementos a obtener. Por defecto, el valor es 10|No
+order|string|Indica la propiedad por la que se ordena y el orden, separados por coma. Ejemplo: name,asc |No
+
 ##### Ejemplo Petición
 
 Queremos obtener los empleados de la empresa con CIF B15076086 y filtrar entre aquellos que se llamen Juan
 
 GET
-https://app.dokify.net/app/company/B15076086/employees?q=Juan
+https://app.dokify.net/app/company/B15076086/employees?q=Juan&page=0&size=10&sort=name,asc
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -2330,20 +2339,24 @@ HTTP code: `200`
 
 ````
 {
-    "links": {
-        "first": {
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=1&size=10&sort=name,asc&limit=10"
+    "links": [
+        {
+            "rel": "first",
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=0&size=10&sort=name,asc"
         },
-        "self": {
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=2&size=10&sort=name,asc&limit=10"
+        {
+            "rel": "self",
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=0&size=10&sort=name,asc"
         },
-        "next": {
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=3&size=10&sort=name,asc&limit=10"
+        {
+            "rel": "next",
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=1&size=10&sort=name,asc"
         },
-        "last": {
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=4&size=10&sort=name,asc&limit=10"
+        {
+            "rel": "last",
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=3&size=10&sort=name,asc"
         }
-    },
+    ],
     "employees": [
         {
             "country": {
@@ -2380,7 +2393,7 @@ HTTP code: `200`
         "size": 10,
         "totalElements": 40,
         "totalPages": 4,
-        "number": 2
+        "number": 0
     }
 }
 ````
@@ -2391,17 +2404,18 @@ HTTP code: `200`
 
 ````
 {
-    "links": {
-        "first": {
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=1&size=10&sort=name,asc&limit=10"
+    "links": [
+        {
+            "rel": "first",
+            "href": "https://app.dokify.net/app/company/B15076086/employees?page=0&size=10&sort=name,asc"
         }
-    },
+    ],
     "employees": [],
     "page": {
         "size": 10,
         "totalElements": 0,
         "totalPages": 0,
-        "number": 1
+        "number": 0
     }
 }
 ````
@@ -2442,12 +2456,20 @@ Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
 q|string|filtra la búsqueda por nombre o CIF de una empresa perteneciente a la red|No
 
+##### Parámetros de paginación
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+page|entero|Indica el número de página a partir de la cual se requieren los resultados. La primera página empieza desde 0. Por defecto, el valor es 0|No
+size|entero|Indica el número de elementos a obtener. Por defecto, el valor es 10|No
+order|string|Indica la propiedad por la que se ordena y el orden, separados por coma. Ejemplo: name,asc |No
+
 ##### Ejemplo Petición
 
 Queremos obtener las empresas pertenecientes a la red de la empresa con CIF B15076086 y filtrar entre aquellas cuyo CIF sea X15076086
 
 GET
-https://app.dokify.net/app/company/B15076086/network?q=X15076086
+https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -2456,20 +2478,24 @@ HTTP code: `200`
 
 ````
 {
-    "links": {
-        "first": {
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc&limit=10"
+    "links": [
+        {
+            "rel": "first",
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc"
         },
-        "self": {
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc&limit=10"
+        {
+            "rel": "self",
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc"
         },
-        "next": {
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=2&size=10&sort=name,asc&limit=10"
+        {
+            "rel": "next",
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc"
         },
-        "last": {
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=4&size=10&sort=name,asc&limit=10"
+        {
+            "rel": "last",
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=3&size=10&sort=name,asc"
         }
-    },
+    ],
     "network": [
         [
             {
@@ -2483,7 +2509,7 @@ HTTP code: `200`
         "size": 10,
         "totalElements": 40,
         "totalPages": 4,
-        "number": 1
+        "number": 0
     }
 }
 ````
@@ -2494,19 +2520,18 @@ HTTP code: `200`
 
 ````
 {
-    "links": {
-        "first": {
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc&limit=10"
+    "links": [
+        {
+            "rel": "first",
+            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc"
         }
-    },
-    "network": [
-        
     ],
+    "network": [],
     "page": {
         "size": 10,
         "totalElements": 0,
         "totalPages": 0,
-        "number": 1
+        "number": 0
     }
 }
 ````
