@@ -18,7 +18,7 @@ https://app.dokify.net/app/search/global/employee
 
 Nombre  | Tipo    | Longitud Minima |Descripción
 ------- |---------|-----------------| -----------
-vat  | string | 8 carácteres | Identificación del empleado: Acepta DNI o documento equivalente del país para la verificación de identidad del empleado. 
+vat  | string | 6 carácteres    | Identificación del empleado: Acepta DNI o documento equivalente del país para la verificación de identidad del empleado. 
 
 ##### Ejemplo Petición
 
@@ -70,7 +70,7 @@ Formato: `JSON`
 HTTP code: `400`
 ````json
 {
-  "error": "The length of the querystring parameter (vat) must be 8 characters or greater."
+  "error": "The length of the querystring parameter (vat) must be 6 characters or greater."
 }
 ````
 
