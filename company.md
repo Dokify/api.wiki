@@ -2323,7 +2323,7 @@ Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
 page|entero|Indica el número de página a partir de la cual se requieren los resultados. La primera página empieza desde 0. Por defecto, el valor es 0|No
 size|entero|Indica el número de elementos a obtener. Por defecto, el valor es 10|No
-order|string|Indica la propiedad por la que se ordena y el orden, separados por coma. Ejemplo: name,asc |No
+order|string|Indica la propiedad por la que se ordena y el orden, separados por coma. Los campos contemplados para ordenar son uid, firstname, surname,name, vat. Ejemplo: name,asc. Por defecto se ordenan por firstname |No
 
 ##### Ejemplo Petición
 
