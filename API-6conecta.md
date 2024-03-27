@@ -27,7 +27,7 @@ vat|string|CIF de la empresa
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
 q|string|filtra la búsqueda por nombre, apellidos o DNI del empleado|No
-
+client|string|CIF del cliente. Sólo se mostrarán aquellos empleados a los que se haya dado visibilidad para dicho cliente|No
 
 ##### Parámetros de paginación
 
