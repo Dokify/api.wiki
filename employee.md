@@ -1,6 +1,6 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Listar empleados](#listar-empleados---get-empleadooffline) | GET | `/employee/offline`
+| [Listar empleados](#listar-empleados---get-employeeoffline) | GET | `/employee/offline`
 | [Crear empleado](#-dar-de-alta-empleado---post-appemployee) | POST | `/employee` 
 | [Status empleado](#status-empleado) | GET | `/employee/:vat/status`
 | [Listar asignaciones](#asignacion-empleado) | GET | `/employee/:vat/assignments` 
