@@ -20,7 +20,7 @@ https://app.dokify.net/app/company/employees?company[]=:vat1&company[]=:vat2
 
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
-company|array|CIFs de las empresas de las que queramos obtener los empleados
+company|array|CIFs de las empresas de las que queramos obtener los empleados|Sí
 q|string|filtra la búsqueda por nombre, apellidos o DNI del empleado|No
 client|string|CIF del cliente. Sólo se mostrarán aquellos empleados a los que se haya dado visibilidad para dicho cliente|No
 
@@ -190,7 +190,7 @@ https://app.dokify.net/app/company/network?company[]=:vat1&company[]=:vat2
 
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
-company|array|CIFs de las empresas de las que queramos obtener la red de empresas
+company|array|CIFs de las empresas de las que queramos obtener la red de empresas|Sí
 q|string|filtra la búsqueda por nombre o CIF de una empresa perteneciente a la red|No
 
 ##### Parámetros de paginación
