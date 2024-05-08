@@ -1,11 +1,11 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyvatemployees)| GET | `/app/company/employees?company[]=:vat1&company[]=:vat2`
-| [Network de una empresa](#obtener-la-red-de-contrataci%C3%B3n-de-una-empresa---get-appcompanyvatnetwork) | GET | `/app/company/network?company[]=:vat1&company[]=:vat2`
+| [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyemployees)| GET | `/app/company/employees?company[]=:cif1&company[]=:cif2`
+| [Network de una empresa](#obtener-la-red-de-contrataci%C3%B3n-de-una-empresa---get-appcompanynetwork) | GET | `/app/company/network?company[]=:cif1&company[]=:cif2`
 
 -------------------
 
-### Obtener empleados de una empresa - `GET /app/company/employees?company[]=:vat1&company[]=:vat2`
+### Obtener empleados de una empresa - `GET /app/company/employees?company[]=:cif1&company[]=:cif2`
 
 Obtener los empleados de una empresa pudiendo filtrar la búsqueda por nombre, apellidos o DNI del mismo.
 
@@ -14,7 +14,7 @@ Requiere autenticación OAuth Client Credentials Grant Type
 
 ##### URL
 
-https://app.dokify.net/app/company/employees?company[]=:vat1&company[]=:vat2
+https://app.dokify.net/app/company/employees?company[]=:cif1&company[]=:cif2
 
 ##### Parámetros de consulta
 
@@ -164,7 +164,7 @@ HTTP code: `200`
 
 ##### Respuesta Not Found
 
-Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
+Cuando no se encuentra la empresa indicada en el parámetro de la ruta compamny de la petición
 
 HTTP code: `404`
 
@@ -175,7 +175,7 @@ HTTP code: `403`
 
 -------------------
 
-### Obtener la red de contratación de una empresa - `GET /app/company/network?company[]=:vat1&company[]=:vat2`
+### Obtener la red de contratación de una empresa - `GET /app/company/network?company[]=:cif1&company[]=:cif2`
 
 Obtener la red de contratación de una empresa pudiendo filtrar la búsqueda por nombre o CIF de una empresa perteneciente a la red.
 
@@ -184,7 +184,7 @@ Requiere autenticación OAuth Client Credentials Grant Type
 
 ##### URL
 
-https://app.dokify.net/app/company/network?company[]=:vat1&company[]=:vat2
+https://app.dokify.net/app/company/network?company[]=:cif1&company[]=:cif2
 
 ##### Parámetros de consulta
 
@@ -396,7 +396,7 @@ HTTP code: `200`
 
 ##### Respuesta Not Found
 
-Cuando no se encuentra la empresa indicada en el parámetro de la ruta vat de la petición
+Cuando no se encuentra la empresa indicada en el parámetro de la ruta company de la petición
 
 HTTP code: `404`
 
