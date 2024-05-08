@@ -1,11 +1,11 @@
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyvatemployees)| GET | `/app/company/:vat/employees`
-| [Network de una empresa](#obtener-la-red-de-contrataci%C3%B3n-de-una-empresa---get-appcompanyvatnetwork) | GET | `/app/company/:vat/network`
+| [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyvatemployees)| GET | `/app/company/employees?company[]=:vat1&company[]=:vat2`
+| [Network de una empresa](#obtener-la-red-de-contrataci%C3%B3n-de-una-empresa---get-appcompanyvatnetwork) | GET | `/app/company/network?company[]=:vat1&company[]=:vat2`
 
 -------------------
 
-### Obtener empleados de una empresa - `GET /app/company/:vat/employees`
+### Obtener empleados de una empresa - `GET /app/company/employees?company[]=:vat1&company[]=:vat2`
 
 Obtener los empleados de una empresa pudiendo filtrar la búsqueda por nombre, apellidos o DNI del mismo.
 
@@ -14,18 +14,13 @@ Requiere autenticación OAuth Client Credentials Grant Type
 
 ##### URL
 
-https://app.dokify.net/app/company/:vat/employees
-
-##### Parámetros de ruta
-
-Nombre  | Tipo | Descripción
-------- | ---- | -----------
-vat|string|CIF de la empresa
+https://app.dokify.net/app/company/employees?company[]=:vat1&company[]=:vat2
 
 ##### Parámetros de consulta
 
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
+company|array|CIFs de las empresas de las que queramos obtener los empleados
 q|string|filtra la búsqueda por nombre, apellidos o DNI del empleado|No
 client|string|CIF del cliente. Sólo se mostrarán aquellos empleados a los que se haya dado visibilidad para dicho cliente|No
 
@@ -42,7 +37,7 @@ order|string|Indica la propiedad por la que se ordena y el orden, separados por 
 Queremos obtener los empleados de la empresa con CIF B15076086 y filtrar entre aquellos que se llamen Juan
 
 GET
-https://app.dokify.net/app/company/B15076086/employees?q=Juan&page=0&size=10&sort=name,asc
+https://app.dokify.net/app/company/employees?company[]=B15076086&q=Juan&page=0&size=10&sort=name,asc
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -54,19 +49,19 @@ HTTP code: `200`
     "links": [
         {
             "rel": "first",
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=0&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/employees?company[]=B15076086&page=0&size=10&sort=name,asc"
         },
         {
             "rel": "self",
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=0&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/employees?company[]=B15076086&page=0&size=10&sort=name,asc"
         },
         {
             "rel": "next",
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=1&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/employees?company[]=B15076086&page=1&size=10&sort=name,asc"
         },
         {
             "rel": "last",
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=3&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/employees?company[]=B15076086&page=3&size=10&sort=name,asc"
         }
     ],
     "employees": [
@@ -154,7 +149,7 @@ HTTP code: `200`
     "links": [
         {
             "rel": "first",
-            "href": "https://app.dokify.net/app/company/B15076086/employees?page=0&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/employees?company[]=B15076086&page=0&size=10&sort=name,asc"
         }
     ],
     "employees": [],
@@ -180,7 +175,7 @@ HTTP code: `403`
 
 -------------------
 
-### Obtener la red de contratación de una empresa - `GET /app/company/:vat/network`
+### Obtener la red de contratación de una empresa - `GET /app/company/network?company[]=:vat1&company[]=:vat2`
 
 Obtener la red de contratación de una empresa pudiendo filtrar la búsqueda por nombre o CIF de una empresa perteneciente a la red.
 
@@ -189,18 +184,13 @@ Requiere autenticación OAuth Client Credentials Grant Type
 
 ##### URL
 
-https://app.dokify.net/app/company/:vat/network
-
-##### Parámetros de ruta
-
-Nombre  | Tipo | Descripción
-------- | ---- | -----------
-vat|string|CIF de la empresa
+https://app.dokify.net/app/company/network?company[]=:vat1&company[]=:vat2
 
 ##### Parámetros de consulta
 
 Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
+company|array|CIFs de las empresas de las que queramos obtener la red de empresas
 q|string|filtra la búsqueda por nombre o CIF de una empresa perteneciente a la red|No
 
 ##### Parámetros de paginación
@@ -216,7 +206,7 @@ order|string|Indica la propiedad por la que se ordena y el orden, separados por 
 Queremos obtener las empresas pertenecientes a la red de la empresa con CIF B15076086 y filtrar entre aquellas cuyo CIF sea X15076086
 
 GET
-https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc
+https://app.dokify.net/app/company/network?company[]=:B15076086&q=X15076086&page=0&size=10&sort=name,asc
 
 
 ##### Ejemplo Respuesta con Éxito
@@ -228,19 +218,19 @@ HTTP code: `200`
     "links": [
         {
             "rel": "first",
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/network?company[]=:B15076086&q=X15076086&page=0&size=10&sort=name,asc"
         },
         {
             "rel": "self",
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/network?company[]=:B15076086&q=X15076086&page=0&size=10&sort=name,asc"
         },
         {
             "rel": "next",
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=1&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/network?company[]=:B15076086&q=X15076086&page=1&size=10&sort=name,asc"
         },
         {
             "rel": "last",
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=3&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/network?company[]=:B15076086&q=X15076086&page=3&size=10&sort=name,asc"
         }
     ],
     "network": [
@@ -391,7 +381,7 @@ HTTP code: `200`
     "links": [
         {
             "rel": "first",
-            "href": "https://app.dokify.net/app/company/B15076086/network?q=X15076086&page=0&size=10&sort=name,asc"
+            "href": "https://app.dokify.net/app/company/network?company[]=:B15076086&q=X15076086&page=0&size=10&sort=name,asc"
         }
     ],
     "network": [],
