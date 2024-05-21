@@ -252,13 +252,13 @@ HTTP code: `400`
 ````json
 {
     "status": 400,
-    "global_error": "Es obligatorio especificar un centro de trabajo para este usuario",
-    "field_errors": {
-        "key": "workplace",
-        "value": [
-          null
-        ]
-    }
+    "global_error": "El usuario no tiene ningún centro de trabajo asociado.",
+    "field_errors": [
+        {
+            "key": "workplace",
+            "value": "El usuario no tiene ningún centro de trabajo asociado."
+        }
+    ]
 }
 ````
 
@@ -271,12 +271,12 @@ HTTP code: `400`
 {
     "status": 400,
     "global_error": "Es obligatorio especificar la actividad a desempeñar en este centro de trabajo",
-    "field_errors": {
-        "key": "workplace_label",
-        "value": [
-          null
-        ]
-    }
+    "field_errors": [
+        {
+            "key": "workplace_label",
+            "value": "Es obligatorio especificar la actividad a desempeñar en este centro de trabajo."
+        }
+    ]
 }
 ````
 
@@ -289,12 +289,12 @@ HTTP code: `400`
 {
     "status": 400,
     "global_error": "El DNI que has introducido no es válido",
-    "field_errors": {
-        "key": "vat",
-        "value": [
-          1234
-        ]
-    }
+    "field_errors": [
+        {
+            "key": "vat",
+            "value": "1234"
+        }
+    ]
 }
 ````
 
