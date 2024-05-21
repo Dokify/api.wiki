@@ -2,7 +2,7 @@ Cada registro de acceso en un centro de trabajo de una persona que no forma part
 
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Crear visita externa](#crear-visita-externa-post-checkin) | POST | `/app/external-visit`
+| [Crear visita externa](#crear-visita-externa---post-appexternal-visit) | POST | `/app/external-visit`
 
 -----------
 
