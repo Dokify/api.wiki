@@ -9,6 +9,8 @@ Authorization: TOKENAUTHORIZATION
 
 [external_visit](https://github.com/Dokify/api/wiki/Visita-externa)
 
+[schedule_visit](https://github.com/Dokify/api/wiki/Visitas-externas-pendientes)
+
 [machine](https://github.com/Dokify/api/wiki/machine)
 
 [employee](https://github.com/Dokify/api/wiki/employee)
