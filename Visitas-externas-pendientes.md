@@ -5,7 +5,7 @@ Antes de que una persona que no forma parte de la red de CAE  de la empresa acce
 | [Listado visitas pendientes](#) | GET | `/app/...`
 | [Eliminar visita pendiente](#eliminar-visita-pendiente---delete-appexternal-visitscheduledschedule-visit) | DELETE | `/app/external-visit/scheduled/:schedule-visit`
 | [Reenviar email](#) | POST | `/app/...`
-| [Enviar QR de visita](#) | POST | `/app/...`
+| [Enviar QR de visita](#enviar-qr-de-visita---post-appexternal-visitscheduledschedule-visitsend-qr) | POST | `/app/...`
 | [Registrar visita pendiente](#) | POST | `/app/...`
 
 -----------
