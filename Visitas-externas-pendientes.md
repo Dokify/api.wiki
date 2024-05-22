@@ -4,7 +4,7 @@ Antes de que una persona que no forma parte de la red de CAE  de la empresa acce
 | ---------------------- |--------------------|-----|
 | [Listado visitas pendientes](#) | GET | `/app/...`
 | [Eliminar visita pendiente](#eliminar-visita-pendiente---delete-appexternal-visitscheduledschedule-visit) | DELETE | `/app/external-visit/scheduled/:schedule-visit`
-| [Reenviar email](#) | POST | `/app/...`
+| [Reenviar email](#reenviar-email-de-visita---post-appexternal-visitscheduledschedule-visitresend-email) | POST | `/app/external-visit/scheduled/:schedule-visit/resend-email`
 | [Enviar QR de visita](#enviar-qr-de-visita---post-appexternal-visitscheduledschedule-visitsend-qr) | POST | `/app/external-visit/scheduled/:schedule-visit/send-qr`
 | [Registrar visita pendiente](#) | POST | `/app/...`
 
@@ -95,6 +95,68 @@ Formato: `JSON`
 HTTP code: `204`
 ````json
 
+````
+
+* No se ha encontrado ninguna visita externa pendiente con este identificador
+
+Formato: `JSON`
+
+HTTP code: `404`
+````json
+{
+    "status": 404,
+    "global_error": "No se ha encontrado la visita.",
+    "field_errors": []
+}
+````
+
+* Acceso no autorizado
+
+Formato: `JSON`
+
+HTTP code: `401`
+````json
+
+````
+
+-----------
+
+### Reenviar email de visita - `POST /app/external-visit/scheduled/:schedule-visit/resend-email`
+
+Enviar un email a la persona que tiene la visita externa pendiente para que inicie el proceso de registro.
+
+##### URL
+
+https://app.dokify.net/app/external-visit/scheduled/:schedule-visit/resend-email
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+schedule-visit  | string | Identificador numérico de la visita externa pendiente.
+
+##### Posibles respuestas
+
+* Se ha enviado correctamente el email a la persona que tiene la visita externa pendiente.
+
+Formato: `JSON`
+
+HTTP code: `204`
+````json
+
+````
+
+* La visita externa pendiente ya ha sido iniciada
+
+Formato: `JSON`
+
+HTTP code: `400`
+````json
+{
+    "status": 40,
+    "global_error": "La visita ya está en curso.",
+    "field_errors": []
+}
 ````
 
 * No se ha encontrado ninguna visita externa pendiente con este identificador
