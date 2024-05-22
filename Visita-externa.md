@@ -21,7 +21,7 @@ Nombre  | Tipo | Descripción
 name  | string | Nombre de la persona que accederá al centro.
 surname  | string | Apellido de la persona que accederá al centro.
 vat  | string | NIF de la persona que accederá al centro.
-country  | string | Código de país ISO 3166 (Alpha-2) (https://www.iso.org/obp/ui/#search)
+country  | string | Código de país ISO 3166 (Alpha-2) (https://www.iso.org/obp/ui/#search/code/)
 workplace_label  | int | (Opcional) Uid de la etiqueta que corresponda para la actividad que desempeñará la persona que accederá al centro.
 email  | string | Email de la persona que accederá al centro.
 description  | string | (Opcional) Motivo de la visita.
