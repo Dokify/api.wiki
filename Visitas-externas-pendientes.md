@@ -2,7 +2,7 @@ Antes de que una persona que no forma parte de la red de CAE  de la empresa acce
 
 | Descripción | Método | Ruta |
 | ---------------------- |--------------------|-----|
-| [Listado visitas pendientes](#) | GET | `/app/...`
+| [Listado visitas pendientes](#listar-visitas-pendientes---get-appexternal-visitscheduledschedule-visit) | GET | `/app/external-visit/scheduled`
 | [Eliminar visita pendiente](#eliminar-visita-pendiente---delete-appexternal-visitscheduledschedule-visit) | DELETE | `/app/external-visit/scheduled/:schedule-visit`
 | [Reenviar email](#reenviar-email-de-visita---post-appexternal-visitscheduledschedule-visitresend-email) | POST | `/app/external-visit/scheduled/:schedule-visit/resend-email`
 | [Enviar QR de visita](#enviar-qr-de-visita---post-appexternal-visitscheduledschedule-visitsend-qr) | POST | `/app/external-visit/scheduled/:schedule-visit/send-qr`
