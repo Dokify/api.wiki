@@ -551,6 +551,8 @@ Nombre  | Tipo | Descripción
 vat | string | NIF del empleado
 only-mandatory | int | (opcional) Valor "1" si queremos sólo los documentos obligatorios.
 only-pending | int | (opcional) Valor "1" si queremos sólo los documentos que tenemos pendientes de anexar. En este caso sólo apareceran en el campo "requests" aquellos documentos cuyo campo "status_code" sea "0" (Sin anexar), "3" (Caducado), "4" (Anulado) o en otro estado pero cerca de caducar o validado temporalmente.
+only-validated | int | (opcional) Valor "1" si queremos sólo los documentos validados.
+upload-date | string | (opcional) Devuelve los documentos con fecha de anexión superior a la aportada. Formato UTC ISO8601 'Y-m-d\TH:i:sP'
 
 ##### Ejemplo Petición
 
