@@ -22,7 +22,7 @@ Nombre  | Tipo | Descripción | Requerido |
 ------- | ---- | ----------- | --------- |
 company|array|CIFs de las empresas de las que queramos obtener los empleados|Sí
 q|string|filtra la búsqueda por nombre, apellidos o DNI del empleado|No
-client|string|CIF del cliente. Sólo se mostrarán aquellos empleados a los que se haya dado visibilidad para dicho cliente|No
+client|array|CIFs de los clientes. Sólo se mostrarán aquellos empleados a los que se haya dado visibilidad para dichos clientes|No
 
 ##### Parámetros de paginación
 
