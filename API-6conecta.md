@@ -2,6 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyemployees)| GET | `/app/company/employees?company[]=:cif1&company[]=:cif2`
 | [Network de una empresa](#obtener-la-red-de-contrataci%C3%B3n-de-una-empresa---get-appcompanynetwork) | GET | `/app/company/network?company[]=:cif1&company[]=:cif2`
+| [Información de un empleado](#obtener-informaci%C3%B3n-de-un-empleado---get-appemployeeinfo) | GET | `/app/employee/id/:id?client[]=:cif1&client[]=:cif2`
 
 -------------------
 
@@ -400,6 +401,115 @@ Cuando no se encuentra la empresa indicada en el parámetro de la ruta company d
 
 HTTP code: `404`
 
+
+##### Respuesta Prohibido
+
+HTTP code: `403`
+
+-------------------
+
+### Obtener información de un empleado - `GET /app/employee/id/:id?client[]=:cif1&client[]=:cif2`
+
+Obtener la información de un empleado mediante su identificador único especificando el cliente o grupo de clientes para los que trabaja.
+
+##### Autenticación
+Requiere autenticación OAuth Client Credentials Grant Type
+
+##### URL
+
+https://app.dokify.net/app/employee/id/:id?client[]=:cif1&client[]=:cif2
+
+##### Parámetros de consulta
+
+Nombre  | Tipo | Descripción | Requerido |
+------- | ---- | ----------- | --------- |
+id|int|Identificador único del empleado|Sí
+client|array|CIFs de los clientes. Sólo se mostrará el empleado si se le ha dado visibilidad para dichos clientes|Sí
+
+##### Ejemplo Petición
+
+Queremos obtener la información del empleado con uid: 848282 que trabaje para el cliente con CIF B15076086.
+
+GET
+https://app.dokify.net/app/employees/848282?client[]=B15076086
+
+
+##### Ejemplo Respuesta con Éxito
+
+HTTP code: `200`
+
+````
+{
+    "address": null,
+    "alerts": null,
+    "birth": null,
+    "can_suggest": null,
+    "checkbox": null,
+    "checkin": null,
+    "companies": null,
+    "completed": null,
+    "connection": null,
+    "contact": null,
+    "country": null,
+    "current_workplace": null,
+    "docs": null,
+    "email": null,
+    "firstname": "32323",
+    "gender": null,
+    "has_pending_assignments": null,
+    "in_trash": null,
+    "instanceof": null,
+    "is_login": null,
+    "is_own": null,
+    "is_preventive_resource": null,
+    "kind": null,
+    "location": null,
+    "logo": false,
+    "logo_url": null,
+    "manager": null,
+    "mobile": null,
+    "module": null,
+    "name": "32323 23233232",
+    "nif": null,
+    "ok": null,
+    "phone": null,
+    "postal": null,
+    "professional_category": null,
+    "progress": null,
+    "requests": null,
+    "route": {
+        "name": "employee",
+        "params": {
+            "employee": 848282
+        }
+    },
+    "secretaryemail": null,
+    "signup_at": null,
+    "ss_number": null,
+    "state": null,
+    "suitable": null,
+    "surname": "23233232",
+    "town": null,
+    "transferable": null,
+    "trash_companies": null,
+    "type": "employee",
+    "uid": 848282,
+    "unit": null,
+    "uuid": "employee-848282",
+    "vat": "2323332",
+    "num_clients": null,
+    "timezone": null,
+    "tz_offset": null,
+    "locale": null,
+    "ua": null
+}
+````
+
+##### Respuesta Not Found
+
+Cuando no se encuentra ningún empleado que trabaje para el cliente o grupo de clientes especificado.
+
+HTTP code: `404`
 
 ##### Respuesta Prohibido
 
