@@ -2,7 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Empleados de una empresa](#obtener-empleados-de-una-empresa---get-appcompanyemployees)| GET | `/app/company/employees?company[]=:cif1&company[]=:cif2`
 | [Network de una empresa](#obtener-la-red-de-contrataci%C3%B3n-de-una-empresa---get-appcompanynetwork) | GET | `/app/company/network?company[]=:cif1&company[]=:cif2`
-| [Información de un empleado](#obtener-informaci%C3%B3n-de-un-empleado---get-appemployeeinfo) | GET | `/app/employee/id/:id?client[]=:cif1&client[]=:cif2`
+| [Información de un empleado](#obtener-información-de-un-empleado---get-appemployeeididclientcif1clientcif2) | GET | `/app/employee/id/:id?client[]=:cif1&client[]=:cif2`
 
 -------------------
 
