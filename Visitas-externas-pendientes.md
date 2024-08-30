@@ -61,6 +61,7 @@ HTTP code: `200`
             },
             "employee": {
                 "uid": 1220942,
+                "vat": "12345678A",
                 "name": "Planificación",
                 "surname": "Visitas",
                 "email": "ldoada@dokify.net",
@@ -79,6 +80,7 @@ HTTP code: `200`
             "label": null,
             "employee": {
                 "uid": 1019139,
+                "vat": "12345678B",
                 "name": "Diego",
                 "surname": "Marado",
                 "email": "ldonoso@dokify.net",
@@ -97,6 +99,7 @@ HTTP code: `200`
             "label": null,
             "employee": {
                 "uid": 686947,
+                "vat": "12345678C",
                 "name": "Óscar",
                 "surname": "López Carazo",
                 "email": "olopez@dokify.net",
