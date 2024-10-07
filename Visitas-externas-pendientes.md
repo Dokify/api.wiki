@@ -57,7 +57,8 @@ HTTP code: `200`
                 "name": "CLIENTE - Dokify Demo"
             },
             "label": {
-                "uid": 437
+                "uid": 437,
+                "name": "VISITANTES"
             },
             "employee": {
                 "uid": 1220942,
