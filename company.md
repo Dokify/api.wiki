@@ -2318,22 +2318,49 @@ q|string|Búsqueda: Permite filtrar por nombre de empresa
 
 ##### Ejemplo Petición
 
-GET https://app.dokify.net/app/clients/self/companies
+GET https://app.dokify.net/app/clients/self/companies?size=2&page=0&q=Cons
 
 ##### Ejemplo Respuesta
 
 HTTP code: `200`
 
 ```json
-[
 {
-    "vat": "17468321A",
-    "name": "Mi Contrata S.L.",
-},{
-    "vat": "68493849S",
-    "name": "Tomates Cavero",
+    "links": [
+        {
+            "rel": "first",
+            "href": "https://dokify.dev/app/clients/self/companies?size=2&page=0&q=Cons"
+        },
+        {
+            "rel": "self",
+            "href": "https://dokify.dev/app/clients/self/companies?size=2&page=0&q=Cons"
+        },
+        {
+            "rel": "next",
+            "href": "https://dokify.dev/app/clients/self/companies?size=2&page=1&q=Cons"
+        },
+        {
+            "rel": "last",
+            "href": "https://dokify.dev/app/clients/self/companies?size=2&page=2&q=Cons"
+        }
+    ],
+    "data": [
+        {
+            "vat": "13697880X",
+            "name": "Construcciones Maria"
+        },
+        {
+            "vat": "712223454X",
+            "name": "Construcciones Cavero"
+        }
+    ],
+    "page": {
+        "size": 2,
+        "totalElements": 5,
+        "totalPages": 3,
+        "number": 0
+    }
 }
-]
 ```
 
 -------------------
