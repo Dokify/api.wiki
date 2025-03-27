@@ -9,6 +9,7 @@
 | [Listar asignaciones](#asignacion-empresa) | GET | `/app/company/:vat/asignments`
 | [Información](#datos-asociados) | GET | `/app/company/:vat/info`
 | [Documentos](#documentos) | GET | `/app/company/:vat/docs`
+| [Listar mis empresas](#mis-empresas) | GET | `/app/clients/self/companies`
 
 -------------------
 
@@ -2290,3 +2291,49 @@ HTTP code: `200`
     }
 }
 ```
+
+### Listar mis empresas - `GET /app/clients/self/companies`
+
+Devuelve un listado en formato JSON de las empresas de mi empresa
+
+Datos por cada empresa:
+```json
+{
+    "vat": "17468321A",
+    "name": "Mi Contrata S.L.",
+}
+```
+
+##### URL
+
+https://app.dokify.net/app/clients/self/companies
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+page|int|Paginación:Nº de página, empieza en 0
+size|int|Paginación:Nº de elementos por página, por defecto 10
+q|string|Búsqueda: Permite filtrar por nombre de empresa
+
+##### Ejemplo Petición
+
+GET https://app.dokify.net/app/clients/self/companies
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```json
+[
+{
+    "vat": "17468321A",
+    "name": "Mi Contrata S.L.",
+},{
+    "vat": "68493849S",
+    "name": "Tomates Cavero",
+}
+]
+```
+
+-------------------
