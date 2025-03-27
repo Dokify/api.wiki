@@ -13,6 +13,7 @@
 | [Asignar Grupos](#asignar-grupos---post-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | DELETE | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Subir foto](#url-10) | POST | `/employee/:vat/image`
+| [Listar empleados de una empresa de la red del cliente](#listar-empleados---get-employeeoffline) | GET | `/clients/self/companies/:vat/employees`
 
 -------------------
 
@@ -1250,4 +1251,70 @@ https://app.dokify.net/app/employee/55555333/image
 HTTP code: `201` si se ha subido correctamente la foto del empleado
 
 -------------------
+
+### Listar empleados de una empresa de la red del cliente - `GET /app/clients/self/companies/:vat/employees`
+
+Devuelve un listado en formato JSON de los empleados de una de las empresas de mi red
+
+Datos por cada empleado:
+```json
+{
+    "firstname": "Luis",
+    "surname": "Jiménez Bravo",
+    "vat": "14567894D"
+}
+```
+
+##### URL
+
+https://app.dokify.net/app/clients/self/companies/:vat/employees
+
+##### Parámetros
+
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+vat|int|El cif de la empresa
+page|int|Paginación:Nº de página, empieza en 0
+size|int|Paginación:Nº de elementos por página, por defecto 10
+q|string|Búsqueda: Permite filtrar por nombre y apellidos del empleado
+
+##### Ejemplo Petición
+
+GET https://app.dokify.net/app/clients/self/companies/Q5205989E/employees?size=1&page=0
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+```json
+{
+    "links": [
+        {
+            "rel": "first",
+            "href": "https://dokify.dev/app/clients/self/companies/Q5205989E/employees?size=1&page=0"
+        },
+        {
+            "rel": "self",
+            "href": "https://dokify.dev/app/clients/self/companies/Q5205989E/employees?size=1&page=0"
+        },
+        {
+            "rel": "last",
+            "href": "https://dokify.dev/app/clients/self/companies/Q5205989E/employees?size=1&page=1"
+        }
+    ],
+    "data": [
+        {
+            "firstname": "Luis",
+            "surname": "Jiménez Bravo",
+            "vat": "44923333D"
+        }
+    ],
+    "page": {
+        "size": 1,
+        "totalElements": 2,
+        "totalPages": 2,
+        "number": 0
+    }
+}
+```
 
