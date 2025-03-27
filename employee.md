@@ -13,7 +13,7 @@
 | [Asignar Grupos](#asignar-grupos---post-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | POST | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Desasignar Grupos](#desasignar-grupos---delete-appemployeevatassigngroupsgroupgroupid1groupgroupid2) | DELETE | `/employee/:vat/assign/groups?group[]=:groupId1&group[]=:groupId2`
 | [Subir foto](#url-10) | POST | `/employee/:vat/image`
-| [Listar empleados de una empresa de la red del cliente](#listar-empleados---get-employeeoffline) | GET | `/clients/self/companies/:vat/employees`
+| [Listar empleados de una empresa de la red del cliente](#listar-empleados-de-una-empresa-de-la-red-del-cliente---get-appclientsselfcompaniesvatemployees) | GET | `/clients/self/companies/:vat/employees`
 
 -------------------
 
