@@ -9,7 +9,7 @@
 | [Listar asignaciones](#asignacion-empresa) | GET | `/app/company/:vat/asignments`
 | [Información](#datos-asociados) | GET | `/app/company/:vat/info`
 | [Documentos](#documentos) | GET | `/app/company/:vat/docs`
-| [Listar mis empresas](#mis-empresas) | GET | `/app/clients/self/companies`
+| [Listar mis empresas](#listar-mis-empresas---get-appclientsselfcompanies) | GET | `/app/clients/self/companies`
 
 -------------------
 
