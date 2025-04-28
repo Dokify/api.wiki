@@ -4,7 +4,7 @@
 | [Enviar a papelera](#usuariopapelera) | POST | `/user/:email/trash` 
 | [Restaurar de papelera](#usuariorestaurar) | POST | `/user/:email/restore` 
 | [Asignar Grupos](#asignar-grupos---post-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
-| [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | POST | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
+| [Desasignar Grupos](#desasignar-grupos---delete-appuseruidassigngroupsgroupgroupid1groupgroupid2) | DELETE | `/user/:uid/assign/groups?group[]=:groupId1&group[]=:groupId2`
 
 -------------------
 
