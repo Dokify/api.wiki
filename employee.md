@@ -417,26 +417,25 @@ Datos más relevantes en la respuesta:
 -------------------
 
 <h3 id="actualizarempleado"> Actualizar empleado - `PUT /app/employee/:vat`</h3>
-
-Dar de alta un empleado en una empresa. Si ya existe en otra empresa se solicita la transferencia.
+Actualizar un empleado en una empresa.
 
 ##### URL
 
-https://app.dokify.net/app/employee
+https://app.dokify.net/app/employee/51415702F
 
 ##### Parámetros
 
 Nombre  | Tipo | Descripción
 ------- | ---- | -----------
-firstname|string|Nombre del empleado
-surname|string|Apellido del empleado
-vat|string|NIF del empleado
-country|string|Identificador del país del empleado. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
-email|string|Email del empleado (opcional)
+firstname|string|(opcional) Nombre del empleado
+surname|string|(opcional) Apellido del empleado
+vat|string|(opcional) NIF del empleado
+country|string|(opcional) Identificador del país del empleado. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
+email|string|(opcional) Email del empleado
 
 #### Ejemplo Petición
 
-Queremos invitar a un empleado con los siguientes datos:
+Queremos modificar al empleado con dni 51415702F con los siguientes datos:
 
 - firstname: Pepe
 - surname: Pérez
@@ -444,38 +443,42 @@ Queremos invitar a un empleado con los siguientes datos:
 - country: 008
 - email: prob2an345do12@correo.es
 
-POST
-https://app.dokify.net/app/employee
+PUT
+https://app.dokify.net/app/employee/51415702F
 
 ##### Ejemplo Respuesta
 
-HTTP code: `201`
+HTTP code: `200` si se han actualizado los datos corrwectamente.
 
-````json
+HTTP code: `204` si no ha habido cambios en la actualización.
+
+HTTP code: `400` si alguno de los datos no tiene el formato correcto
+```` json
 {
-    "firstname": "Pepe",
-    "surname": "Pérez",
-    "vat": "123457890123",
-    "country": {
-        "name": "Albania",
-        "uid": "3"
-    },
-    "email": "prob2an345do12@correo.es",
-    "kind": "new",
-    "pending": false
+    "status": 400,
+    "global_error": "Especifica un país válido",
+    "field_errors": [
+        {
+            "key": "country",
+            "value": "ES"
+        }
+    ]
 }
 ````
 
-Datos más relevantes en la respuesta:
-
-**kind** (string): Podrá tener uno de estos 4 valores:
-
-- "new": Si es el empelado es nuevo en el sistema.
-- "restore": Si estaba en la papelera de mi empresa y no estaba activo en ninguna otra empresa.
-- "transfer": Si el empleado ya existe en el sistema.
-- "own": Si este empleado ya estaba activo en mi empresa.
-
-**pending** (boolean): Si el empleado aún no está disponible porque se ha solicitado la transferencia a otra empresa vendrá con el valor 'true'.
+HTTP code: `409` si el email o el dni que se introducen corresponden a otro empleado en la base de datos
+```` json
+{
+    "status": 409,
+    "global_error": "El empleado ya existe",
+    "field_errors": [
+        {
+            "key": "email",
+            "value": "yaexiste@dokify.net"
+        }
+    ]
+}
+````
 
 -------------------
 
