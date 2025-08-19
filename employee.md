@@ -2,7 +2,7 @@
 | ---------------------- |--------------------|-----|
 | [Listar empleados](#listar-empleados---get-employeeoffline) | GET | `/employee/offline`
 | [Crear empleado](#-dar-de-alta-empleado---post-appemployee) | POST | `/employee` 
-| [Actualizar empleado](#-actualizar-empleado---put-appemployee) | PUT | `/employee/:vat` 
+| [Actualizar empleado](#-actualizar-empleado---put-appemployeevat) | PUT | `/employee/:vat` 
 | [Status empleado](#status-empleado) | GET | `/employee/:vat/status`
 | [Listar asignaciones](#asignacion-empleado) | GET | `/employee/:vat/assignments` 
 | [Información](#datos-asociados) | GET | `/employee/:vat/info` 
