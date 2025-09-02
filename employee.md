@@ -429,8 +429,6 @@ Nombre  | Tipo | Descripción
 ------- | ---- | -----------
 firstname|string|(opcional) Nombre del empleado
 surname|string|(opcional) Apellido del empleado
-vat|string|(opcional) NIF del empleado
-country|string|(opcional) Identificador del país del empleado. Code number de la ISO 3166, por ejemplo España es 724. http://kirste.userpage.fu-berlin.de/diverse/doc/ISO_3166.html
 email|string|(opcional) Email del empleado
 
 #### Ejemplo Petición
@@ -439,8 +437,6 @@ Queremos modificar al empleado con dni 51415702F con los siguientes datos:
 
 - firstname: Pepe
 - surname: Pérez
-- vat: 123457890123
-- country: 008
 - email: prob2an345do12@correo.es
 
 PUT
@@ -448,19 +444,17 @@ https://app.dokify.net/app/employee/51415702F
 
 ##### Ejemplo Respuesta
 
-HTTP code: `200` si se han actualizado los datos corrwectamente.
-
-HTTP code: `204` si no ha habido cambios en la actualización.
+HTTP code: `200` si se han actualizado los datos correctamente.
 
 HTTP code: `400` si alguno de los datos no tiene el formato correcto
 ```` json
 {
     "status": 400,
-    "global_error": "Especifica un país válido",
+    "global_error": "Especifica un email válido",
     "field_errors": [
         {
-            "key": "country",
-            "value": "ES"
+            "key": "email",
+            "value": "prob2an345do12"
         }
     ]
 }
