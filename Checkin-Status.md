@@ -12,6 +12,8 @@ Estado del checkin:
 
 **6** - _Entrada Visita Externa_ - El empleado ha accedido como visita externa (no se comprueba documentación).
 
+**7** - _Rechazado máquina incorrecta_ - Alguna de las máquinas asociadas al empleado no tiene los documentos válidos.
+
 **8** - _Rechazado cadena contratación_ - Alguna empresa de la cadena de contratación no tiene los documentos validados.
 
 **20** - _Timeout_ - El empleado ha excedido el tiempo límite en el centro y se ha realizado un checkout automático.
