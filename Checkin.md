@@ -6,6 +6,7 @@ Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un 
 | [Crear checkin](#crear-checkin--post-checkin) | POST | `/checkin`
 | [Crear checkin](#crear-checkin--post-qrid) | POST | `/qr/:id`
 | [Recuperar un checkin](#recuperar-un-checkin---get-checkinid) | GET | `/checkin/:id`
+| [Resumen de checkins](#resumen-checkins---get-checkin-summary) | GET | `/checkin/summary`
 
 ### Recurso
 
@@ -327,6 +328,39 @@ Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 -----------------------
 
 ### Recuperar un checkin - `GET /checkin/:id`
+
+Devuelve el recurso `checkin` deseado.
+
+##### URL
+
+https://app.dokify.net/app/checkin/:id
+
+##### Parámetros
+
+_none_
+
+##### Respuesta
+
+Formato: `JSON`
+
+HTTP code: `200`
+
+Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+
+##### Ejemplo Petición
+
+GET
+https://app.dokify.net/app/checkin/861713
+
+##### Ejemplo Respuesta
+
+HTTP code: `200`
+
+Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+
+-----------------------
+
+### Resumen de checkins - `GET /checkin/summary`
 
 Devuelve el recurso `checkin` deseado.
 
