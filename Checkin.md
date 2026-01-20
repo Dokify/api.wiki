@@ -6,7 +6,7 @@ Cada registro de acceso de empleado a un centro de trabajo lo guardamos como un 
 | [Crear checkin](#crear-checkin--post-checkin) | POST | `/checkin`
 | [Crear checkin](#crear-checkin--post-qrid) | POST | `/qr/:id`
 | [Recuperar un checkin](#recuperar-un-checkin---get-checkinid) | GET | `/checkin/:id`
-| [Resumen de checkins](#resumen-checkins---get-checkin-summary) | GET | `/checkin/summary`
+| [Resumen de checkins](#resumen-de-checkins---get-checkinsummary) | GET | `/checkin/summary`
 
 ### Recurso
 
