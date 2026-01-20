@@ -362,15 +362,21 @@ Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
 
 ### Resumen de checkins - `GET /checkin/summary`
 
-Devuelve el recurso `checkin` deseado.
+Devuelve un listado paginado con la información de las entradas y salidas de los empleados en los centros de trabajo durante un período de tiempo.
 
 ##### URL
 
-https://app.dokify.net/app/checkin/:id
+https://app.dokify.net/app/checkin/summary
 
 ##### Parámetros
 
-_none_
+Nombre  | Tipo | Descripción
+------- | ---- | -----------
+start_date  | string | Fecha inicial del período  (obligatorio, formato ISO 8601)
+end_date  | string | Fecha final del período  (obligatorio, formato ISO 8601)
+contract_vat  | string | CIF de la empresa del empleado (opcional)
+page  | integer | Página del listado a la que se quiere acceder (opcional, por defecto 1)
+size  | integer | Número de registros devueltos en cada página (opcional, por defecto 10)
 
 ##### Respuesta
 
@@ -378,15 +384,61 @@ Formato: `JSON`
 
 HTTP code: `200`
 
-Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+Objeto JSON con los enlaces a otras páginas (links), los recursos devueltos (data) y la información de paginación (page).
 
 ##### Ejemplo Petición
 
 GET
-https://app.dokify.net/app/checkin/861713
+https://app.dokify.net/app/checkin/summary?start_date=2025-12-01&end_date=2026-01-31&contract_vat=Z12345678&page=1&size=10
 
 ##### Ejemplo Respuesta
 
 HTTP code: `200`
-
-Objeto JSON recurso checkin, ver [Recurso.] (#recurso)
+````json
+{
+    "links": [
+        {
+            "rel": "first",
+            "href": "https://dokify.dev/app/checkin/summary?start_date=2025-12-01&end_date=2026-01-31&contract_vat=Z12345678&page=0&size=10"
+        },
+        {
+            "rel": "self",
+            "href": "https://dokify.dev/app/checkin/summary?start_date=2025-12-01&end_date=2026-01-31&contract_vat=Z12345678&page=1&size=10"
+        },
+        {
+            "rel": "next",
+            "href": "https://dokify.dev/app/checkin/summary?start_date=2025-12-01&end_date=2026-01-31&contract_vat=Z12345678&page=2&size=10"
+        },
+        {
+            "rel": "last",
+            "href": "https://dokify.dev/app/checkin/summary?start_date=2025-12-01&end_date=2026-01-31&contract_vat=Z12345678&page=9&size=10"
+        }
+    ],
+    "data": [
+        {
+            "company_vat": "A98765432",
+            "company_name": "Supermercado Global",
+            "employee_vat": "30238588M",
+            "employee_companies_vats": "Z12345678",
+            "employee_companies_names": "Reparaciones Paco",
+            "employee_name": "Pepe Pérez Fernández",
+            "checkin_date": "2026-01-14 05:03:00",
+            "checkout_date": "2026-01-14 09:02:00",
+            "seconds_in_workplace": "14343",
+            "checkin_status": "22",
+            "user_checkin": "usuarioseguridad",
+            "user_checkout": "usuarioseguridad",
+            "workplace_name": "Centro Madrid",
+            "workplace_address": "Avenida sin nombre, 13",
+            "workplace_area": "NORTE"
+        },
+        ....
+    ],
+    "page": {
+        "size": 10,
+        "totalElements": 91,
+        "totalPages": 10,
+        "number": 1
+    }
+}
+````
