@@ -201,6 +201,8 @@ HTTP code: `200`
    "extra_data":[
       {
          "requirement":"Certificado de revisión organismo OCA",
+         "issuedAt": "2025-04-22T00:00:00+00:00",
+         "expirationAt": "No Caduca",
          "client":"ENAG\u00c1S TRANSPORTE, S.A.U.",
          "owner":"F-Consulting",
          "origin":"CISTERNA",
@@ -211,6 +213,8 @@ HTTP code: `200`
       },
       {
          "requirement":"Certificado de revisión organismo OCA",
+         "issuedAt": "2025-04-22T00:00:00+00:00",
+         "expirationAt": "No Caduca",
          "client":"ENAG\u00c1S TRANSPORTE, S.A.U.",
          "owner":"ENAG\u00c1S TRANSPORTE, S.A.U.",
          "origin":"CISTERNA",
