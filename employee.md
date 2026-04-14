@@ -522,6 +522,8 @@ HTTP code: `200`
    "extra_data":[
       {
          "requirement":"Formaci\u00f3n PRL Puesto de Trabajo",
+         "issuedAt": "2025-04-22T00:00:00+00:00",
+         "expirationAt": "No Caduca",
          "client":"Gestion@te",
          "origin":"Mensajero",
          "data":{
@@ -583,6 +585,8 @@ HTTP code: `200`
    "extra_data":[
       {
          "requirement":"Formaci\u00f3n PRL Puesto de Trabajo",
+         "issuedAt": "2025-04-22T00:00:00+00:00",
+         "expirationAt": "No Caduca",
          "client":"Gestion@te",
          "origin":"Mensajero",
          "data":{
