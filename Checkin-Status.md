@@ -10,6 +10,8 @@ Estado del checkin:
 
 **4** - _Inaccesible_ - El usuario no tiene acceso al empleado.
 
+**5** - _No todas las empresas válidas_ - Denegado. El empleado no cumple en al menos una de las empresas para las que trabaja. 
+
 **6** - _Entrada Visita Externa_ - El empleado ha accedido como visita externa (no se comprueba documentación).
 
 **7** - _Rechazado máquina incorrecta_ - Alguna de las máquinas asociadas al empleado no tiene los documentos válidos.
