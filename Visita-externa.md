@@ -29,7 +29,8 @@ send_email  | int | (0 o 1) Indica si se quiere enviar un email a la persona que
 visit_to  | string | (Opcional) Nombre de la persona a la que se visitará en el centro.
 vehicle_plate  | string | (Opcional) Matrícula del vehículo de la persona que accederá al centro.
 company_name  | string | (Opcional) Nombre de la empresa de la persona que accederá al centro.
-
+authorized_period_start  | string | (Opcional) Inicio del periodo autorizado, formato d/m/Y.
+authorized_period_end  | string | (Opcional) Fin del periodo autorizado, formato d/m/Y.
 ##### Posibles respuestas
 
 * Visita registrada correctamente
