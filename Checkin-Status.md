@@ -18,6 +18,8 @@ Estado del checkin:
 
 **8** - _Rechazado cadena contratación_ - Alguna empresa de la cadena de contratación no tiene los documentos validados.
 
+**9** - _Máquina no apta_ - Denegado. Alguna máquina asignada al empleado está marcada como no apta.
+
 **20** - _Timeout_ - El empleado ha excedido el tiempo límite en el centro y se ha realizado un checkout automático.
 
 **21** - _Checkout otro perfil_ - El checkout ha sido realizado por otro usuario diferente al que realizó el checkin
